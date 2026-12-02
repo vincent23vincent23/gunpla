@@ -1,0 +1,372 @@
+{
+"grade": "FM",
+"gradeName": "FULL MECHANICS",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "fm-00",
+"zh": "格雷茲艾恩",
+"ja": "グレイズアイン",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2027-01",
+"price": 7150,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_7353/",
+"note": "預定發售（2027 年 1 月）；2027 年 3 月已排定追加出貨",
+"sprite": [
+0,
+0
+]
+},
+{
+"id": "fm-01",
+"zh": "風靈鋼彈［透明配色］",
+"ja": "ガンダムベース限定 ガンダムエアリアル [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2026-07",
+"price": 4730,
+"channel": "gbase",
+"kind": "variant",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_7309/",
+"sprite": [
+0,
+1
+],
+"zhHK": "風靈高達［透明配色］",
+"zhCN": "风灵高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "fm-02",
+"zh": "激化型侵略鋼彈",
+"ja": "ブーストレイダーガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2024-12",
+"price": 6820,
+"channel": "pb",
+"kind": "variant",
+"line": "FM",
+"url": "https://p-bandai.jp/item/item-1000214014/",
+"sprite": [
+0,
+2
+],
+"zhHK": "激化型侵略高達",
+"zhCN": "激化型侵略高达",
+"zhHKCN": true,
+"twUrl": "https://p-bandai.com/tw/item/A2654678008"
+},
+{
+"id": "fm-03",
+"zh": "風靈鋼彈 Permet Score Six",
+"ja": "ガンダムエアリアル パーメットスコア・シックス",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2024-07",
+"price": 4620,
+"channel": "pb",
+"kind": "variant",
+"line": "FM",
+"url": "https://p-bandai.jp/item/item-1000203130/",
+"sprite": [
+0,
+3
+],
+"zhHK": "風靈高達 Permet Score Six",
+"zhCN": "风灵高达 Permet Score Six",
+"zhHKCN": true,
+"twUrl": "https://p-bandai.com/tw/item/A2724848002"
+},
+{
+"id": "fm-04",
+"zh": "巨劍型瘟神鋼彈",
+"ja": "ソードカラミティガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2024-05",
+"price": 6050,
+"channel": "pb",
+"kind": "variant",
+"line": "FM",
+"url": "https://p-bandai.jp/item/item-1000203898/",
+"sprite": [
+0,
+4
+],
+"zhHK": "巨劍型瘟神高達",
+"zhCN": "巨剑型瘟神高达",
+"zhHKCN": true,
+"twUrl": "https://p-bandai.com/tw/item/A2640766002"
+},
+{
+"id": "fm-05",
+"zh": "瘟神鋼彈［透明配色］",
+"ja": "カラミティガンダム [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2024-02",
+"price": 5500,
+"channel": "event",
+"kind": "variant",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_5209/",
+"nextReprint": "2027-Q1",
+"nextReprintNote": "再版定價 ¥5,720",
+"sprite": [
+0,
+5
+],
+"zhHK": "瘟神高達［透明配色］",
+"zhCN": "瘟神高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "fm-06",
+"zh": "禁斷鋼彈",
+"ja": "フォビドゥンガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2023-08",
+"price": 6380,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_4906/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+6
+],
+"zhHK": "禁斷高達",
+"zhCN": "禁断高达",
+"zhHKCN": true
+},
+{
+"id": "fm-07",
+"zh": "風靈鋼彈",
+"ja": "ガンダムエアリアル",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2023-04",
+"price": 4180,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_4328/",
+"reprints": [
+"2026-05",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+7
+],
+"zhHK": "風靈高達",
+"zhCN": "风灵高达",
+"zhHKCN": true
+},
+{
+"id": "fm-08",
+"zh": "侵略鋼彈",
+"ja": "レイダーガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2022-05",
+"price": 5500,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_4096/",
+"sprite": [
+0,
+8
+],
+"zhHK": "侵略高達",
+"zhCN": "侵略高达",
+"zhHKCN": true
+},
+{
+"id": "fm-09",
+"zh": "翔翼型瘟神鋼彈",
+"ja": "エールカラミティガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2022-04",
+"price": 6050,
+"channel": "pb",
+"kind": "variant",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_4026/",
+"sprite": [
+0,
+9
+],
+"zhHK": "翔翼型瘟神高達",
+"zhCN": "翔翼型瘟神高达",
+"zhHKCN": true
+},
+{
+"id": "fm-10",
+"zh": "自由鋼彈 Ver.GCP",
+"ja": "ガンダムベース限定 ZGMF-X10A フリーダムガンダム Ver.GCP",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2021-09",
+"price": 4840,
+"channel": "gbase",
+"kind": "variant",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_3573/",
+"sprite": [
+0,
+10
+],
+"zhHK": "自由高達 Ver.GCP",
+"zhCN": "自由高达 Ver.GCP",
+"zhHKCN": true
+},
+{
+"id": "fm-11",
+"zh": "瘟神鋼彈",
+"ja": "カラミティガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2021-06",
+"price": 5500,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_3426/",
+"nextReprint": "2026-12",
+"nextReprintNote": "原定 2026 年 11 月，延至 12 月",
+"sprite": [
+0,
+11
+],
+"zhHK": "瘟神高達",
+"zhCN": "瘟神高达",
+"zhHKCN": true
+},
+{
+"id": "fm-12",
+"zh": "天狼型獵魔鋼彈［透明配色］",
+"ja": "ガンダムバルバトスルプス[クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2017-08",
+"price": 3300,
+"channel": "event",
+"kind": "variant",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_1947/",
+"sprite": [
+0,
+12
+],
+"zhHK": "天狼型巴巴托斯高達［透明配色］",
+"zhCN": "天狼型巴巴托斯高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "fm-13",
+"zh": "主魔鋼彈",
+"ja": "ガンダムバエル",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2017-03",
+"price": 3520,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_822/",
+"no": "04",
+"sprite": [
+0,
+13
+],
+"zhHK": "主魔高達",
+"zhCN": "主魔高达",
+"zhHKCN": true
+},
+{
+"id": "fm-14",
+"zh": "天狼王型獵魔鋼彈",
+"ja": "ガンダムバルバトスルプスレクス",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2017-02",
+"price": 3520,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_797/",
+"no": "03",
+"sprite": [
+0,
+14
+],
+"zhHK": "天狼王型巴巴托斯高達",
+"zhCN": "天狼王型巴巴托斯高达",
+"zhHKCN": true
+},
+{
+"id": "fm-15",
+"zh": "殘命鋼彈",
+"ja": "ガンダムヴィダール",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2016-12",
+"price": 3300,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_774/",
+"no": "02",
+"sprite": [
+0,
+15
+],
+"zhHK": "維達爾高達",
+"zhCN": "维达尔高达",
+"zhHKCN": true
+},
+{
+"id": "fm-16",
+"zh": "天狼型獵魔鋼彈",
+"ja": "ガンダムバルバトスルプス",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2016-11",
+"price": 3300,
+"channel": "general",
+"kind": "kit",
+"line": "FM",
+"url": "https://bandai-hobby.net/item/01_740/",
+"no": "01",
+"sprite": [
+0,
+16
+],
+"zhHK": "天狼型巴巴托斯高達",
+"zhCN": "天狼型巴巴托斯高达",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/fm-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

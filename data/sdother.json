@@ -1,0 +1,675 @@
+{
+"grade": "其他 SD",
+"gradeName": "SD GUNDAM (OTHER LINES)",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "sdother-000",
+"zh": "Ex Valkylander",
+"ja": "SDBD:R エクスヴァルキランダー",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰 Re:RISE",
+"release": "2020-06",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "SDBD:R",
+"url": "https://bandai-hobby.net/item/01_2747/",
+"sprite": [
+0,
+0
+]
+},
+{
+"id": "sdother-001",
+"zh": "雪崩 Rex Buster",
+"ja": "SDBD:R アヴァランチレックスバスター",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰 Re:RISE",
+"release": "2020-02",
+"price": 825,
+"channel": "general",
+"kind": "kit",
+"line": "SDBD:R",
+"url": "https://bandai-hobby.net/item/01_2589/",
+"sprite": [
+0,
+1
+]
+},
+{
+"id": "sdother-002",
+"zh": "Valkylander",
+"ja": "SDBD:R ヴァルキランダー",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰 Re:RISE",
+"release": "2019-11",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "SDBD:R",
+"url": "https://bandai-hobby.net/item/01_2481/",
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "sdother-003",
+"zh": "RX-零丸（獅子吼）",
+"ja": "SDBD ガンダムベース限定 RX-零丸(獅子吼)",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰",
+"release": "2019-04",
+"price": 1980,
+"channel": "gbase",
+"kind": "kit",
+"line": "SDBD",
+"url": "https://bandai-hobby.net/item/01_2294/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+3
+]
+},
+{
+"id": "sdother-004",
+"zh": "RX-零丸 神氣結晶",
+"ja": "SDBD RX-零丸 神気結晶",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰",
+"release": "2019-01",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDBD",
+"url": "https://bandai-hobby.net/item/01_2085/",
+"sprite": [
+0,
+4
+]
+},
+{
+"id": "sdother-005",
+"zh": "RX-零丸",
+"ja": "SDBD RX-零丸",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰",
+"release": "2018-08",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDBD",
+"url": "https://bandai-hobby.net/item/01_1411/",
+"sprite": [
+0,
+5
+]
+},
+{
+"id": "sdother-006",
+"zh": "驚異紅武者",
+"ja": "SDBF 紅武者アメイジング",
+"model": "",
+"series": "鋼彈創鬥者系列",
+"release": "2015-08",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDBF",
+"url": "https://bandai-hobby.net/item/01_385/",
+"sprite": [
+0,
+6
+]
+},
+{
+"id": "sdother-007",
+"zh": "S×D×G鋼彈",
+"ja": "SDBF S×D×Gガンダム",
+"model": "",
+"series": "鋼彈創鬥者系列",
+"release": "2015-03",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDBF",
+"url": "https://bandai-hobby.net/item/01_292/",
+"sprite": [
+0,
+7
+],
+"zhHK": "S×D×G高達",
+"zhCN": "S×D×G高达",
+"zhHKCN": true
+},
+{
+"id": "sdother-008",
+"zh": "星光勝利鋼彈",
+"ja": "SDBF スターウイニングガンダム",
+"model": "",
+"series": "鋼彈創鬥者系列",
+"release": "2015-02",
+"price": 1650,
+"channel": "general",
+"kind": "kit",
+"line": "SDBF",
+"url": "https://bandai-hobby.net/item/01_277/",
+"sprite": [
+0,
+8
+],
+"zhHK": "星光勝利高達",
+"zhCN": "星光胜利高达",
+"zhHKCN": true
+},
+{
+"id": "sdother-009",
+"zh": "勝利鋼彈",
+"ja": "SDBF ウイニングガンダム",
+"model": "",
+"series": "鋼彈創鬥者系列",
+"release": "2014-12",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDBF",
+"url": "https://bandai-hobby.net/item/01_232/",
+"sprite": [
+0,
+9
+],
+"zhHK": "勝利高達",
+"zhCN": "胜利高达",
+"zhHKCN": true
+},
+{
+"id": "sdother-010",
+"zh": "Chibi 戰士 聖龍騎士零式鋼彈 Jr.",
+"ja": "ちーびー戦士 聖龍騎士ゼロガンダムJr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4149/",
+"sprite": [
+0,
+10
+],
+"zhHK": "Chibi 戰士 聖龍騎士零式高達 Jr.",
+"zhCN": "Chibi 战士 圣龙骑士零式高达 Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-011",
+"zh": "Chibi 戰士 水晶戰士 鋼彈 Commanders",
+"ja": "ちーびー戦士 クリスタル戦士 ガンダムコマンダーズ",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4148/",
+"sprite": [
+0,
+11
+],
+"zhHK": "Chibi 戰士 水晶戰士 高達 Commanders",
+"zhCN": "Chibi 战士 水晶战士 高达 Commanders",
+"zhHKCN": true
+},
+{
+"id": "sdother-012",
+"zh": "Chibi 戰士 水晶戰士 鋼彈 Formulas",
+"ja": "ちーびー戦士 クリスタル戦士 ガンダムフォーミュラーズ",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4147/",
+"sprite": [
+0,
+12
+],
+"zhHK": "Chibi 戰士 水晶戰士 高達 Formulas",
+"zhCN": "Chibi 战士 水晶战士 高达 Formulas",
+"zhHKCN": true
+},
+{
+"id": "sdother-013",
+"zh": "Chibi 戰士 水晶戰士 鋼彈 Knights",
+"ja": "ちーびー戦士 クリスタル戦士 ガンダムナイツ",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4146/",
+"sprite": [
+0,
+13
+],
+"zhHK": "Chibi 戰士 水晶戰士 高達 Knights",
+"zhCN": "Chibi 战士 水晶战士 高达 Knights",
+"zhHKCN": true
+},
+{
+"id": "sdother-014",
+"zh": "Chibi 戰士 殿樣鋼彈EX Jr.",
+"ja": "ちーびー戦士 殿様ガンダムEXJr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4145/",
+"sprite": [
+0,
+14
+],
+"zhHK": "Chibi 戰士 殿樣高達EX Jr.",
+"zhCN": "Chibi 战士 殿样高达EX Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-015",
+"zh": "Chibi 戰士 隊長 Neo 鋼彈 Jr.",
+"ja": "ちーびー戦士 キャプテンネオガンダムJr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4143/",
+"sprite": [
+0,
+15
+],
+"zhHK": "Chibi 戰士 隊長 Neo 高達 Jr.",
+"zhCN": "Chibi 战士 队长 Neo 高达 Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-016",
+"zh": "Chibi 戰士 隊長 Formula 91 Jr.",
+"ja": "ちーびー戦士 キャプテンフォーミュラー91Jr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4142/",
+"sprite": [
+0,
+16
+]
+},
+{
+"id": "sdother-017",
+"zh": "Chibi 戰士 超龍守護神 Formulander Jr.",
+"ja": "ちーびー戦士 超竜守護神フォーミュランダーJr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4141/",
+"sprite": [
+0,
+17
+]
+},
+{
+"id": "sdother-018",
+"zh": "Chibi 戰士 騎士鋼彈GP03 Jr.",
+"ja": "ちーびー戦士 騎士ガンダムGP03Jr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4140/",
+"sprite": [
+0,
+18
+],
+"zhHK": "Chibi 戰士 騎士高達GP03 Jr.",
+"zhCN": "Chibi 战士 骑士高达GP03 Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-019",
+"zh": "Chibi 戰士 Star 鋼彈GP01 Jr.",
+"ja": "ちーびー戦士 スターガンダムGP01Jr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4139/",
+"sprite": [
+0,
+19
+],
+"zhHK": "Chibi 戰士 Star 高達GP01 Jr.",
+"zhCN": "Chibi 战士 Star 高达GP01 Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-020",
+"zh": "Chibi 戰士 騎士鋼彈GP01 Jr.",
+"ja": "ちーびー戦士 騎士ガンダムGP01Jr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4138/",
+"sprite": [
+0,
+20
+],
+"zhHK": "Chibi 戰士 騎士高達GP01 Jr.",
+"zhCN": "Chibi 战士 骑士高达GP01 Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-021",
+"zh": "Chibi 戰士 隊長鋼彈FF Jr.",
+"ja": "ちーびー戦士 キャプテンガンダムFFJr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4137/",
+"sprite": [
+0,
+21
+],
+"zhHK": "Chibi 戰士 隊長高達FF Jr.",
+"zhCN": "Chibi 战士 队长高达FF Jr.",
+"zhHKCN": true
+},
+{
+"id": "sdother-022",
+"zh": "Chibi 戰士 灼熱騎士F91 Jr.",
+"ja": "ちーびー戦士 灼熱騎士F91Jr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4136/",
+"sprite": [
+0,
+22
+]
+},
+{
+"id": "sdother-023",
+"zh": "Chibi 戰士 Gun Fire Jr.",
+"ja": "ちーびー戦士 ガンファイヤーJr.",
+"model": "",
+"series": "SD鋼彈 原創角色",
+"release": "2008-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "Chibi 戰士",
+"url": "https://bandai-hobby.net/item/01_4135/",
+"sprite": [
+0,
+23
+]
+},
+{
+"id": "sdother-024",
+"zh": "騎馬王丸",
+"ja": "SDGF 騎馬王丸(キバオウマル)",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-08",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3746/",
+"sprite": [
+0,
+24
+]
+},
+{
+"id": "sdother-025",
+"zh": "闇之騎士死神",
+"ja": "SDGF 闇の騎士デスサイズ",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3497/",
+"sprite": [
+0,
+25
+]
+},
+{
+"id": "sdother-026",
+"zh": "Grappler 古夫",
+"ja": "SDGF グラップラーグフ",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-05",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3285/",
+"sprite": [
+0,
+26
+],
+"zhHK": "Grappler 老虎",
+"zhCN": "Grappler 老虎",
+"zhHKCN": true
+},
+{
+"id": "sdother-027",
+"zh": "Gun Eagle",
+"ja": "SDGF ガンイーグル",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-04",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3224/",
+"sprite": [
+0,
+27
+]
+},
+{
+"id": "sdother-028",
+"zh": "Gun Diver",
+"ja": "SDGF ガンダイバー",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-03",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3202/",
+"sprite": [
+0,
+28
+]
+},
+{
+"id": "sdother-029",
+"zh": "嵐之騎士托爾吉斯",
+"ja": "SDGF 嵐の騎士トールギス",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-03",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3191/",
+"sprite": [
+0,
+29
+],
+"zhHK": "嵐之騎士多爾基斯"
+},
+{
+"id": "sdother-030",
+"zh": "翼之騎士零式",
+"ja": "SDGF 翼の騎士ゼロ",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-02",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3114/",
+"sprite": [
+0,
+30
+]
+},
+{
+"id": "sdother-031",
+"zh": "武者頑駄無爆熱丸",
+"ja": "SDGF 武者頑駄無爆熱丸(ムシャガンダムバクネツマル)",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-02",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_3061/",
+"sprite": [
+0,
+31
+]
+},
+{
+"id": "sdother-032",
+"zh": "Zapper 薩克",
+"ja": "SDGF ザッパー・ザク",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-01",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_2998/",
+"sprite": [
+0,
+32
+],
+"zhHK": "Zapper 渣古",
+"zhCN": "Zapper 扎古"
+},
+{
+"id": "sdother-033",
+"zh": "隊長鋼彈",
+"ja": "SDGF キャプテンガンダム",
+"model": "",
+"series": "SD鋼彈FORCE",
+"release": "2004-01",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD鋼彈FORCE",
+"url": "https://bandai-hobby.net/item/01_2987/",
+"sprite": [
+0,
+33
+],
+"zhHK": "隊長高達",
+"zhCN": "队长高达",
+"zhHKCN": true
+},
+{
+"id": "sdother-034",
+"zh": "武者頑駄無 凱",
+"ja": "2 武者頑駄無 ガイ",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "1996-12",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD武者鋼彈 戰國英雄",
+"url": "https://bandai-hobby.net/item/01_4456/",
+"sprite": [
+0,
+34
+]
+},
+{
+"id": "sdother-035",
+"zh": "戰國英雄1 武者頑駄無 真",
+"ja": "戦国ヒーロー1 武者頑駄無 シン",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "1996-07",
+"price": 330,
+"channel": "general",
+"kind": "kit",
+"line": "SD武者鋼彈 戰國英雄",
+"url": "https://bandai-hobby.net/item/01_4455/",
+"sprite": [
+0,
+35
+]
+}
+],
+"sprite": {
+"prefix": "assets/sprites/sdother-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

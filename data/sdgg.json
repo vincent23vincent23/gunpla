@@ -1,0 +1,1317 @@
+{
+"grade": "SD G世代",
+"gradeName": "SD GUNDAM G GENERATION",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "sdgg-000",
+"zh": "骷髏鋼彈X2",
+"ja": "クロスボーンX2",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2002-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1544/",
+"no": "63",
+"sprite": [
+0,
+0
+],
+"zhHK": "海盜高達X2",
+"zhCN": "海盗高达X2",
+"zhHKCN": true
+},
+{
+"id": "sdgg-001",
+"zh": "百式＆米加火箭砲",
+"ja": "百式&メガバズーカランチャー",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2001-10",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1321/",
+"no": "62",
+"sprite": [
+0,
+1
+]
+},
+{
+"id": "sdgg-002",
+"zh": "藍色命運1號機",
+"ja": "ブルーディスティニー1号機",
+"model": "",
+"series": "機動戰士鋼彈外傳 藍色命運",
+"release": "2001-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1289/",
+"no": "61",
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "sdgg-003",
+"zh": "丘貝雷 三重組合",
+"ja": "キュベレイ トリプルコレクション",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2001-08",
+"price": 2200,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1226/",
+"sprite": [
+0,
+3
+],
+"zhHK": "卡碧尼 三重組合",
+"zhCN": "卡碧尼 三重组合",
+"zhHKCN": true
+},
+{
+"id": "sdgg-004",
+"zh": "丘貝雷",
+"ja": "キュベレイ",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2001-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1066/",
+"no": "60",
+"sprite": [
+0,
+4
+],
+"zhHK": "卡碧尼",
+"zhCN": "卡碧尼",
+"zhHKCN": true
+},
+{
+"id": "sdgg-005",
+"zh": "骷髏鋼彈X1",
+"ja": "クロスボーンガンダムX1",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2001-04",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1045/",
+"no": "59",
+"sprite": [
+0,
+5
+],
+"zhHK": "海盜高達X1",
+"zhCN": "海盗高达X1",
+"zhHKCN": true
+},
+{
+"id": "sdgg-006",
+"zh": "尊者鋼彈",
+"ja": "マスターガンダム",
+"model": "",
+"series": "機動武鬥傳G鋼彈",
+"release": "2001-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_1003/",
+"no": "58",
+"sprite": [
+0,
+6
+],
+"zhHK": "尊者高達",
+"zhCN": "尊者高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-007",
+"zh": "NT 專用 MA",
+"ja": "NT専用モビルアーマー",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2001-02",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_962/",
+"no": "57",
+"sprite": [
+0,
+7
+]
+},
+{
+"id": "sdgg-008",
+"zh": "畢格・薩姆",
+"ja": "ビグザム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2001-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_940/",
+"no": "56",
+"sprite": [
+0,
+8
+]
+},
+{
+"id": "sdgg-009",
+"zh": "馬格亞納克",
+"ja": "マグアナック",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_866/",
+"no": "55",
+"sprite": [
+0,
+9
+]
+},
+{
+"id": "sdgg-010",
+"zh": "Z鋼彈 MS 組合",
+"ja": "ゼータガンダムMSコレクション",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2000-11",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_857/",
+"sprite": [
+0,
+10
+],
+"zhHK": "Z高達 MS 組合",
+"zhCN": "Z高达 MS 组合",
+"zhHKCN": true
+},
+{
+"id": "sdgg-011",
+"zh": "古夫",
+"ja": "グフ",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2000-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_825/",
+"no": "54",
+"sprite": [
+0,
+11
+],
+"zhHK": "老虎",
+"zhCN": "老虎",
+"zhHKCN": true
+},
+{
+"id": "sdgg-012",
+"zh": "昆・曼薩",
+"ja": "クインマンサ",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "2000-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_814/",
+"no": "53",
+"sprite": [
+0,
+12
+]
+},
+{
+"id": "sdgg-013",
+"zh": "藍色命運3號機",
+"ja": "ブルーディスティニー3号機",
+"model": "",
+"series": "機動戰士鋼彈外傳 藍色命運",
+"release": "2000-10",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4488/",
+"no": "52",
+"sprite": [
+0,
+13
+]
+},
+{
+"id": "sdgg-014",
+"zh": "鋼彈試作4號機",
+"ja": "ガンダムGP04",
+"model": "",
+"series": "機動戰士鋼彈0083",
+"release": "2000-10",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4487/",
+"no": "51",
+"sprite": [
+0,
+14
+],
+"zhHK": "高達試作4號機",
+"zhCN": "高达试作4号机",
+"zhHKCN": true
+},
+{
+"id": "sdgg-015",
+"zh": "寶瓶座鋼彈",
+"ja": "ガンダムアクエリアス",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-09",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_719/",
+"no": "50",
+"sprite": [
+0,
+15
+],
+"zhHK": "寶瓶座高達",
+"zhCN": "宝瓶座高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-016",
+"zh": "夏亞專用MS組合",
+"ja": "シャア専用MSコレクション",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2000-08",
+"price": 2200,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_657/",
+"sprite": [
+0,
+16
+],
+"zhHK": "馬沙專用MS組合"
+},
+{
+"id": "sdgg-017",
+"zh": "百式",
+"ja": "百式",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2000-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_645/",
+"no": "49",
+"sprite": [
+0,
+17
+]
+},
+{
+"id": "sdgg-018",
+"zh": "托爾吉斯",
+"ja": "トールギス",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_634/",
+"no": "48",
+"sprite": [
+0,
+18
+],
+"zhHK": "多爾基斯"
+},
+{
+"id": "sdgg-019",
+"zh": "次代鋼彈",
+"ja": "ガンダムエピオン",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_506/",
+"no": "47",
+"sprite": [
+0,
+19
+],
+"zhHK": "次代高達",
+"zhCN": "次代高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-020",
+"zh": "空霸鋼彈",
+"ja": "ガンダムエアマスター",
+"model": "",
+"series": "機動新世紀鋼彈X",
+"release": "2000-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_495/",
+"no": "46",
+"sprite": [
+0,
+20
+],
+"zhHK": "空霸高達",
+"zhCN": "空霸高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-021",
+"zh": "豹式鋼彈",
+"ja": "ガンダムレオパルド",
+"model": "",
+"series": "機動新世紀鋼彈X",
+"release": "2000-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_484/",
+"no": "45",
+"sprite": [
+0,
+21
+],
+"zhHK": "豹式高達",
+"zhCN": "豹式高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-022",
+"zh": "鋼彈DX",
+"ja": "ガンダムダブルエックス",
+"model": "",
+"series": "機動新世紀鋼彈X",
+"release": "2000-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_473/",
+"no": "44",
+"sprite": [
+0,
+22
+],
+"zhHK": "高達DX",
+"zhCN": "高达DX",
+"zhHKCN": true
+},
+{
+"id": "sdgg-023",
+"zh": "量產型茲寇克",
+"ja": "量産型ズゴック",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2000-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_429/",
+"no": "43",
+"sprite": [
+0,
+23
+],
+"zhHK": "量產型魔蟹",
+"zhCN": "量产型魔蟹",
+"zhHKCN": true
+},
+{
+"id": "sdgg-024",
+"zh": "∀鋼彈",
+"ja": "ターンエーガンダム",
+"model": "",
+"series": "∀鋼彈",
+"release": "2000-04",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_397/",
+"no": "40",
+"sprite": [
+0,
+24
+],
+"zhHK": "∀高達",
+"zhCN": "∀高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-025",
+"zh": "鋼彈Ez8",
+"ja": "ガンダムイージーエイト",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2000-04",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_386/",
+"no": "39",
+"sprite": [
+0,
+25
+],
+"zhHK": "高達Ez8",
+"zhCN": "高达Ez8",
+"zhHKCN": true
+},
+{
+"id": "sdgg-026",
+"zh": "德姆",
+"ja": "ドム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2000-04",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_375/",
+"no": "42",
+"sprite": [
+0,
+26
+],
+"zhHK": "大魔",
+"zhCN": "大魔",
+"zhHKCN": true
+},
+{
+"id": "sdgg-027",
+"zh": "死神鋼彈",
+"ja": "ガンダムデスサイズ",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4748/",
+"no": "35",
+"sprite": [
+0,
+27
+],
+"zhHK": "死神高達",
+"zhCN": "死神高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-028",
+"zh": "飛翼鋼彈",
+"ja": "ウイングガンダム",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4687/",
+"no": "34",
+"sprite": [
+0,
+28
+],
+"zhHK": "飛翼高達",
+"zhCN": "飞翼高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-029",
+"zh": "沙漠鋼彈",
+"ja": "ガンダムサンドロック",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4473/",
+"no": "37",
+"sprite": [
+0,
+29
+],
+"zhHK": "沙漠高達",
+"zhCN": "沙漠高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-030",
+"zh": "重武裝鋼彈",
+"ja": "ガンダムヘビーアームズ",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4472/",
+"no": "36",
+"sprite": [
+0,
+30
+],
+"zhHK": "重武裝高達",
+"zhCN": "重武装高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-031",
+"zh": "神龍鋼彈",
+"ja": "シェンロンガンダム",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4471/",
+"no": "38",
+"sprite": [
+0,
+31
+],
+"zhHK": "神龍高達",
+"zhCN": "神龙高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-032",
+"zh": "鋼彈Mk-IV",
+"ja": "ガンダムMk-IV",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "2000-02",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4686/",
+"no": "31",
+"sprite": [
+0,
+32
+],
+"zhHK": "高達Mk-IV",
+"zhCN": "高达Mk-IV",
+"zhHKCN": true
+},
+{
+"id": "sdgg-033",
+"zh": "古夫特裝型",
+"ja": "グフカスタム",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2000-02",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4470/",
+"no": "32",
+"sprite": [
+0,
+33
+],
+"zhHK": "老虎特裝型",
+"zhCN": "老虎特装型",
+"zhHKCN": true
+},
+{
+"id": "sdgg-034",
+"zh": "夏亞專用茲寇克",
+"ja": "シャア専用ズゴック",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2000-02",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4469/",
+"no": "30",
+"sprite": [
+0,
+34
+],
+"zhHK": "馬沙專用魔蟹",
+"zhCN": "夏亚专用魔蟹"
+},
+{
+"id": "sdgg-035",
+"zh": "雙子座鋼彈01",
+"ja": "ジェミナス01",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2000-02",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2889/",
+"no": "33",
+"sprite": [
+0,
+35
+],
+"zhHK": "雙子座高達01",
+"zhCN": "双子座高达01",
+"zhHKCN": true
+},
+{
+"id": "sdgg-036",
+"zh": "鋼彈X",
+"ja": "ガンダムエックス",
+"model": "",
+"series": "機動新世紀鋼彈X",
+"release": "2000-02",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2888/",
+"no": "29",
+"sprite": [
+0,
+36
+],
+"zhHK": "高達X",
+"zhCN": "高达X",
+"zhHKCN": true
+},
+{
+"id": "sdgg-037",
+"zh": "神鋼彈（神之指模式）",
+"ja": "Gガンダム(ゴッドフィンガーモード)",
+"model": "",
+"series": "機動武鬥傳G鋼彈",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4685/",
+"no": "28",
+"sprite": [
+0,
+37
+],
+"zhHK": "神高達（神之指模式）",
+"zhCN": "神高达（神之指模式）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-038",
+"zh": "風之鋼彈（格鬥拳擊模式）",
+"ja": "ガンダムマックスター(ファイティングナックルモード)",
+"model": "",
+"series": "機動武鬥傳G鋼彈",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4684/",
+"no": "27",
+"sprite": [
+0,
+38
+],
+"zhHK": "風之高達（格鬥拳擊模式）",
+"zhCN": "风之高达（格斗拳击模式）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-039",
+"zh": "龍鋼彈（龍爪模式）",
+"ja": "ドラゴンガンダム(ドラゴンクロ―モード)",
+"model": "",
+"series": "機動武鬥傳G鋼彈",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4683/",
+"no": "26",
+"sprite": [
+0,
+39
+],
+"zhHK": "龍高達（龍爪模式）",
+"zhCN": "龙高达（龙爪模式）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-040",
+"zh": "閃光鋼彈（閃光指模式）",
+"ja": "シャイニングガンダム(シャイニングフィンガーモード)",
+"model": "",
+"series": "機動武鬥傳G鋼彈",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4682/",
+"no": "25",
+"sprite": [
+0,
+40
+],
+"zhHK": "閃光高達（閃光指模式）",
+"zhCN": "闪光高达（闪光指模式）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-041",
+"zh": "V鋼彈（全裝備型）",
+"ja": "Vガンダム(フル装備型)",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4681/",
+"no": "23",
+"sprite": [
+0,
+41
+],
+"zhHK": "V高達（全裝備型）",
+"zhCN": "V高达（全装备型）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-042",
+"zh": "鋼彈F90 A/P/V 型",
+"ja": "ガンダムF90 A/P/V タイプ",
+"model": "",
+"series": "機動戰士鋼彈F90",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4679/",
+"no": "22",
+"sprite": [
+0,
+42
+],
+"zhHK": "高達F90 A/P/V 型",
+"zhCN": "高达F90 A/P/V 型",
+"zhHKCN": true
+},
+{
+"id": "sdgg-043",
+"zh": "鋼彈F91（V.S.B.R 可動型）",
+"ja": "ガンダムF91(V.S.B.R可動タイプ)",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4678/",
+"no": "21",
+"sprite": [
+0,
+43
+],
+"zhHK": "高達F91（V.S.B.R 可動型）",
+"zhCN": "高达F91（V.S.B.R 可动型）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-044",
+"zh": "RX-78-2 鋼彈（G 裝甲規格）",
+"ja": "RX78-2ガンダム(Gアーマー仕様)",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "1999-11",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4677/",
+"no": "20",
+"sprite": [
+0,
+44
+],
+"zhHK": "RX-78-2 高達（G 裝甲規格）",
+"zhCN": "RX-78-2 高达（G 装甲规格）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-045",
+"zh": "V2鋼彈（全裝備型）",
+"ja": "V2ガンダム(フル装備型)",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "1999-11",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2194/",
+"no": "24",
+"sprite": [
+0,
+45
+],
+"zhHK": "V2高達（全裝備型）",
+"zhCN": "V2高达（全装备型）",
+"zhHKCN": true
+},
+{
+"id": "sdgg-046",
+"zh": "格茲 邦德・杜克",
+"ja": "ゲーツバウンド・ドッグ",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4747/",
+"no": "11",
+"sprite": [
+0,
+46
+]
+},
+{
+"id": "sdgg-047",
+"zh": "基拉・德卡改",
+"ja": "ギラ・ドーガ改",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4746/",
+"no": "06",
+"sprite": [
+0,
+47
+]
+},
+{
+"id": "sdgg-048",
+"zh": "傑鋼（武裝強化型）",
+"ja": "ジェガン(武装強化型)",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4745/",
+"no": "04",
+"sprite": [
+0,
+48
+],
+"zhHK": "積根（武裝強化型）"
+},
+{
+"id": "sdgg-049",
+"zh": "肯普法（完全武裝型）",
+"ja": "ケンプファー(完全武装型)",
+"model": "",
+"series": "機動戰士鋼彈0080",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4676/",
+"no": "19",
+"sprite": [
+0,
+49
+]
+},
+{
+"id": "sdgg-050",
+"zh": "鋼加農（全裝備型）",
+"ja": "ガンキャノン(フル装備型)",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4675/",
+"no": "16",
+"sprite": [
+0,
+50
+]
+},
+{
+"id": "sdgg-051",
+"zh": "鋼彈Mk-II",
+"ja": "ガンダムMK-II",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4674/",
+"no": "07",
+"sprite": [
+0,
+51
+],
+"zhHK": "高達Mk-II",
+"zhCN": "高达Mk-II",
+"zhHKCN": true
+},
+{
+"id": "sdgg-052",
+"zh": "沙薩比",
+"ja": "サザビー",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4673/",
+"no": "02",
+"sprite": [
+0,
+52
+],
+"zhHK": "沙煞比",
+"zhCN": "沙扎比"
+},
+{
+"id": "sdgg-053",
+"zh": "附感應砲 ν鋼彈",
+"ja": "ファンネル付νガンダム",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4672/",
+"no": "01",
+"sprite": [
+0,
+53
+],
+"zhHK": "附感應砲 ν高達",
+"zhCN": "附感应炮 ν高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-054",
+"zh": "Re-GZ特裝型",
+"ja": "リ・ガズィカスタム",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4466/",
+"no": "05",
+"sprite": [
+0,
+54
+]
+},
+{
+"id": "sdgg-055",
+"zh": "吉姆特裝型",
+"ja": "ジムカスタム",
+"model": "",
+"series": "機動戰士鋼彈0083",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4465/",
+"no": "18",
+"sprite": [
+0,
+55
+]
+},
+{
+"id": "sdgg-056",
+"zh": "薩克Ⅱ（全裝備型）",
+"ja": "ザクII(フル装備型)",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4464/",
+"no": "17",
+"sprite": [
+0,
+56
+],
+"zhHK": "渣古Ⅱ（全裝備型）",
+"zhCN": "扎古Ⅱ（全装备型）"
+},
+{
+"id": "sdgg-057",
+"zh": "阿姆羅專用Z Plus",
+"ja": "アムロ専用Zプラス",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4463/",
+"no": "14",
+"sprite": [
+0,
+57
+]
+},
+{
+"id": "sdgg-058",
+"zh": "完美鋼彈",
+"ja": "パーフェクトガンダム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4462/",
+"no": "13",
+"sprite": [
+0,
+58
+],
+"zhHK": "完美高達",
+"zhCN": "完美高达",
+"zhHKCN": true
+},
+{
+"id": "sdgg-059",
+"zh": "吉翁克",
+"ja": "ジオング",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4461/",
+"no": "10",
+"sprite": [
+0,
+59
+],
+"zhHK": "吉翁號",
+"zhCN": "吉翁号",
+"zhHKCN": true
+},
+{
+"id": "sdgg-060",
+"zh": "奎絲專用亞克托・德卡",
+"ja": "クエス専用ヤクト・ドーガ",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_4460/",
+"no": "03",
+"sprite": [
+1,
+0
+]
+},
+{
+"id": "sdgg-061",
+"zh": "S鋼彈＆核心推進機",
+"ja": "Sガンダム & コアブースター",
+"model": "",
+"series": "鋼彈前哨戰",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2887/",
+"no": "15",
+"sprite": [
+1,
+1
+],
+"zhHK": "S高達＆核心推進機",
+"zhCN": "S高达＆核心推进机",
+"zhHKCN": true
+},
+{
+"id": "sdgg-062",
+"zh": "ZZ鋼彈＆米加騎乘機",
+"ja": "ZZガンダム & メガライダー",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2886/",
+"no": "12",
+"sprite": [
+1,
+2
+],
+"zhHK": "ZZ高達＆米加騎乘機",
+"zhCN": "ZZ高达＆米加骑乘机",
+"zhHKCN": true
+},
+{
+"id": "sdgg-063",
+"zh": "強尼・萊汀 傑爾古格",
+"ja": "ジョニー・ライデン ゲルググ",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2885/",
+"no": "09",
+"sprite": [
+1,
+3
+],
+"zhHK": "強尼・萊汀 高格",
+"zhCN": "强尼・莱汀 勇士"
+},
+{
+"id": "sdgg-064",
+"zh": "薩克III改",
+"ja": "ザク3改",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "1999-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "SD G世代",
+"url": "https://bandai-hobby.net/item/01_2884/",
+"no": "08",
+"sprite": [
+1,
+4
+],
+"zhHK": "渣古III改",
+"zhCN": "扎古III改"
+}
+],
+"sprite": {
+"prefix": "assets/sprites/sdgg-",
+"cols": 10,
+"rows": 6,
+"count": 2,
+"ver": "12020014"
+}
+}

@@ -1,0 +1,624 @@
+{
+"grade": "EG",
+"gradeName": "ENTRY GRADE",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "eg-00",
+"zh": "超銀河製作攻擊鋼彈［帕拉夫斯基粒子透明］",
+"ja": "ガンダムベース限定 ビルドストライク エクシードギャラクシー [プラフスキーパーティクルクリア]",
+"model": "",
+"series": "鋼彈創鬥元宇宙",
+"release": "2026-11",
+"price": 1760,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_7516/",
+"sprite": [
+0,
+0
+],
+"zhHK": "超銀河製作突擊高達［帕拉夫斯基粒子透明］",
+"zhCN": "超银河制作强袭高达［帕拉夫斯基粒子透明］"
+},
+{
+"id": "eg-01",
+"zh": "ν鋼彈［浮世繪外盒 Ver.］",
+"ja": "νガンダム [浮世絵パッケージVer.]",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2026-08",
+"price": 1760,
+"channel": "event",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_7397/",
+"sprite": [
+0,
+1
+],
+"zhHK": "ν高達［浮世繪外盒 Ver.］",
+"zhCN": "ν高达［浮世绘外盒 Ver.］",
+"zhHKCN": true
+},
+{
+"id": "eg-02",
+"zh": "飛翼鋼彈［浮世繪外盒 Ver.］",
+"ja": "ウイングガンダム [浮世絵パッケージVer.]",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2026-08",
+"price": 1760,
+"channel": "general",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_7105/",
+"sprite": [
+0,
+2
+],
+"zhHK": "飛翼高達［浮世繪外盒 Ver.］",
+"zhCN": "飞翼高达［浮世绘外盒 Ver.］",
+"zhHKCN": true
+},
+{
+"id": "eg-03",
+"zh": "攻擊鋼彈［浮世繪外盒 Ver.］",
+"ja": "ストライクガンダム [浮世絵パッケージVer.]",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2026-08",
+"price": 1430,
+"channel": "general",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_7104/",
+"sprite": [
+0,
+3
+],
+"zhHK": "突擊高達［浮世繪外盒 Ver.］",
+"zhCN": "强袭高达［浮世绘外盒 Ver.］"
+},
+{
+"id": "eg-04",
+"zh": "RX-78-2 鋼彈［浮世繪外盒 Ver.］",
+"ja": "RX-78-2 ガンダム [浮世絵パッケージVer.]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2026-08",
+"price": 1430,
+"channel": "general",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_7103/",
+"sprite": [
+0,
+4
+],
+"zhHK": "RX-78-2 高達［浮世繪外盒 Ver.］",
+"zhCN": "RX-78-2 高达［浮世绘外盒 Ver.］",
+"zhHKCN": true
+},
+{
+"id": "eg-05",
+"zh": "ν鋼彈＆感應砲［再生循環配色／霓虹綠］無紙包裝",
+"ja": "νガンダム &フィン・ファンネル[リサーキュレーションカラー/ネオングリーン] ペーパーレス",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2026-06",
+"price": 3190,
+"channel": "pb",
+"kind": "variant",
+"line": "EG",
+"url": "https://p-bandai.jp/item/item-1000247328/",
+"sprite": [
+0,
+5
+],
+"zhHK": "ν高達＆感應砲［再生循環配色／霓虹綠］無紙包裝",
+"zhCN": "ν高达＆感应炮［再生循环配色／霓虹绿］无纸包装",
+"zhHKCN": true,
+"twUrl": "https://p-bandai.com/tw/item/A2857396001"
+},
+{
+"id": "eg-06",
+"zh": "超銀河製作攻擊鋼彈［自由上色模型］",
+"ja": "ガンダムベース限定 ビルドストライク エクシードギャラクシー [ペインティングモデル]",
+"model": "",
+"series": "鋼彈創鬥元宇宙",
+"release": "2025-12",
+"price": 1430,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_7054/",
+"sprite": [
+0,
+6
+],
+"zhHK": "超銀河製作突擊高達［自由上色模型］",
+"zhCN": "超银河制作强袭高达［自由上色模型］"
+},
+{
+"id": "eg-07",
+"zh": "飛翼鋼彈",
+"ja": "ウイングガンダム",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2025-10",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_6753/",
+"reprints": [
+"2026-02",
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+7
+],
+"zhHK": "飛翼高達",
+"zhCN": "飞翼高达",
+"zhHKCN": true
+},
+{
+"id": "eg-08",
+"zh": "ν鋼彈（阿克西斯震撼形象配色）",
+"ja": "νガンダム (アクシズ･ショックイメージカラー)",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2025-07",
+"price": 1540,
+"channel": "other",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_6745/",
+"channelNote": "GUNDAM SIDE-F 限定",
+"sprite": [
+0,
+8
+],
+"zhHK": "ν高達（阿克西斯震撼形象配色）",
+"zhCN": "ν高达（阿克西斯震撼形象配色）",
+"zhHKCN": true
+},
+{
+"id": "eg-09",
+"zh": "RX-78F00/E 鋼彈用 配件套組（EX-001 玻璃羽翼裝備）",
+"ja": "RX-78F00/E ガンダム用オプションパーツセット (EX-001 グラスフェザー装備)",
+"model": "",
+"series": "GUNDAM NEXT FUTURE PAVILION",
+"release": "2025-04",
+"price": 1100,
+"channel": "event",
+"kind": "option",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_5585/",
+"channelNote": "大阪・關西萬博限定",
+"sprite": [
+0,
+9
+],
+"zhHK": "RX-78F00/E 高達用 配件套組（EX-001 玻璃羽翼裝備）",
+"zhCN": "RX-78F00/E 高达用 配件套组（EX-001 玻璃羽翼装备）",
+"zhHKCN": true
+},
+{
+"id": "eg-10",
+"zh": "RX-78F00/E 鋼彈",
+"ja": "RX-78F00/E ガンダム",
+"model": "",
+"series": "GUNDAM NEXT FUTURE PAVILION",
+"release": "2025-04",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_5584/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+10
+],
+"zhHK": "RX-78F00/E 高達",
+"zhCN": "RX-78F00/E 高达",
+"zhHKCN": true
+},
+{
+"id": "eg-11",
+"zh": "嫣紅攻擊鋼彈",
+"ja": "ストライクルージュ",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2025-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_5440/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+11
+],
+"zhHK": "嫣紅突擊高達",
+"zhCN": "嫣红强袭高达"
+},
+{
+"id": "eg-12",
+"zh": "RX-78-2 鋼彈［復古配色］",
+"ja": "RX-78-2 ガンダム[ヴィンテージカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2024-03",
+"price": 1650,
+"channel": "event",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_5218/",
+"sprite": [
+0,
+12
+],
+"zhHK": "RX-78-2 高達［復古配色］",
+"zhCN": "RX-78-2 高达［复古配色］",
+"zhHKCN": true
+},
+{
+"id": "eg-13",
+"zh": "燦陽鋼彈 試作壹型",
+"ja": "ガンダムベース限定 ラーガンダム 試作壱型",
+"model": "",
+"series": "鋼彈創鬥元宇宙",
+"release": "2023-11",
+"price": 1430,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_5105/",
+"sprite": [
+0,
+13
+],
+"zhHK": "燦陽高達 試作壹型",
+"zhCN": "灿阳高达 试作壹型",
+"zhHKCN": true
+},
+{
+"id": "eg-14",
+"zh": "超銀河製作攻擊鋼彈",
+"ja": "ビルドストライク エクシードギャラクシー",
+"model": "",
+"series": "鋼彈創鬥元宇宙",
+"release": "2023-10",
+"price": 1210,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4993/",
+"note": "2026 年 7 月預定的再版已取消",
+"sprite": [
+0,
+14
+],
+"zhHK": "超銀河製作突擊高達",
+"zhCN": "超银河制作强袭高达"
+},
+{
+"id": "eg-15",
+"zh": "燦陽鋼彈",
+"ja": "ラーガンダム",
+"model": "",
+"series": "鋼彈創鬥元宇宙",
+"release": "2023-10",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4992/",
+"sprite": [
+0,
+15
+],
+"zhHK": "燦陽高達",
+"zhCN": "灿阳高达",
+"zhHKCN": true
+},
+{
+"id": "eg-16",
+"zh": "RX-78-2 鋼彈［再生循環配色／霓虹藍］",
+"ja": "RX-78-2 ガンダム [リサーキュレーションカラー/ネオンブルー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2023-08",
+"price": 1100,
+"channel": "event",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_5045/",
+"sprite": [
+0,
+16
+],
+"zhHK": "RX-78-2 高達［再生循環配色／霓虹藍］",
+"zhCN": "RX-78-2 高达［再生循环配色／霓虹蓝］",
+"zhHKCN": true
+},
+{
+"id": "eg-17",
+"zh": "ν鋼彈［自由上色模型］",
+"ja": "ガンダムベース限定 νガンダム [ペインティング モデル]",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2023-04",
+"price": 1100,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4974/",
+"sprite": [
+0,
+17
+],
+"zhHK": "ν高達［自由上色模型］",
+"zhCN": "ν高达［自由上色模型］",
+"zhHKCN": true
+},
+{
+"id": "eg-18",
+"zh": "攻擊鋼彈（7-ELEVEN 限定配色）",
+"ja": "ストライクガンダム（セブン-イレブン限定カラー）",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2022-11",
+"price": 990,
+"channel": "other",
+"kind": "variant",
+"line": "EG",
+"url": "https://www.toy-people.com/?p=75718",
+"channelNote": "日本 7-ELEVEN 限定",
+"zhHK": "突擊高達（7-ELEVEN 限定配色）",
+"zhCN": "强袭高达（7-ELEVEN 限定配色）"
+},
+{
+"id": "eg-19",
+"zh": "RX-78-2 鋼彈［經典配色］",
+"ja": "GUNDAM NEXT FUTURE限定 RX-78-2 ガンダム [クラシックカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2022-07",
+"price": 1100,
+"channel": "event",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4249/",
+"channelNote": "GUNDAM NEXT FUTURE 限定",
+"sprite": [
+0,
+18
+],
+"zhHK": "RX-78-2 高達［經典配色］",
+"zhCN": "RX-78-2 高达［经典配色］",
+"zhHKCN": true
+},
+{
+"id": "eg-20",
+"zh": "攻擊鋼彈［自由上色模型］",
+"ja": "ガンダムベース限定 ストライクガンダム [ペインティング モデル]",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2022-05",
+"price": 770,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4211/",
+"sprite": [
+0,
+19
+],
+"zhHK": "突擊高達［自由上色模型］",
+"zhCN": "强袭高达［自由上色模型］"
+},
+{
+"id": "eg-21",
+"zh": "RX-78-2 鋼彈［鋼彈基地配色］",
+"ja": "ガンダムベース限定 RX-78-2 ガンダム [ガンダムベースカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2022-05",
+"price": 770,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4202/",
+"sprite": [
+0,
+20
+],
+"zhHK": "RX-78-2 高達［高達基地配色］",
+"zhCN": "RX-78-2 高达［高达基地配色］",
+"zhHKCN": true
+},
+{
+"id": "eg-22",
+"zh": "ν鋼彈",
+"ja": "νガンダム",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2022-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4082/",
+"sprite": [
+0,
+21
+],
+"zhHK": "ν高達",
+"zhCN": "ν高达",
+"zhHKCN": true
+},
+{
+"id": "eg-23",
+"zh": "RX-93ff ν鋼彈",
+"ja": "RX-93ff νガンダム",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2022-04",
+"price": 1430,
+"channel": "other",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_4191/",
+"channelNote": "GUNDAM SIDE-F 限定",
+"sprite": [
+0,
+22
+],
+"zhHK": "RX-93ff ν高達",
+"zhCN": "RX-93ff ν高达",
+"zhHKCN": true
+},
+{
+"id": "eg-24",
+"zh": "攻擊鋼彈",
+"ja": "ストライクガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2022-01",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_3744/",
+"reprints": [
+"2026-04"
+],
+"lastReprint": "2026-04",
+"sprite": [
+0,
+23
+],
+"zhHK": "突擊高達",
+"zhCN": "强袭高达"
+},
+{
+"id": "eg-25",
+"zh": "攻擊鋼彈（輕量袋裝 Ver.）",
+"ja": "ストライクガンダム(ライトパッケージVer.)",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2021-12",
+"price": 550,
+"channel": "general",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_3788/",
+"sprite": [
+0,
+24
+],
+"zhHK": "突擊高達（輕量袋裝 Ver.）",
+"zhCN": "强袭高达（轻量袋装 Ver.）"
+},
+{
+"id": "eg-26",
+"zh": "RX-78-2 鋼彈（全武裝組）",
+"ja": "RX-78-2 ガンダム(フルウェポンセット)",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2021-12",
+"price": 1100,
+"channel": "general",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_3632/",
+"sprite": [
+0,
+25
+],
+"zhHK": "RX-78-2 高達（全武裝組）",
+"zhCN": "RX-78-2 高达（全武装组）",
+"zhHKCN": true
+},
+{
+"id": "eg-27",
+"zh": "RX-78 鋼彈［自由上色模型］",
+"ja": "ガンダムベース限定 RX-78 ガンダム [ペインティングモデル]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2021-06",
+"price": 770,
+"channel": "gbase",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_3583/",
+"sprite": [
+0,
+26
+],
+"zhHK": "RX-78 高達［自由上色模型］",
+"zhCN": "RX-78 高达［自由上色模型］",
+"zhHKCN": true
+},
+{
+"id": "eg-28",
+"zh": "RX-78-2 鋼彈",
+"ja": "RX-78-2 ガンダム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2021-05",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_2984/",
+"reprints": [
+"2026-01",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+27
+],
+"zhHK": "RX-78-2 高達",
+"zhCN": "RX-78-2 高达",
+"zhHKCN": true
+},
+{
+"id": "eg-29",
+"zh": "RX-78-2 鋼彈（輕量袋裝 Ver.）",
+"ja": "RX-78-2 ガンダム (ライトパッケージVer.)",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-12",
+"price": 550,
+"channel": "general",
+"kind": "variant",
+"line": "EG",
+"url": "https://bandai-hobby.net/item/01_3290/",
+"sprite": [
+0,
+28
+],
+"zhHK": "RX-78-2 高達（輕量袋裝 Ver.）",
+"zhCN": "RX-78-2 高达（轻量袋装 Ver.）",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/eg-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

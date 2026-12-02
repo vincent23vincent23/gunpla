@@ -1,0 +1,909 @@
+{
+"grade": "SDCS",
+"gradeName": "SD GUNDAM CROSS SILHOUETTE",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "sdcs-000",
+"zh": "全能攻擊自由鋼彈",
+"ja": "マイティーストライクフリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED FREEDOM",
+"release": "2024-09",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_5275/",
+"sprite": [
+0,
+0
+],
+"zhHK": "全能突擊自由高達",
+"zhCN": "非凡强袭自由高达"
+},
+{
+"id": "sdcs-001",
+"zh": "異靈鋼彈",
+"ja": "ガンダムキャリバーン",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2024-06",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_5191/",
+"sprite": [
+0,
+1
+],
+"zhHK": "異靈高達",
+"zhCN": "异灵高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-002",
+"zh": "F9之1改",
+"ja": "F9ノ1改",
+"model": "",
+"series": "鋼彈創鬥元宇宙",
+"release": "2023-11",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_5014/",
+"nextReprint": "2027-06",
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "sdcs-003",
+"zh": "獨角獸鋼彈2號機 報喪女妖（破壞模式）＆報喪女妖 命運女神型 零件套組",
+"ja": "ユニコーンガンダム2号機バンシィ(デストロイモード)&バンシィ・ノルン パーツセット",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2023-07",
+"price": 2200,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_4893/",
+"sprite": [
+0,
+3
+],
+"zhHK": "獨角獸高達2號機 報喪女妖（破壞模式）＆報喪女妖 命運女神型 零件套組",
+"zhCN": "独角兽高达2号机 报丧女妖（破坏模式）＆报丧女妖 命运女神型 零件套组",
+"zhHKCN": true
+},
+{
+"id": "sdcs-004",
+"zh": "龍捲風鋼彈",
+"ja": "トルネードガンダム",
+"model": "",
+"series": "鋼彈系列",
+"release": "2023-04",
+"price": 1760,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_4377/",
+"sprite": [
+0,
+4
+],
+"zhHK": "龍捲風高達",
+"zhCN": "龙卷风高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-005",
+"zh": "RX-78-2 鋼彈（CROSS SILHOUETTE 骨架 Ver.）［鋼彈基地配色］",
+"ja": "ガンダムベース限定 RX-78-2 ガンダム(クロスシルエットフレームVer.)[ガンダムベースカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2022-03",
+"price": 1320,
+"channel": "gbase",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_4132/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+5
+],
+"zhHK": "RX-78-2 高達（CROSS SILHOUETTE 骨架 Ver.）［高達基地配色］",
+"zhCN": "RX-78-2 高达（CROSS SILHOUETTE 骨架 Ver.）［高达基地配色］",
+"zhHKCN": true
+},
+{
+"id": "sdcs-006",
+"zh": "天狼王型獵魔鋼彈［透明配色］",
+"ja": "ガンダムベース限定 ガンダムバルバトスルプスレクス[クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2021-07",
+"price": 1760,
+"channel": "gbase",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3686/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+6
+],
+"zhHK": "天狼王型巴巴托斯高達［透明配色］",
+"zhCN": "天狼王型巴巴托斯高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "sdcs-007",
+"zh": "HELLO KITTY／薩克Ⅱ［透明配色］",
+"ja": "ハローキティ/ザクII[SDガンダムクロスシルエット][クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2021-04",
+"price": 2750,
+"channel": "event",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3495/",
+"sprite": [
+0,
+7
+],
+"zhHK": "HELLO KITTY／渣古Ⅱ［透明配色］",
+"zhCN": "HELLO KITTY／扎古Ⅱ［透明配色］"
+},
+{
+"id": "sdcs-008",
+"zh": "骷髏鋼彈X1（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"ja": "クロスボーン・ガンダムX1(クロスシルエットフレームVer.)[クリアカラー]",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2021-03",
+"price": 1320,
+"channel": "event",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3459/",
+"sprite": [
+0,
+8
+],
+"zhHK": "海盜高達X1（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhCN": "海盗高达X1（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "sdcs-009",
+"zh": "飛翼鋼彈零式 EW（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"ja": "ウイングガンダムゼロEW(クロスシルエットフレームVer.)[クリアカラー]",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2020-12",
+"price": 1320,
+"channel": "event",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3371/",
+"sprite": [
+0,
+9
+],
+"zhHK": "飛翼高達零式 EW（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhCN": "飞翼高达零式 EW（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "sdcs-010",
+"zh": "RX-78F00 鋼彈",
+"ja": "RX-78F00 ガンダム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-12",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3321/",
+"sprite": [
+0,
+10
+],
+"zhHK": "RX-78F00 高達",
+"zhCN": "RX-78F00 高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-011",
+"zh": "HELLO KITTY／薩克Ⅱ",
+"ja": "ハローキティ/ザクII[SDガンダムクロスシルエット]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-12",
+"price": 2750,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3295/",
+"sprite": [
+0,
+11
+],
+"zhHK": "HELLO KITTY／渣古Ⅱ",
+"zhCN": "HELLO KITTY／扎古Ⅱ"
+},
+{
+"id": "sdcs-012",
+"zh": "HELLO KITTY／夏亞專用薩克Ⅱ",
+"ja": "ハローキティ/シャア専用ザクII[SDガンダムクロスシルエット]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-12",
+"price": 2750,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_3294/",
+"sprite": [
+0,
+12
+],
+"zhHK": "HELLO KITTY／馬沙專用渣古Ⅱ",
+"zhCN": "HELLO KITTY／夏亚专用扎古Ⅱ"
+},
+{
+"id": "sdcs-013",
+"zh": "體型擴充組 2［白色］",
+"ja": "シルエットブースター2 [ホワイト]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2020-09",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2849/",
+"sprite": [
+0,
+13
+]
+},
+{
+"id": "sdcs-014",
+"zh": "RX-78-2 鋼彈＆夏亞專用薩克Ⅱ",
+"ja": "RX-78-2 ガンダム&シャア専用ザクII",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-07",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2806/",
+"sprite": [
+0,
+14
+],
+"zhHK": "RX-78-2 高達＆馬沙專用渣古Ⅱ",
+"zhCN": "RX-78-2 高达＆夏亚专用扎古Ⅱ"
+},
+{
+"id": "sdcs-015",
+"zh": "夏亞專用薩克Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"ja": "シャア専用ザクII(クロスシルエットフレームVer.) [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-06",
+"price": 1100,
+"channel": "event",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2831/",
+"sprite": [
+0,
+15
+],
+"zhHK": "馬沙專用渣古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhCN": "夏亚专用扎古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］"
+},
+{
+"id": "sdcs-016",
+"zh": "鳳凰鋼彈",
+"ja": "フェニックスガンダム",
+"model": "",
+"series": "鋼彈系列",
+"release": "2020-06",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2752/",
+"sprite": [
+0,
+16
+],
+"zhHK": "鳳凰高達",
+"zhCN": "凤凰高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-017",
+"zh": "天狼王型獵魔鋼彈",
+"ja": "ガンダムバルバトスルプスレクス",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2020-04",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2711/",
+"sprite": [
+0,
+17
+],
+"zhHK": "天狼王型巴巴托斯高達",
+"zhCN": "天狼王型巴巴托斯高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-018",
+"zh": "大地鋼彈",
+"ja": "アースリィガンダム",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰 Re:RISE",
+"release": "2020-02",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2590/",
+"sprite": [
+0,
+18
+],
+"zhHK": "大地高達",
+"zhCN": "大地高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-019",
+"zh": "體型擴充組［紅色］",
+"ja": "シルエットブースター[レッド]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2020-01",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2570/",
+"sprite": [
+0,
+19
+]
+},
+{
+"id": "sdcs-020",
+"zh": "體型擴充組［綠色］",
+"ja": "シルエットブースター[グリーン]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2020-01",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2569/",
+"sprite": [
+0,
+20
+]
+},
+{
+"id": "sdcs-021",
+"zh": "CROSS SILHOUETTE 骨架［紅色］",
+"ja": "フレーム[レッド]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2020-01",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2568/",
+"sprite": [
+0,
+21
+]
+},
+{
+"id": "sdcs-022",
+"zh": "CROSS SILHOUETTE 骨架［綠色］",
+"ja": "フレーム[グリーン]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2020-01",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2567/",
+"sprite": [
+0,
+22
+]
+},
+{
+"id": "sdcs-023",
+"zh": "夏亞專用薩克Ⅱ",
+"ja": "シャア専用ザクII",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2566/",
+"sprite": [
+0,
+23
+],
+"zhHK": "馬沙專用渣古Ⅱ",
+"zhCN": "夏亚专用扎古Ⅱ"
+},
+{
+"id": "sdcs-024",
+"zh": "飛翼鋼彈零式 EW",
+"ja": "ウイングガンダムゼロEW",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2019-11",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2494/",
+"sprite": [
+0,
+24
+],
+"zhHK": "飛翼高達零式 EW",
+"zhCN": "飞翼高达零式 EW",
+"zhHKCN": true
+},
+{
+"id": "sdcs-025",
+"zh": "RX-78-3 G-3 鋼彈（CROSS SILHOUETTE 骨架 Ver.）",
+"ja": "ガンダムベース限定 RX-78-3 G-3ガンダム(クロスシルエットフレームVer.)",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2019-08",
+"price": 1100,
+"channel": "gbase",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2460/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+25
+],
+"zhHK": "RX-78-3 G-3 高達（CROSS SILHOUETTE 骨架 Ver.）",
+"zhCN": "RX-78-3 G-3 高达（CROSS SILHOUETTE 骨架 Ver.）",
+"zhHKCN": true
+},
+{
+"id": "sdcs-026",
+"zh": "體型擴充組［灰色］",
+"ja": "シルエットブースター[グレー]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2019-08",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2376/",
+"sprite": [
+0,
+26
+]
+},
+{
+"id": "sdcs-027",
+"zh": "獨角獸鋼彈（破壞模式）",
+"ja": "ユニコーンガンダム(デストロイモード)",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2019-08",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2374/",
+"sprite": [
+0,
+27
+],
+"zhHK": "獨角獸高達（破壞模式）",
+"zhCN": "独角兽高达（破坏模式）",
+"zhHKCN": true
+},
+{
+"id": "sdcs-028",
+"zh": "薩克Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"ja": "ザクII(クロスシルエットフレームVer.) [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2019-06",
+"price": 1100,
+"channel": "event",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2356/",
+"sprite": [
+0,
+28
+],
+"zhHK": "渣古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhCN": "扎古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］"
+},
+{
+"id": "sdcs-029",
+"zh": "Z鋼彈（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"ja": "ゼータガンダム(クロスシルエットフレームVer.) [クリアカラー]",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2019-05",
+"price": 1320,
+"channel": "event",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2324/",
+"sprite": [
+0,
+29
+],
+"zhHK": "Z高達（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhCN": "Z高达（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "sdcs-030",
+"zh": "夜鶯［特殊鍍膜］",
+"ja": "ガンダムベース限定 ナイチンゲール [スペシャルコーティング]",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2019-05",
+"price": 4180,
+"channel": "gbase",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2321/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+30
+]
+},
+{
+"id": "sdcs-031",
+"zh": "體型擴充組［白色］",
+"ja": "シルエットブースター[ホワイト]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2019-05",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2250/",
+"sprite": [
+0,
+31
+]
+},
+{
+"id": "sdcs-032",
+"zh": "陸戰型鋼彈",
+"ja": "陸戦型ガンダム",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2019-05",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2249/",
+"sprite": [
+0,
+32
+],
+"zhHK": "陸戰型高達",
+"zhCN": "陆战型高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-033",
+"zh": "西斯克德（迪坦斯配色）",
+"ja": "シスクード(ティターンズカラー)",
+"model": "",
+"series": "SD鋼彈 G世代：獨眼鋼彈（遊戲）",
+"release": "2019-04",
+"price": 1540,
+"channel": "general",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2179/",
+"sprite": [
+0,
+33
+]
+},
+{
+"id": "sdcs-034",
+"zh": "西斯克德",
+"ja": "シスクード",
+"model": "",
+"series": "SD鋼彈 G世代：獨眼鋼彈（遊戲）",
+"release": "2019-04",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2178/",
+"sprite": [
+0,
+34
+]
+},
+{
+"id": "sdcs-035",
+"zh": "自由鋼彈",
+"ja": "フリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2019-02",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2092/",
+"sprite": [
+0,
+35
+],
+"zhHK": "自由高達",
+"zhCN": "自由高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-036",
+"zh": "獨角獸鋼彈3號機 鳳凰（破壞模式）（敘事 Ver.）",
+"ja": "ユニコーンガンダム3号機 フェネクス (デストロイモード) (ナラティブVer.)",
+"model": "",
+"series": "機動戰士鋼彈NT",
+"release": "2018-12",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2026/",
+"sprite": [
+0,
+36
+],
+"zhHK": "獨角獸高達3號機 鳳凰（破壞模式）（敘事 Ver.）",
+"zhCN": "独角兽高达3号机 凤凰（破坏模式）（叙事 Ver.）",
+"zhHKCN": true
+},
+{
+"id": "sdcs-037",
+"zh": "RX-78-2 鋼彈［透明配色］",
+"ja": "ガンダムベース限定 RX-78-2 ガンダム[クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2018-10",
+"price": 1320,
+"channel": "gbase",
+"kind": "variant",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_2042/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+37
+],
+"zhHK": "RX-78-2 高達［透明配色］",
+"zhCN": "RX-78-2 高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "sdcs-038",
+"zh": "王牌潛網型00鋼彈",
+"ja": "ガンダムダブルオーダイバーエース",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰",
+"release": "2018-10",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1989/",
+"sprite": [
+0,
+38
+],
+"zhHK": "王牌潛網型00高達",
+"zhCN": "王牌潜网型00高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-039",
+"zh": "Z鋼彈",
+"ja": "ゼータガンダム",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2018-08",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1416/",
+"sprite": [
+0,
+39
+],
+"zhHK": "Z高達",
+"zhCN": "Z高达",
+"zhHKCN": true
+},
+{
+"id": "sdcs-040",
+"zh": "CROSS SILHOUETTE 骨架［灰色］",
+"ja": "フレーム[グレー]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2018-07",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1402/",
+"sprite": [
+0,
+40
+]
+},
+{
+"id": "sdcs-041",
+"zh": "薩克Ⅱ",
+"ja": "ザクII",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2018-07",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1401/",
+"sprite": [
+0,
+41
+],
+"zhHK": "渣古Ⅱ",
+"zhCN": "扎古Ⅱ"
+},
+{
+"id": "sdcs-042",
+"zh": "RX-78-2 鋼彈＆CROSS SILHOUETTE 骨架套組",
+"ja": "RX-78-2 ガンダム & クロスシルエットフレーム セット",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2018-06",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1361/",
+"sprite": [
+0,
+42
+],
+"zhHK": "RX-78-2 高達＆CROSS SILHOUETTE 骨架套組",
+"zhCN": "RX-78-2 高达＆CROSS SILHOUETTE 骨架套组",
+"zhHKCN": true
+},
+{
+"id": "sdcs-043",
+"zh": "CROSS SILHOUETTE 骨架［白色］",
+"ja": "フレーム[ホワイト]",
+"model": "",
+"series": "鋼彈系列",
+"release": "2018-06",
+"price": 660,
+"channel": "general",
+"kind": "option",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1360/",
+"sprite": [
+0,
+43
+]
+},
+{
+"id": "sdcs-044",
+"zh": "夜鶯",
+"ja": "ナイチンゲール",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2018-06",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1359/",
+"sprite": [
+0,
+44
+]
+},
+{
+"id": "sdcs-045",
+"zh": "骷髏鋼彈X1",
+"ja": "クロスボーン・ガンダムX1",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2018-06",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1358/",
+"sprite": [
+0,
+45
+],
+"zhHK": "海盜高達X1",
+"zhCN": "海盗高达X1",
+"zhHKCN": true
+},
+{
+"id": "sdcs-046",
+"zh": "RX-78-2 鋼彈",
+"ja": "RX-78-2 ガンダム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2018-06",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDCS",
+"url": "https://bandai-hobby.net/item/01_1357/",
+"sprite": [
+0,
+46
+],
+"zhHK": "RX-78-2 高達",
+"zhCN": "RX-78-2 高达",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/sdcs-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

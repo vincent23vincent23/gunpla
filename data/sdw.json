@@ -1,0 +1,994 @@
+{
+"grade": "SDW HEROES",
+"gradeName": "SD GUNDAM WORLD HEROES",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "sdw-000",
+"zh": "復活輝羅鋼 DX 套組［特殊鍍膜］",
+"ja": "復活輝羅鋼 DXセット [スペシャルコーティング]",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2027-01",
+"price": 5720,
+"channel": "pb",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://p-bandai.jp/item/item-1000254424/",
+"sprite": [
+0,
+0
+],
+"twUrl": "https://p-bandai.com/tw/item/A2857425001"
+},
+{
+"id": "sdw-001",
+"zh": "GF正義女神鋼彈F型",
+"ja": "GF ガンダムアストレア タイプ-F",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2025-03",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5472/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+1
+],
+"zhHK": "GF正義女神高達F型",
+"zhCN": "GF正义女神高达F型",
+"zhHKCN": true
+},
+{
+"id": "sdw-002",
+"zh": "GF正義女神鋼彈B型",
+"ja": "GF ガンダムアストレア タイプ-B",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2025-03",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5471/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+2
+],
+"zhHK": "GF正義女神高達B型",
+"zhCN": "GF正义女神高达B型",
+"zhHKCN": true
+},
+{
+"id": "sdw-003",
+"zh": "隊長量子型GF",
+"ja": "キャプテンクアンタ GF",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2025-03",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5470/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+3
+]
+},
+{
+"id": "sdw-004",
+"zh": "Superior Formula 最終龍［透明配色］",
+"ja": "スペリオルフォーミュラー ファイナルドラゴン[クリアカラー]",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2024-09",
+"price": 5280,
+"channel": "event",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5347/",
+"sprite": [
+0,
+4
+]
+},
+{
+"id": "sdw-005",
+"zh": "天下無雙大將軍",
+"ja": "天下無双大将軍",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2024-03",
+"price": 1760,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5087/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥2,090",
+"sprite": [
+0,
+5
+]
+},
+{
+"id": "sdw-006",
+"zh": "第78代武者頑駄無",
+"ja": "78代目武者頑駄無",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2024-02",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5077/",
+"reprints": [
+"2026-04"
+],
+"lastReprint": "2026-04",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+6
+]
+},
+{
+"id": "sdw-007",
+"zh": "隱密風靈鋼彈",
+"ja": "隠密ガンダムエアリアル",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2024-02",
+"price": 1760,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5076/",
+"reprints": [
+"2026-03",
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+7
+],
+"zhHK": "隱密風靈高達",
+"zhCN": "隐密风灵高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-008",
+"zh": "信長專用戰馬",
+"ja": "信長専用軍馬",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-12",
+"price": 1375,
+"channel": "general",
+"kind": "option",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_5017/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+8
+]
+},
+{
+"id": "sdw-009",
+"zh": "英雄再臨!復活的悟空脈衝鋼彈＆三藏攻擊自由鋼彈套組",
+"ja": "ヒーロー再臨! 復活の悟空インパルスガンダム & 三蔵ストライクフリーダムガンダム セット",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-11",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4995/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+9
+],
+"zhHK": "英雄再臨!復活的悟空脈衝高達＆三藏突擊自由高達套組",
+"zhCN": "英雄再临!复活的悟空脉冲高达＆三藏强袭自由高达套组"
+},
+{
+"id": "sdw-010",
+"zh": "Superior Formula 最終龍",
+"ja": "スペリオルフォーミュラー ファイナルドラゴン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-10",
+"price": 4950,
+"channel": "pb",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://p-bandai.jp/item/item-1000193966/",
+"sprite": [
+0,
+10
+],
+"twUrl": "https://p-bandai.com/tw/item/A2628916003"
+},
+{
+"id": "sdw-011",
+"zh": "主宰闇之魔龍",
+"ja": "ドミナントスペリオル ダークネスドラゴン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-03",
+"price": 1650,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4336/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+11
+]
+},
+{
+"id": "sdw-012",
+"zh": "透明配色套組III",
+"ja": "クリアカラーセットIII",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-02",
+"price": 2420,
+"channel": "event",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4634/",
+"sprite": [
+0,
+12
+]
+},
+{
+"id": "sdw-013",
+"zh": "無限正義異變龍",
+"ja": "オルタナティブジャスティス インフィニットドラゴン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-02",
+"price": 1650,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4312/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+13
+]
+},
+{
+"id": "sdw-014",
+"zh": "高級打擊自由龍",
+"ja": "スペリオルストライク フリーダムドラゴン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2023-01",
+"price": 1650,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4294/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+14
+]
+},
+{
+"id": "sdw-015",
+"zh": "孫權異端鋼彈 赫炎翔虎",
+"ja": "孫権ガンダムアストレイ 赫炎翔虎",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-11",
+"price": 1210,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4220/",
+"sprite": [
+0,
+15
+],
+"zhHK": "孫權迷惘高達 赫炎翔虎",
+"zhCN": "孙权异端高达 赫炎翔虎"
+},
+{
+"id": "sdw-016",
+"zh": "黑暗閃光霸者龍",
+"ja": "ダークグラスパードラゴン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-10",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4217/",
+"sprite": [
+0,
+16
+]
+},
+{
+"id": "sdw-017",
+"zh": "趙雲00鋼彈 指揮官外裝",
+"ja": "趙雲ダブルオーガンダム コマンドパッケージ",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-09",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4180/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+17
+],
+"zhHK": "趙雲00高達 指揮官外裝",
+"zhCN": "赵云00高达 指挥官外装",
+"zhHKCN": true
+},
+{
+"id": "sdw-018",
+"zh": "透明配色套組II",
+"ja": "クリアカラーセットII",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-08",
+"price": 2420,
+"channel": "event",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4279/",
+"sprite": [
+0,
+18
+]
+},
+{
+"id": "sdw-019",
+"zh": "克麗奧佩托拉丘貝雷",
+"ja": "クレオパトラキュベレイ",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-08",
+"price": 770,
+"channel": "event",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4278/",
+"sprite": [
+0,
+19
+],
+"zhHK": "克麗奧佩托拉卡碧尼",
+"zhCN": "克丽奥佩托拉卡碧尼",
+"zhHKCN": true
+},
+{
+"id": "sdw-020",
+"zh": "閃光霸者龍",
+"ja": "シャイングラスパードラゴン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-08",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4173/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+20
+]
+},
+{
+"id": "sdw-021",
+"zh": "萊夫鋼彈GP04",
+"ja": "レイフガンダムGP04",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-08",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4172/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥1,210",
+"sprite": [
+0,
+21
+],
+"zhHK": "萊夫高達GP04",
+"zhCN": "莱夫高达GP04",
+"zhHKCN": true
+},
+{
+"id": "sdw-022",
+"zh": "術士神盾鋼彈",
+"ja": "ウォーロックイージスガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-07",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4162/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+22
+],
+"zhHK": "術士神盾高達",
+"zhCN": "术士神盾高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-023",
+"zh": "戰馬 騎士世界Ver.",
+"ja": "軍馬 ナイトワールド Ver.",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-06",
+"price": 770,
+"channel": "general",
+"kind": "option",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3774/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+23
+]
+},
+{
+"id": "sdw-024",
+"zh": "才藏δχ鋼彈",
+"ja": "才蔵ガンダムデルタカイ",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-06",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3773/",
+"sprite": [
+0,
+24
+],
+"zhHK": "才藏δχ高達",
+"zhCN": "才藏δχ高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-025",
+"zh": "悟空脈衝鋼彈 DX 套組 暗黑 Ver.",
+"ja": "悟空インパルスガンダムDXセット ダークVer.",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-05",
+"price": 1870,
+"channel": "event",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_4208/",
+"sprite": [
+0,
+25
+],
+"zhHK": "悟空脈衝高達 DX 套組 暗黑 Ver.",
+"zhCN": "悟空脉冲高达 DX 套组 暗黑 Ver.",
+"zhHKCN": true
+},
+{
+"id": "sdw-026",
+"zh": "騎士攻擊鋼彈",
+"ja": "ナイトストライクガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-05",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3756/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+26
+],
+"zhHK": "騎士突擊高達",
+"zhCN": "骑士强袭高达"
+},
+{
+"id": "sdw-027",
+"zh": "羅賓漢鋼彈AGE-2",
+"ja": "ロビンフッドガンダムAGE-2",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-05",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3755/",
+"sprite": [
+0,
+27
+],
+"zhHK": "羅賓漢高達AGE-2",
+"zhCN": "罗宾汉高达AGE-2",
+"zhHKCN": true
+},
+{
+"id": "sdw-028",
+"zh": "凱撒傳說鋼彈",
+"ja": "シーザーレジェンドガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-04",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3748/",
+"sprite": [
+0,
+28
+],
+"zhHK": "凱撒傳說高達",
+"zhCN": "凯撒传说高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-029",
+"zh": "亞瑟鋼彈Mk-III",
+"ja": "アーサーガンダムMk-III",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3745/",
+"sprite": [
+0,
+29
+],
+"zhHK": "亞瑟高達Mk-III",
+"zhCN": "亚瑟高达Mk-III",
+"zhHKCN": true
+},
+{
+"id": "sdw-030",
+"zh": "龍尊劉備獨角獸鋼彈",
+"ja": "龍尊劉備ユニコーンガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-01",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3787/",
+"sprite": [
+0,
+30
+],
+"zhHK": "龍尊劉備獨角獸高達",
+"zhCN": "龙尊刘备独角兽高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-031",
+"zh": "齊天大聖悟空脈衝鋼彈 鬥戰勝佛",
+"ja": "斉天大聖悟空インパルスガンダム-闘戦勝仏-",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2022-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3786/",
+"sprite": [
+0,
+31
+],
+"zhHK": "齊天大聖悟空脈衝高達 鬥戰勝佛",
+"zhCN": "齐天大圣悟空脉冲高达 斗战胜佛",
+"zhHKCN": true
+},
+{
+"id": "sdw-032",
+"zh": "窮奇攻擊自由鋼彈",
+"ja": "窮奇ストライクフリーダムガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-12",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3681/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥1,210",
+"sprite": [
+0,
+32
+],
+"zhHK": "窮奇突擊自由高達",
+"zhCN": "穷奇强袭自由高达"
+},
+{
+"id": "sdw-033",
+"zh": "克麗奧佩托拉丘貝雷 黑暗面具Ver.",
+"ja": "クレオパトラキュベレイ ダークマスクVer.",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-12",
+"price": 880,
+"channel": "general",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3643/",
+"reprints": [
+"2026-05"
+],
+"lastReprint": "2026-05",
+"sprite": [
+0,
+33
+],
+"zhHK": "克麗奧佩托拉卡碧尼 黑暗面具Ver.",
+"zhCN": "克丽奥佩托拉卡碧尼 黑暗面具Ver.",
+"zhHKCN": true
+},
+{
+"id": "sdw-034",
+"zh": "翠綠暴風隊員",
+"ja": "ヴェルデバスター隊員",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-10",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3527/",
+"sprite": [
+0,
+34
+]
+},
+{
+"id": "sdw-035",
+"zh": "警官翠綠暴風鋼彈DX套組",
+"ja": "サージェントヴェルデバスターガンダムDXセット",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-10",
+"price": 2200,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3526/",
+"sprite": [
+0,
+35
+],
+"zhHK": "警官翠綠暴風高達DX套組",
+"zhCN": "警官翠绿暴风高达DX套组",
+"zhHKCN": true
+},
+{
+"id": "sdw-036",
+"zh": "信長次代鋼彈 暗黑面具Ver.",
+"ja": "信長ガンダムエピオン ダークマスクVer.",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-10",
+"price": 990,
+"channel": "general",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3525/",
+"reprints": [
+"2026-05"
+],
+"lastReprint": "2026-05",
+"sprite": [
+0,
+36
+],
+"zhHK": "信長次代高達 暗黑面具Ver.",
+"zhCN": "信长次代高达 暗黑面具Ver.",
+"zhHKCN": true
+},
+{
+"id": "sdw-037",
+"zh": "亞森X鋼彈",
+"ja": "アルセーヌガンダムX",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-10",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3518/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥990",
+"sprite": [
+0,
+37
+],
+"zhHK": "亞森X高達",
+"zhCN": "亚森X高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-038",
+"zh": "悟空脈衝鋼彈 DX套組",
+"ja": "悟空インパルスガンダムDXセット",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-09",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3517/",
+"nextReprint": "2027-02",
+"nextReprintNote": "再版定價 ¥1,870",
+"sprite": [
+0,
+38
+],
+"zhHK": "悟空脈衝高達 DX套組",
+"zhCN": "悟空脉冲高达 DX套组",
+"zhHKCN": true
+},
+{
+"id": "sdw-039",
+"zh": "透明配色套組",
+"ja": "クリアカラーセット",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-08",
+"price": 2970,
+"channel": "event",
+"kind": "variant",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3639/",
+"sprite": [
+0,
+39
+]
+},
+{
+"id": "sdw-040",
+"zh": "曹操飛翼鋼彈 倚聖之裝",
+"ja": "曹操ウイングガンダム 倚聖の装",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-08",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3507/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥1,210",
+"sprite": [
+0,
+40
+],
+"zhHK": "曹操飛翼高達 倚聖之裝",
+"zhCN": "曹操飞翼高达 倚圣之装",
+"zhHKCN": true
+},
+{
+"id": "sdw-041",
+"zh": "佐助δ鋼彈",
+"ja": "佐助デルタガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-06",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3402/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+41
+],
+"zhHK": "佐助δ高達",
+"zhCN": "佐助δ高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-042",
+"zh": "戰馬",
+"ja": "軍馬",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-06",
+"price": 770,
+"channel": "general",
+"kind": "option",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3401/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+42
+]
+},
+{
+"id": "sdw-043",
+"zh": "愛德華V二型",
+"ja": "エドワードセカンドV",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-05",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3404/",
+"sprite": [
+0,
+43
+]
+},
+{
+"id": "sdw-044",
+"zh": "班傑明V2鋼彈",
+"ja": "ベンジャミンV2ガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-05",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3403/",
+"sprite": [
+0,
+44
+],
+"zhHK": "班傑明V2高達",
+"zhCN": "班杰明V2高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-045",
+"zh": "警官翠綠暴風鋼彈",
+"ja": "サージェントヴェルデバスターガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-04",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3407/",
+"sprite": [
+0,
+45
+],
+"zhHK": "警官翠綠暴風高達",
+"zhCN": "警官翠绿暴风高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-046",
+"zh": "信長次代鋼彈",
+"ja": "信長ガンダムエピオン",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-04",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3406/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥1,100",
+"sprite": [
+0,
+46
+],
+"zhHK": "信長次代高達",
+"zhCN": "信长次代高达",
+"zhHKCN": true
+},
+{
+"id": "sdw-047",
+"zh": "悟空脈衝鋼彈",
+"ja": "悟空インパルスガンダム",
+"model": "",
+"series": "SD鋼彈世界 群英集",
+"release": "2021-04",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "SDW HEROES",
+"url": "https://bandai-hobby.net/item/01_3405/",
+"reprints": [
+"2026-02"
+],
+"lastReprint": "2026-02",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+47
+],
+"zhHK": "悟空脈衝高達",
+"zhCN": "悟空脉冲高达",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/sdw-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

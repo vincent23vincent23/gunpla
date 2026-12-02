@@ -1,0 +1,657 @@
+{
+"grade": "RE/100",
+"gradeName": "REBORN-ONE HUNDRED",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "re100-00",
+"zh": "迪南・佐恩",
+"ja": "デナン・ゾン",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "2026-08",
+"price": 3300,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000250022/",
+"sprite": [
+0,
+0
+],
+"twUrl": "https://p-bandai.com/tw/item/A2815194002"
+},
+{
+"id": "re100-01",
+"zh": "迪南・肯",
+"ja": "デナン・ゲー",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "2025-10",
+"price": 3300,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000236998/",
+"sprite": [
+0,
+1
+]
+},
+{
+"id": "re100-02",
+"zh": "亞克托・德卡（裘尼機）［特殊鍍膜］",
+"ja": "ヤクト・ドーガ (ギュネイ・ガス機) [スペシャルコーティング]",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2022-11",
+"price": 10890,
+"channel": "other",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_4366/",
+"channelNote": "GUNDAM SIDE-F 限定",
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "re100-03",
+"zh": "林德蟲鋼彈",
+"ja": "ガンダムリントヴルム",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰",
+"release": "2022-02",
+"price": 6050,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_3892/",
+"sprite": [
+0,
+3
+],
+"zhHK": "林德蟲高達",
+"zhCN": "林德虫高达",
+"zhHKCN": true
+},
+{
+"id": "re100-04",
+"zh": "比基納・基娜［Extra Finish］",
+"ja": "ビギナ・ギナ ［エクストラフィニッシュ］",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "2021-07",
+"price": 7810,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_3484/",
+"sprite": [
+0,
+4
+]
+},
+{
+"id": "re100-05",
+"zh": "比基納・基娜II（木星決戰仕樣）",
+"ja": "ビギナ・ギナII（木星決戦仕様）",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2021-04",
+"price": 4620,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000154150/",
+"sprite": [
+0,
+5
+],
+"twUrl": "https://p-bandai.com/tw/item/A2555447001"
+},
+{
+"id": "re100-06",
+"zh": "陸戰型鋼伊吉（藍鳥隊仕樣）",
+"ja": "ガンイージ 陸戦タイプ（ブルーバード隊仕様）",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2020-07",
+"price": 3850,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000144297/",
+"sprite": [
+0,
+6
+],
+"twUrl": "https://p-bandai.com/tw/item/A2523639002"
+},
+{
+"id": "re100-07",
+"zh": "夏克",
+"ja": "シャッコー",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2020-05",
+"price": 4180,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000142101/",
+"sprite": [
+0,
+7
+],
+"twUrl": "https://p-bandai.com/tw/item/A2505897002"
+},
+{
+"id": "re100-08",
+"zh": "鋼伊吉原型（出廠配色）",
+"ja": "ガンイージ・プロトタイプ（ロールアウトカラー）",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2020-01",
+"price": 4400,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_4058/",
+"note": "2020 年首次販售定價 ¥3,850，PB 再販為 ¥4,400",
+"sprite": [
+0,
+8
+]
+},
+{
+"id": "re100-09",
+"zh": "比基納・傑拉",
+"ja": "ビギナ・ゼラ",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2019-11",
+"price": 4840,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000138149/",
+"sprite": [
+0,
+9
+],
+"twUrl": "https://p-bandai.com/tw/item/A2464723003"
+},
+{
+"id": "re100-10",
+"zh": "薩克II改",
+"ja": "ザクII改",
+"model": "",
+"series": "機動戰士鋼彈0080",
+"release": "2019-07",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_2260/",
+"no": "13",
+"sprite": [
+0,
+10
+],
+"zhHK": "渣古II改",
+"zhCN": "扎古II改"
+},
+{
+"id": "re100-11",
+"zh": "陸戰型鋼伊吉",
+"ja": "ガンイージ 陸戦タイプ",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2019-06",
+"price": 4400,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_2308/",
+"sprite": [
+0,
+11
+]
+},
+{
+"id": "re100-12",
+"zh": "比基納・基娜II",
+"ja": "ビギナ・ギナII",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2019-05",
+"price": 4070,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_2252/",
+"no": "12",
+"sprite": [
+0,
+12
+]
+},
+{
+"id": "re100-13",
+"zh": "89式基座承載機（UC Ver.）",
+"ja": "８９式ベース・ジャバー（ユニコーンVer.）",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2019-04",
+"price": 3300,
+"channel": "pb",
+"kind": "option",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000131829/",
+"sprite": [
+0,
+13
+],
+"twUrl": "https://p-bandai.com/tw/item/A2456840003"
+},
+{
+"id": "re100-14",
+"zh": "鋼布拉斯塔",
+"ja": "ガンブラスター",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2019-03",
+"price": 4400,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_2158/",
+"sprite": [
+0,
+14
+]
+},
+{
+"id": "re100-15",
+"zh": "亞克托・德卡（奎絲・艾爾機）",
+"ja": "ヤクト・ドーガ（クェス・エア機）",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2019-01",
+"price": 5390,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000129742/",
+"sprite": [
+0,
+15
+],
+"twUrl": "https://p-bandai.com/tw/item/A2443698006"
+},
+{
+"id": "re100-16",
+"zh": "鋼伊吉",
+"ja": "ガンイージ",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2018-12",
+"price": 3850,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_2029/",
+"no": "11",
+"sprite": [
+0,
+16
+]
+},
+{
+"id": "re100-17",
+"zh": "比基納・基娜（貝拉・羅娜 特別版）",
+"ja": "ビギナ・ギナ （ベラ・ロナ スペシャル）",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "2018-11",
+"price": 4400,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000127258/",
+"sprite": [
+0,
+17
+],
+"twUrl": "https://p-bandai.com/tw/item/A2435743003"
+},
+{
+"id": "re100-18",
+"zh": "89式基座承載機",
+"ja": "８９式ベース・ジャバー",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2018-10",
+"price": 3300,
+"channel": "pb",
+"kind": "option",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000127034/",
+"sprite": [
+0,
+18
+],
+"twUrl": "https://p-bandai.com/tw/item/A2440866002"
+},
+{
+"id": "re100-19",
+"zh": "亞克托・德卡（裘尼機）",
+"ja": "ヤクト・ドーガ（ギュネイ・ガス機）",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2018-09",
+"price": 4950,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_1882/",
+"no": "10",
+"nextReprint": "2027-Q1",
+"nextReprintNote": "再版定價 ¥5,500",
+"sprite": [
+0,
+19
+]
+},
+{
+"id": "re100-20",
+"zh": "比基納・基娜",
+"ja": "ビギナ・ギナ",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "2018-06",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_1354/",
+"no": "09",
+"sprite": [
+0,
+20
+]
+},
+{
+"id": "re100-21",
+"zh": "鋼彈Mk-III 8號機",
+"ja": "ガンダムＭｋ-III ８号機",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2018-06",
+"price": 4400,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_1383/",
+"sprite": [
+0,
+21
+],
+"zhHK": "高達Mk-III 8號機",
+"zhCN": "高达Mk-III 8号机",
+"zhHKCN": true
+},
+{
+"id": "re100-22",
+"zh": "鋼加農偵察型（Z-MSV Ver.）",
+"ja": "ガンキャノン・ディテクター（Ｚ-ＭＳＶ Ｖｅｒ.）",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2018-04",
+"price": 4180,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000122956/",
+"sprite": [
+0,
+22
+],
+"twUrl": "https://p-bandai.com/tw/item/A2414832003"
+},
+{
+"id": "re100-23",
+"zh": "鋼加農偵察型",
+"ja": "ガンキャノン・ディテクター",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2018-02",
+"price": 4400,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_1251/",
+"no": "08",
+"sprite": [
+0,
+23
+]
+},
+{
+"id": "re100-24",
+"zh": "巴烏量產型",
+"ja": "バウ量産型",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "2017-09",
+"price": 3850,
+"channel": "pb",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000115723/",
+"sprite": [
+0,
+24
+],
+"twUrl": "https://p-bandai.com/tw/item/A2387405005"
+},
+{
+"id": "re100-25",
+"zh": "伊弗利特改［透明配色］",
+"ja": "イフリート改 [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈外傳 藍色命運",
+"release": "2017-08",
+"price": 3850,
+"channel": "event",
+"kind": "variant",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_1922/",
+"sprite": [
+0,
+25
+]
+},
+{
+"id": "re100-26",
+"zh": "悍馬・悍馬",
+"ja": "ハンマ・ハンマ",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "2017-07",
+"price": 4950,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_1054/",
+"no": "07",
+"sprite": [
+0,
+26
+]
+},
+{
+"id": "re100-27",
+"zh": "利巴烏",
+"ja": "リバウ",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-02",
+"price": 4620,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://p-bandai.jp/item/item-1000111478/",
+"sprite": [
+0,
+27
+],
+"twUrl": "https://p-bandai.com/tw/item/A2346795001"
+},
+{
+"id": "re100-28",
+"zh": "巴烏",
+"ja": "AMX-107 バウ",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "2016-11",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_746/",
+"no": "06",
+"nextReprint": "2026-12",
+"sprite": [
+0,
+28
+]
+},
+{
+"id": "re100-29",
+"zh": "伊弗利特 施奈德",
+"ja": "イフリート・シュナイド",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2016-09",
+"price": 4290,
+"channel": "pb",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_4031/",
+"sprite": [
+0,
+29
+]
+},
+{
+"id": "re100-30",
+"zh": "伊弗利特改",
+"ja": "イフリート改",
+"model": "",
+"series": "機動戰士鋼彈外傳 藍色命運",
+"release": "2016-04",
+"price": 3850,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_540/",
+"no": "05",
+"sprite": [
+0,
+30
+]
+},
+{
+"id": "re100-31",
+"zh": "狄傑",
+"ja": "ディジェ",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2015-06",
+"price": 3850,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_352/",
+"no": "04",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥4,400",
+"sprite": [
+0,
+31
+]
+},
+{
+"id": "re100-32",
+"zh": "鋼彈試作4號機 格貝拉",
+"ja": "ガンダム試作4号機 ガーベラ",
+"model": "",
+"series": "機動戰士鋼彈0083",
+"release": "2015-04",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_316/",
+"no": "03",
+"sprite": [
+0,
+32
+],
+"zhHK": "高達試作4號機 格貝拉",
+"zhCN": "高达试作4号机 格贝拉",
+"zhHKCN": true
+},
+{
+"id": "re100-33",
+"zh": "鋼彈Mk-III",
+"ja": "ガンダムMk-III",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2015-01",
+"price": 3850,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_265/",
+"no": "02",
+"sprite": [
+0,
+33
+],
+"zhHK": "高達Mk-III",
+"zhCN": "高达Mk-III",
+"zhHKCN": true
+},
+{
+"id": "re100-34",
+"zh": "MSN-04II 夜鶯",
+"ja": "MSN-04II ナイチンゲール",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2014-09",
+"price": 8800,
+"channel": "general",
+"kind": "kit",
+"line": "RE/100",
+"url": "https://bandai-hobby.net/item/01_187/",
+"no": "01",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥9,900；另公布 2027 年 1〜3 月（月份未定）再版",
+"sprite": [
+0,
+34
+]
+}
+],
+"sprite": {
+"prefix": "assets/sprites/re100-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

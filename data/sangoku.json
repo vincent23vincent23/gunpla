@@ -1,0 +1,783 @@
+{
+"grade": "三國創傑傳",
+"gradeName": "SD GUNDAM WORLD SANGOKU SOKETSUDEN",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "sangoku-000",
+"zh": "武聖關羽雲長ν鋼彈",
+"ja": "武聖関羽雲長νガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2794/",
+"reprints": [
+"2026-03",
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+0
+],
+"zhHK": "武聖關羽雲長ν高達",
+"zhCN": "武圣关羽云长ν高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-001",
+"zh": "炎皇張飛神鋼彈",
+"ja": "炎皇張飛ゴッドガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2793/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+1
+],
+"zhHK": "炎皇張飛神高達",
+"zhCN": "炎皇张飞神高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-002",
+"zh": "龍賢劉備獨角獸鋼彈",
+"ja": "龍賢劉備ユニコーンガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2792/",
+"reprints": [
+"2026-03",
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+2
+],
+"zhHK": "龍賢劉備獨角獸高達",
+"zhCN": "龙贤刘备独角兽高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-003",
+"zh": "大喬阿蒂米鋼彈／小喬GN弓兵",
+"ja": "大喬ガンダムアルテミー/小喬GNアーチャー",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2644/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+3
+],
+"zhHK": "大喬阿蒂米高達／小喬GN弓兵",
+"zhCN": "大乔阿蒂米高达／小乔GN弓兵",
+"zhHKCN": true
+},
+{
+"id": "sangoku-004",
+"zh": "甘寧骷髏鋼彈",
+"ja": "甘寧クロスボーンガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2643/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+4
+],
+"zhHK": "甘寧海盜高達",
+"zhCN": "甘宁海盗高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-005",
+"zh": "天霸曹操飛翼鋼彈",
+"ja": "天覇曹操ウイングガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2642/",
+"reprints": [
+"2026-02",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+5
+],
+"zhHK": "天霸曹操飛翼高達",
+"zhCN": "天霸曹操飞翼高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-006",
+"zh": "徐晃死神鋼彈",
+"ja": "徐晃ガンダムデスサイズ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2615/",
+"reprints": [
+"2026-01",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+6
+],
+"zhHK": "徐晃死神高達",
+"zhCN": "徐晃死神高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-007",
+"zh": "典韋尊者鋼彈",
+"ja": "典韋マスターガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-04",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2614/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+7
+],
+"zhHK": "典韋尊者高達",
+"zhCN": "典韦尊者高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-008",
+"zh": "太史慈決鬥鋼彈",
+"ja": "太史慈デュエルガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2507/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+8
+],
+"zhHK": "太史慈決鬥高達",
+"zhCN": "太史慈决斗高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-009",
+"zh": "孫策異端鋼彈",
+"ja": "孫策ガンダムアストレイ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2506/",
+"sprite": [
+0,
+9
+],
+"zhHK": "孫策迷惘高達",
+"zhCN": "孙策异端高达"
+},
+{
+"id": "sangoku-010",
+"zh": "夏侯淵托爾吉斯",
+"ja": "夏侯淵トールギス",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2505/",
+"sprite": [
+0,
+10
+],
+"zhHK": "夏侯淵多爾基斯"
+},
+{
+"id": "sangoku-011",
+"zh": "哈囉 SD 三國創傑傳 哈囉",
+"ja": "ハロプラ SD 三国創傑伝 ハロ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2355/",
+"sprite": [
+0,
+11
+]
+},
+{
+"id": "sangoku-012",
+"zh": "夏侯惇托爾吉斯III",
+"ja": "夏侯惇トールギス III",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2354/",
+"nextReprint": "2027-05",
+"nextReprintNote": "再版定價 ¥990",
+"sprite": [
+0,
+12
+],
+"zhHK": "夏侯惇多爾基斯III"
+},
+{
+"id": "sangoku-013",
+"zh": "張郃雙頭龍鋼彈",
+"ja": "張コウアルトロンガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2352/",
+"sprite": [
+0,
+13
+],
+"zhHK": "張郃雙頭龍高達",
+"zhCN": "张郃双头龙高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-014",
+"zh": "黃忠力天使鋼彈",
+"ja": "黄忠ガンダムデュナメス",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2351/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥990；另公布 2027 年 4 月再版",
+"sprite": [
+0,
+14
+],
+"zhHK": "黃忠力天使高達",
+"zhCN": "黄忠力天使高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-015",
+"zh": "孫權異端鋼彈",
+"ja": "孫権ガンダムアストレイ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2315/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+15
+],
+"zhHK": "孫權迷惘高達",
+"zhCN": "孙权异端高达"
+},
+{
+"id": "sangoku-016",
+"zh": "馬超獵魔鋼彈",
+"ja": "馬超ガンダムバルバトス",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-03",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2314/",
+"nextReprint": "2027-01",
+"nextReprintNote": "另公布 2027 年 4 月再版",
+"sprite": [
+0,
+16
+],
+"zhHK": "馬超巴巴托斯高達",
+"zhCN": "马超巴巴托斯高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-017",
+"zh": "荀彧漆黑攻擊鋼彈",
+"ja": "荀イクストライクノワール",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2557/",
+"nextReprint": "2027-01",
+"nextReprintNote": "再版定價 ¥1,100",
+"sprite": [
+0,
+17
+],
+"zhHK": "荀彧漆黑突擊高達",
+"zhCN": "荀彧漆黑强袭高达"
+},
+{
+"id": "sangoku-018",
+"zh": "司馬懿命運鋼彈",
+"ja": "司馬懿デスティニーガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2556/",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+18
+],
+"zhHK": "司馬懿命運高達",
+"zhCN": "司马懿命运高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-019",
+"zh": "周瑜曉鋼彈",
+"ja": "周瑜アカツキ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 1210,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2555/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+19
+],
+"zhHK": "周瑜曉高達",
+"zhCN": "周瑜晓高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-020",
+"zh": "孫尚香嫣紅攻擊鋼彈",
+"ja": "孫尚香ストライクルージュ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 990,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2523/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+20
+],
+"zhHK": "孫尚香嫣紅突擊高達",
+"zhCN": "孙尚香嫣红强袭高达"
+},
+{
+"id": "sangoku-021",
+"zh": "張遼沙薩比",
+"ja": "張遼サザビー",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2522/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+21
+],
+"zhHK": "張遼沙煞比",
+"zhCN": "张辽沙扎比"
+},
+{
+"id": "sangoku-022",
+"zh": "諸葛亮自由鋼彈",
+"ja": "諸葛亮フリーダムガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2521/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"nextReprint": "2027-04",
+"sprite": [
+0,
+22
+],
+"zhHK": "諸葛亮自由高達",
+"zhCN": "诸葛亮自由高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-023",
+"zh": "貂蟬剎帝利",
+"ja": "貂蝉クシャトリヤ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2313/",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+23
+]
+},
+{
+"id": "sangoku-024",
+"zh": "呂布新安州＆赤兔馬",
+"ja": "呂布シナンジュ&赤兎馬",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 1760,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2312/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+24
+],
+"zhHK": "呂布新安洲＆赤兔馬",
+"zhCN": "吕布新安洲＆赤兔马",
+"zhHKCN": true
+},
+{
+"id": "sangoku-025",
+"zh": "趙雲00鋼彈＆碧龍驅",
+"ja": "趙雲ダブルオーガンダム&碧竜駆",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-02",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2310/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"nextReprint": "2027-05",
+"sprite": [
+0,
+25
+],
+"zhHK": "趙雲00高達＆碧龍驅",
+"zhCN": "赵云00高达＆碧龙驱",
+"zhHKCN": true
+},
+{
+"id": "sangoku-026",
+"zh": "BUG＆部隊兵套組",
+"ja": "BUG & 部隊兵 セット",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2616/",
+"reprints": [
+"2026-01",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+26
+]
+},
+{
+"id": "sangoku-027",
+"zh": "三重機車",
+"ja": "トリニティバイク",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 550,
+"channel": "general",
+"kind": "option",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2316/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+27
+]
+},
+{
+"id": "sangoku-028",
+"zh": "董卓天帝鋼彈",
+"ja": "董卓プロヴィデンスガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2206/",
+"reprints": [
+"2026-08"
+],
+"lastReprint": "2026-08",
+"nextReprint": "2027-05",
+"sprite": [
+0,
+28
+],
+"zhHK": "董卓天意高達",
+"zhCN": "董卓天意高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-029",
+"zh": "孫堅異端鋼彈",
+"ja": "孫堅ガンダムアストレイ",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2205/",
+"sprite": [
+0,
+29
+],
+"zhHK": "孫堅迷惘高達",
+"zhCN": "孙坚异端高达"
+},
+{
+"id": "sangoku-030",
+"zh": "曹操飛翼鋼彈",
+"ja": "曹操ウイングガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2203/",
+"reprints": [
+"2026-05"
+],
+"lastReprint": "2026-05",
+"nextReprint": "2027-05",
+"sprite": [
+0,
+30
+],
+"zhHK": "曹操飛翼高達",
+"zhCN": "曹操飞翼高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-031",
+"zh": "張飛神鋼彈",
+"ja": "張飛ゴッドガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2202/",
+"reprints": [
+"2026-05"
+],
+"lastReprint": "2026-05",
+"sprite": [
+0,
+31
+],
+"zhHK": "張飛神高達",
+"zhCN": "张飞神高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-032",
+"zh": "關羽雲長ν鋼彈",
+"ja": "関羽雲長νガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2201/",
+"reprints": [
+"2026-05"
+],
+"lastReprint": "2026-05",
+"sprite": [
+0,
+32
+],
+"zhHK": "關羽雲長ν高達",
+"zhCN": "关羽云长ν高达",
+"zhHKCN": true
+},
+{
+"id": "sangoku-033",
+"zh": "劉備獨角獸鋼彈",
+"ja": "劉備ユニコーンガンダム",
+"model": "",
+"series": "SD鋼彈世界 三國創傑傳",
+"release": "2021-01",
+"price": 880,
+"channel": "general",
+"kind": "kit",
+"line": "三國創傑傳",
+"url": "https://bandai-hobby.net/item/01_2200/",
+"reprints": [
+"2026-05"
+],
+"lastReprint": "2026-05",
+"sprite": [
+0,
+33
+],
+"zhHK": "劉備獨角獸高達",
+"zhCN": "刘备独角兽高达",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/sangoku-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="鋼普拉全系列清單：PG、MG、RG、HG、EG、SD 等各等級的台灣譯名、定價、發售日與再版情報。阿蛋哥製作。">
+<meta property="og:title" content="鋼普拉全系列清單">
+<meta property="og:description" content="各等級鋼普拉的台灣譯名、定價、發售日與再版情報。阿蛋哥製作。">
+<meta property="og:image" content="assets/logos/adange.png">
+<link rel="icon" href="assets/logos/adange.png">
+<title>鋼普拉全系列清單</title>
+<meta name="author" content="阿蛋哥">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a Gundam-world display console (after 佐山善則's display designs) — HUD title panel, grade tabs as console keys,
+   chamfered readout panels on a blueprint grid. Light theme = printed instruction manual sheet, dark theme = cockpit display. */
+:root{
+  --bg:#d6dee8; --grid:rgba(40,64,104,.10); --paper:#edf1f6; --soft:#e1e7ef; --ink:#16223a; --muted:#566884; --line:#a6b5c8;
+  --accent:#d8357a; --accent-ink:#ffffff; --accent-soft:#f5d6e3; --accent-deep:#a92a60;      /* manual pink: the bracket marks */
+  --key:#c5cce2; --key-hi:#dde2f1; --key-edge:#8f99b8; --key-ink:#1a2340;                    /* console keys */
+  --readout:#d4621f;                                                                          /* orange numeric readouts */
+  --hud:#15233a; --hud-2:#1c2e4b; --hud-ink:#dfe7f4; --hud-dim:#8ea2c2; --hud-line:#3a5277;   /* the title display */
+  --c-general:#d9a300; --c-pb:#26344f; --c-gbase:#2b6cb0; --c-event:#1f8f70; --c-other:#cf4330; --on-general:#16223a; --link:#2559c4;
+  --ok:#1f8f70; color-scheme:light;
+  --cut:10px;
+  --f-display:"Chakra Petch","Noto Sans TC",system-ui,sans-serif;
+  --f-body:"Noto Sans TC",system-ui,-apple-system,"PingFang TC",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#09101c; --grid:rgba(110,150,210,.07); --paper:#0f1929; --soft:#14223a; --ink:#d6dff0; --muted:#8395b4; --line:#273a58;
+  --accent:#ff6fa4; --accent-ink:#1a0912; --accent-soft:#3b1828; --accent-deep:#ff9ac0;
+  --key:#a7b0cf; --key-hi:#c3cae5; --key-edge:#5c6787; --key-ink:#131a30;
+  --readout:#ff8d4d;
+  --hud:#0d1727; --hud-2:#13213a; --hud-ink:#dfe7f4; --hud-dim:#7f93b5; --hud-line:#30496f;
+  --c-general:#f0b400; --c-pb:#9fb0d0; --c-gbase:#4f9fe6; --c-event:#3cc29a; --c-other:#ff6f5a; --on-general:#16223a; --link:#86b5ff;
+  --ok:#3cc29a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#09101c; --grid:rgba(110,150,210,.07); --paper:#0f1929; --soft:#14223a; --ink:#d6dff0; --muted:#8395b4; --line:#273a58;
+  --accent:#ff6fa4; --accent-ink:#1a0912; --accent-soft:#3b1828; --accent-deep:#ff9ac0;
+  --key:#a7b0cf; --key-hi:#c3cae5; --key-edge:#5c6787; --key-ink:#131a30;
+  --readout:#ff8d4d;
+  --hud:#0d1727; --hud-2:#13213a; --hud-ink:#dfe7f4; --hud-dim:#7f93b5; --hud-line:#30496f;
+  --c-general:#f0b400; --c-pb:#9fb0d0; --c-gbase:#4f9fe6; --c-event:#3cc29a; --c-other:#ff6f5a; --on-general:#16223a; --link:#86b5ff;
+  --ok:#3cc29a; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0}
+img{max-width:100%}
+body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px;display:flex;flex-direction:column;gap:20px}
+.cut{clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.code{font-family:var(--f-mono);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* title display */
+header.top{--cut:14px;position:relative;background:linear-gradient(180deg,var(--hud-2),var(--hud));color:var(--hud-ink);padding:20px 24px 18px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 22px;align-items:center;overflow:hidden}
+header.top::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--hud-line) 1px,transparent 1px),linear-gradient(90deg,var(--hud-line) 1px,transparent 1px);background-size:24px 24px;opacity:.35;pointer-events:none}
+header.top::after{content:"";position:absolute;inset:10px;pointer-events:none;
+  background:
+   linear-gradient(var(--accent),var(--accent)) left top/22px 3px no-repeat, linear-gradient(var(--accent),var(--accent)) left top/3px 22px no-repeat,
+   linear-gradient(var(--accent),var(--accent)) right top/22px 3px no-repeat, linear-gradient(var(--accent),var(--accent)) right top/3px 22px no-repeat,
+   linear-gradient(var(--accent),var(--accent)) left bottom/22px 3px no-repeat, linear-gradient(var(--accent),var(--accent)) left bottom/3px 22px no-repeat,
+   linear-gradient(var(--accent),var(--accent)) right bottom/22px 3px no-repeat, linear-gradient(var(--accent),var(--accent)) right bottom/3px 22px no-repeat}
+header.top>*{position:relative;z-index:1}
+.maker{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none}
+.maker img{width:clamp(64px,8vw,92px);height:auto;display:block;filter:drop-shadow(0 0 0 2px var(--hud))}
+.maker span{font-family:var(--f-body);font-weight:900;font-size:13px;letter-spacing:.12em;color:var(--hud-ink)}
+.titlebox{min-width:0;display:flex;flex-direction:column;gap:6px}
+.eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;color:var(--hud-dim);text-transform:uppercase;display:flex;flex-wrap:wrap;gap:4px 14px}
+.eyebrow b{color:var(--accent);font-weight:600}
+h1{margin:0;line-height:0}
+h1 .title-art{display:block;height:clamp(28px,5vw,50px);width:auto;max-width:100%;color:var(--hud-ink)}  /* drawn from burnfont (Everboom Studio) as outlines; the font file itself is not published */
+.byline{font-family:var(--f-body);font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--hud-ink)}
+.byline::before{content:"";display:inline-block;width:18px;height:2px;background:var(--accent);vertical-align:middle;margin-right:8px}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.gunpla{display:block;background:#fff;padding:6px 8px;--cut:8px}
+.gunpla img{display:block;width:clamp(120px,14vw,170px);height:auto}
+.updated{font-family:var(--f-mono);font-size:11.5px;color:var(--hud-dim);text-align:right;line-height:1.6;font-variant-numeric:tabular-nums}
+.updated b{color:var(--readout);font-weight:600}
+@media (max-width:720px){header.top{grid-template-columns:auto minmax(0,1fr);padding:18px 18px 16px}.side{grid-column:1 / -1;flex-direction:row;align-items:center;justify-content:space-between}.updated{text-align:left}}
+
+/* grade tabs: console keys, each one the series logo */
+.grades{display:flex;flex-wrap:wrap;gap:8px;padding:12px;background:var(--paper);border:1px solid var(--line);position:relative}
+.grades::before{content:"SELECT GRADE";position:absolute;top:-8px;left:14px;padding:0 6px;background:var(--bg);font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;color:var(--muted)}
+.grade{--cut:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:84px;height:62px;padding:8px 12px;background:var(--key);color:var(--key-ink);box-shadow:inset 0 -3px 0 var(--key-edge);cursor:not-allowed;position:relative;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.grade img{height:30px;width:auto;max-width:140px;object-fit:contain;display:block}  /* real size set by sizeLogos(): same ink area for every logo */
+a.grade{cursor:pointer;text-decoration:none}
+.gtxt{display:flex;flex-direction:column;align-items:center;font-family:var(--f-display);font-size:10px;font-weight:700;letter-spacing:.06em;color:color-mix(in srgb,var(--key-ink) 70%,transparent);line-height:1.1;text-align:center}
+.gtxt b{font-size:17px;color:var(--key-ink);letter-spacing:.02em}
+a.grade:hover{background:var(--key-hi)}
+.grade.on{background:var(--key-hi);box-shadow:inset 0 0 0 2px var(--accent),inset 0 -5px 0 var(--accent);cursor:default}
+a.grade:focus-visible{outline:none;box-shadow:inset 0 0 0 3px var(--accent)}
+@media (prefers-reduced-motion:no-preference){a.grade{transition:background .12s}a.grade:active{transform:translateY(1px)}}
+@media (max-width:600px){.grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:6px;padding:12px 10px 10px}
+  .grade{min-width:0;height:48px;padding:6px 8px;--cut:7px}
+  .grade img{width:auto!important;height:auto!important;max-width:100%;max-height:26px}
+  .gtxt{font-size:9px}.gtxt b{font-size:14px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px}
+@media (max-width:860px){.stats{grid-template-columns:1fr}}
+.panel{--cut:14px;background:var(--paper);padding:14px 18px 16px;min-width:0;position:relative;border-top:3px solid var(--hud-line);clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)))}
+.panel h2{margin:0 0 12px;font-size:14px;font-weight:700;letter-spacing:.04em;display:flex;justify-content:space-between;gap:8px;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.panel h2 span{font-family:var(--f-mono);font-weight:400;font-size:11px;color:var(--muted)}
+.panel h2::before{content:attr(data-code);font-family:var(--f-mono);font-size:10px;font-weight:600;letter-spacing:.14em;color:var(--accent);margin-right:auto;order:-1;flex-basis:100%}
+.panel h2{flex-wrap:wrap}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px}
+.tile{display:flex;flex-direction:column;gap:2px;border-left:3px solid var(--line);padding-left:10px}
+.tile b{font-family:var(--f-display);font-size:28px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink)}
+.tile span{font-size:12px;color:var(--muted)}
+.tile.pb{border-color:var(--c-pb)} .tile.gen{border-color:var(--c-general)} .tile.lim{border-color:var(--c-gbase)}
+.tile.re{border-color:var(--readout);background:color-mix(in srgb,var(--readout) 10%,transparent)} .tile.re b{color:var(--readout)}
+.pbsplit{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;display:flex;flex-direction:column;gap:6px}
+.bar{display:flex;height:10px;overflow:hidden;background:var(--soft)}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted)}
+.legend em{font-style:normal;display:inline-flex;align-items:center;gap:5px}
+.legend em::before{content:"";width:9px;height:9px;background:var(--sw)}
+/* year chart */
+.chart-scroll{overflow-x:auto}
+.chart{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(14px,1fr);gap:3px;align-items:end;height:150px;min-width:520px;border-bottom:1px solid var(--ink);position:relative}
+.col{display:flex;flex-direction:column-reverse;height:100%;justify-content:flex-start;cursor:default}
+.col i{display:block;width:100%}
+.axis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(14px,1fr);gap:3px;min-width:520px;font-family:var(--f-mono);font-size:10px;color:var(--muted);padding-top:4px}
+.axis span{text-align:center;white-space:nowrap}
+.gridline{position:absolute;left:0;right:0;border-top:1px dashed var(--line);font-family:var(--f-mono);font-size:10px;color:var(--muted)}
+.gridline span{position:absolute;right:0;top:-14px}
+
+/* filters */
+.filters{display:flex;flex-direction:column;gap:10px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding-block:10px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.search{--cut:8px;flex:1 1 240px;min-width:0;font:inherit;padding:8px 12px;border:0;box-shadow:inset 0 0 0 1.5px var(--line);background:var(--paper);color:var(--ink);clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.search:focus{outline:none;box-shadow:inset 0 0 0 2px var(--accent)}
+select:focus,.chip:focus-visible,.seg button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+select{font:inherit;font-size:14px;padding:7px 10px;border:1.5px solid var(--line);border-radius:0;background:var(--paper);color:var(--ink)}
+.chip{--cut:6px;font:inherit;font-size:13px;padding:4px 12px;border:0;box-shadow:inset 0 0 0 1.5px var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.chip .dot{width:8px;height:8px;background:var(--sw,var(--muted))}
+.chip[aria-pressed="true"]{box-shadow:inset 0 0 0 1.5px var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:700}
+.chip[aria-pressed="true"] .dot{outline:1.5px solid var(--accent-ink)}
+.chip .n{font-family:var(--f-mono);font-size:11px;opacity:.7}
+.lbl{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;color:var(--muted);min-width:3.5em}
+.subtabs{display:flex;gap:4px;margin:4px 0 0;border-bottom:2px solid var(--hud-line);overflow-x:auto;scrollbar-width:thin}
+.subtabs a{--cut:8px;flex:none;white-space:nowrap;font-size:14px;font-weight:700;padding:8px 14px 7px;color:var(--muted);text-decoration:none;background:var(--soft);clip-path:polygon(var(--cut) 0,100% 0,100% 100%,0 100%,0 var(--cut))}
+.subtabs a:hover{color:var(--ink)}
+.subtabs a[aria-current="page"]{color:var(--hud-ink);background:var(--hud)}
+.subtabs a[aria-current="page"] small{color:var(--readout)}
+.subtabs a small{font-family:var(--f-mono);font-weight:400;font-size:11px;margin-left:6px;color:var(--muted)}
+.seg{display:inline-flex;box-shadow:inset 0 0 0 1.5px var(--line)}
+.seg button{font:inherit;font-size:13px;padding:6px 12px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--hud);color:var(--hud-ink);font-weight:700}
+.count{font-family:var(--f-mono);font-size:12px;color:var(--readout);margin-left:auto;font-variant-numeric:tabular-nums}
+
+/* cards */
+.more{display:flex;justify-content:center;margin-top:16px}
+.more .chip{font-size:14px;padding:8px 18px;box-shadow:inset 0 0 0 1.5px var(--accent);background:var(--accent-soft)}
+#pickRow select{max-width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{--cut:14px;background:var(--paper);display:flex;flex-direction:column;min-width:0;position:relative;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.thumb{aspect-ratio:1/1;max-width:100%;position:relative;background:
+  repeating-linear-gradient(90deg,var(--soft) 0 1px,transparent 1px 22px),
+  repeating-linear-gradient(0deg,var(--soft) 0 1px,transparent 1px 22px),var(--paper);
+  display:flex;flex-direction:column;justify-content:space-between;padding:10px 12px}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.thumb.has-img .mdl{display:none}
+.thumb .gtag,.thumb .no,.thumb .stripe{z-index:1}
+.thumb.has-img .no{background:rgba(255,255,255,.9);color:#3b4a63;padding:0 4px}
+.thumb .spr{position:absolute;inset:0;background-color:#fff;background-repeat:no-repeat}
+td.tn .spr{display:block;width:52px;height:52px;background-color:#fff;background-repeat:no-repeat}
+td.tn{width:64px;padding:4px 6px}
+td.tn img{width:52px;height:52px;object-fit:cover;display:block;background:#fff}
+.thumb .gtag{align-self:flex-start;box-sizing:border-box;height:24px;line-height:24px;font-family:var(--f-display);font-weight:700;font-size:12.5px;padding:0 28px 0 14px;background:var(--hud);color:var(--hud-ink);letter-spacing:.06em;margin:-10px 0 0 -12px;clip-path:polygon(0 0,100% 0,calc(100% - 24px) 100%,0 100%)}  /* 45° like the card corners */
+.thumb .no{position:absolute;top:10px;right:12px;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.thumb .pb{position:absolute;inset:8px 8px auto auto;z-index:1;width:clamp(86px,40%,132px);height:auto;object-fit:contain;background:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.thumb .pb+.no{top:calc(14px + clamp(86px,40%,132px) * .192)}
+.thumb .pb.tgb+.no{top:calc(14px + clamp(86px,40%,132px) * .159)}
+.thumb .pb.sidef{width:clamp(84px,34%,118px);background:rgba(255,255,255,.85);padding:3px}
+.thumb .pb.sidef+.no{top:calc(20px + clamp(84px,34%,118px) * .662)}
+.thumb .mdl{font-family:var(--f-display);font-weight:700;font-size:clamp(20px,2.4vw,28px);line-height:1;color:var(--muted);word-break:break-all}
+.thumb .stripe{position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--sw)}
+.body{padding:12px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.badges{display:flex;flex-wrap:wrap;gap:5px}
+.b{font-size:11px;font-weight:500;padding:1px 7px;border:1px solid var(--sw);color:var(--sw);white-space:nowrap}
+.b.fill{background:var(--sw);color:var(--swi,var(--paper));border-color:var(--sw)}
+.b.next{--sw:var(--readout);background:var(--readout);color:#fff;font-weight:700;font-family:var(--f-mono);letter-spacing:.02em}
+.name{font-weight:700;font-size:16px;line-height:1.35;margin:0;text-wrap:balance}
+.ja{font-size:12px;color:var(--muted);line-height:1.4}
+.alt{font-size:11px;font-weight:400;color:var(--muted);margin-left:4px;white-space:normal}
+.meta{font-size:12px;color:var(--muted)}
+dl.facts{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13px;padding-top:8px;border-top:1px solid var(--line)}
+dl.facts dt{color:var(--muted);font-size:12px}
+dl.facts dd{margin:0;font-family:var(--f-mono);font-size:12.5px;font-variant-numeric:tabular-nums;text-align:right}
+dd .soon{color:var(--readout);font-weight:600}
+dd .na{color:var(--muted);opacity:.8}
+.note{font-size:11.5px;color:var(--muted);line-height:1.45}
+.card a{color:var(--link);font-size:12px}
+.card .buy{display:inline-flex;align-items:center;gap:6px;padding:5px 12px 5px 10px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;text-decoration:none;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%)}
+.card .buy small{font-weight:400;opacity:.85}
+.card .buy:hover{filter:brightness(1.1)}
+.card .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:4px}
+/* table */
+.tablewrap{overflow-x:auto;background:var(--paper);border-top:3px solid var(--hud-line)}
+table{border-collapse:collapse;width:100%;min-width:880px;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--hud-ink);font-weight:600;background:var(--hud);position:sticky;top:0}
+td.m{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td .ja{display:block}
+.sec{display:flex;flex-direction:column;gap:12px}
+.sec-h{margin:0;font-size:20px;font-weight:900;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:4px 0 6px 14px;position:relative;border-bottom:1px solid var(--line)}
+.sec-h::before{content:"";position:absolute;left:0;top:6px;bottom:8px;width:5px;background:var(--accent)}
+.sec-h span{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--readout)}
+.mon-h{margin:22px 0 10px;font-size:17px;font-weight:900;display:flex;align-items:baseline;gap:10px;padding:6px 12px;background:var(--hud);color:var(--hud-ink);--cut:10px;clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%)}
+.mon-h:first-child{margin-top:4px}
+.mon-h span{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--readout)}
+.sec-sub{margin:-4px 0 0;font-size:13px;color:var(--muted);max-width:68ch}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--paper);border:1px dashed var(--line)}
+.totop{--cut:9px;position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;width:48px;height:48px;border:0;background:var(--accent);color:var(--accent-ink);font-family:var(--f-display);font-size:20px;font-weight:700;line-height:1;cursor:pointer;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop small{display:block;font-family:var(--f-mono);font-size:8px;letter-spacing:.1em;margin-top:1px}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+footer{font-size:12.5px;color:var(--muted);line-height:1.7;background:var(--paper);border-top:3px solid var(--hud-line);padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 28px}
+footer h3{margin:0 0 4px;font-size:13px;color:var(--ink)}
+footer h3::before{content:attr(data-code);display:block;font-family:var(--f-mono);font-size:10px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
+footer ul{margin:0;padding-left:18px}
+footer a{color:var(--link)}
+@media (prefers-reduced-motion:no-preference){.card{transition:transform .15s ease}.card:hover{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
+</style>
+
+<div class="wrap">
+  <header class="top cut">
+    <div class="maker"><img src="assets/logos/adange.png" alt="阿蛋哥" width="92" height="92"></div>
+    <div class="titlebox">
+      <div class="eyebrow"><span>BANDAI SPIRITS</span><span>GUNPLA CATALOGUE</span><b>ALL GRADES INDEX</b></div>
+      <h1 aria-label="鋼普拉全系列清單"><svg class="title-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 814.2 94.7"><path fill="currentColor" d="M27.4 79.2L32.5 57.3L41.1 57.3L44.6 42.2L37.6 42.2L38.2 39.7L42.9 39.7L44.5 32.9L46.9 32.9L52.6 8.4L44.7 1.0L29.9 1.0L19.7 7.7L13.9 32.9L16.6 32.9L15.0 39.7L20.2 39.7L19.6 42.2L12.7 42.2L9.2 57.3L17.7 57.3L12.6 79.2L3.3 79.2L0.0 93.8L27.8 93.8L34.3 87.9L36.2 79.2ZM55.9 2.0L34.7 94.0L51.9 94.0L61.3 53.4L69.1 53.4L65.5 68.9L63.8 68.9L66.9 55.2L62.9 55.2L54.7 90.7L69.7 90.7L68.9 93.9L92.6 93.9L113.9 2.0ZM32.1 21.5L36.3 21.5L39.3 24.6L27.7 24.6ZM68.4 22.5L90.5 22.5L87.3 36.4L83.5 36.4L85.7 34.0L87.9 24.4L80.0 24.4L77.3 36.4L75.4 36.4L78.2 24.4L70.1 24.4L67.9 34.0L68.7 36.4L65.2 36.4ZM75.4 79.9L81.1 55.2L77.2 55.2L74.1 68.9L72.4 68.9L76.0 53.4L83.3 53.4L77.4 78.9ZM15.6 59.3L8.7 59.3L4.6 77.3L11.4 77.3ZM36.6 77.3L40.7 59.3L33.8 59.3L29.6 77.3ZM203.2 6.4L205.9 2.0L206.2 0.6L171.5 0.6L168.2 6.4L162.7 6.4L160.7 0.6L127.4 0.6L127.0 2.0L128.4 6.4L120.2 6.4L116.4 22.6L139.3 22.6L135.6 38.5L112.6 38.5L109.2 53.5L201.7 53.5L205.2 38.5L182.6 38.5L186.3 22.6L208.9 22.6L212.7 6.4ZM160.4 38.5L157.9 38.5L161.6 22.6L164.1 22.6ZM136.5 24.6L117.8 24.6L115.9 32.7L118.9 36.5L133.8 36.5ZM185.3 36.5L201.1 36.5L205.3 32.3L207.1 24.6L188.1 24.6ZM102.0 93.7L190.2 93.7L198.9 55.9L110.7 55.9ZM168.0 68.4L167.4 70.8L135.1 70.8L135.6 68.4ZM132.7 81.2L133.3 78.6L165.6 78.6L165.0 81.2ZM296.6 5.6L297.8 0.4L269.2 0.4L268.0 5.6L254.7 5.6L248.8 31.2L306.3 31.2L312.2 5.6ZM238.6 65.3L244.4 40.3L241.5 40.3L243.1 33.0L246.0 33.0L251.6 9.0L248.7 9.0L250.4 1.6L225.0 1.6L223.3 9.0L219.7 9.0L214.2 33.0L217.7 33.0L214.8 45.7L210.5 46.7L204.8 72.0L208.7 72.0L206.8 80.4L202.2 82.2L199.6 93.8L229.1 93.8L235.5 66.0ZM267.8 71.3L266.1 71.3L273.1 33.7L249.3 33.7L248.4 37.5L243.1 71.3L237.1 71.3L231.9 93.5L293.6 93.5L298.7 71.3L291.9 71.3L302.7 37.5L303.6 33.7L278.8 33.7ZM400.1 47.1L402.0 38.7L405.7 38.7L411.9 13.5L379.9 0.0L351.3 0.0L317.9 12.7L311.9 38.7L315.5 38.7L313.6 47.1L337.9 47.1L337.1 50.7L311.3 50.7L307.2 68.6L333.0 68.6L332.1 72.4L304.9 72.4L300.1 93.3L392.6 93.3L397.4 72.4L368.2 72.4L369.1 68.6L396.4 68.6L400.5 50.7L373.2 50.7L374.0 47.1ZM357.2 24.5L367.2 24.5L377.2 28.5L346.8 28.5ZM459.8 24.4L501.7 24.4L509.9 19.5L514.0 1.5L421.1 1.5L415.8 24.4L423.4 24.4L416.6 31.9L413.8 43.7L419.1 43.7L418.9 44.3L411.4 51.7L408.0 66.5L435.6 66.5L429.3 94.0L463.5 94.0L469.9 66.5L497.6 66.5L505.3 33.3L492.5 33.3L478.5 48.1L474.7 48.1L474.8 47.5L489.0 32.3L490.0 28.0L461.3 28.0L448.2 41.9L443.7 41.9L443.8 41.4ZM410.8 69.9L403.6 77.2L400.0 92.9L426.1 92.9L431.4 69.9ZM472.4 69.9L467.1 92.9L493.1 92.9L496.7 77.2L492.4 69.9ZM561.3 31.3L543.7 31.3L544.6 27.2L562.2 27.2L568.0 2.2L521.4 2.2L515.6 27.2L524.0 27.2L513.8 36.8L510.5 51.2L533.0 51.2L530.8 60.3L526.9 63.5L529.0 54.3L510.2 54.3L506.2 71.7L509.5 77.7L502.1 83.8L499.9 93.6L529.8 93.6L551.4 74.5ZM588.4 2.2L573.4 67.0L553.7 77.3L549.9 93.6L592.8 93.6L613.9 2.2ZM570.6 65.2L584.3 5.9L570.2 5.9L556.5 65.2ZM710.2 17.1L713.2 4.1L694.6 4.1L695.4 0.5L666.8 0.5L666.0 4.1L650.4 4.1L647.4 17.1L663.0 17.1L662.5 19.2L647.2 19.2L644.8 29.8L660.0 29.8L659.5 31.9L643.9 31.9L641.0 44.6L704.8 44.6L707.7 31.9L688.1 31.9L688.6 29.8L706.7 29.8L709.1 19.2L691.1 19.2L691.6 17.1ZM648.4 2.3L620.8 2.3L614.9 27.9L642.5 27.9ZM641.9 30.5L614.3 30.5L608.3 56.7L635.8 56.7ZM629.9 93.9L654.9 93.9L657.1 84.3L667.6 84.3L667.5 84.9L661.0 87.8L659.6 94.1L692.7 94.1L703.6 46.8L640.7 46.8ZM612.9 59.3L604.9 69.2L599.2 94.0L627.2 94.0L635.2 59.3ZM672.9 61.6L672.3 64.0L661.8 64.0L662.4 61.6ZM659.2 75.5L659.7 73.2L670.2 73.2L669.7 75.5ZM766.3 1.9L721.3 1.9L714.6 30.7L759.6 30.7ZM769.3 1.9L762.7 30.7L807.5 30.7L814.2 1.9ZM744.0 19.1L738.3 19.1L739.1 15.4L744.9 15.4ZM788.8 19.1L782.9 19.1L783.8 15.4L789.6 15.4ZM796.7 68.7L804.9 33.3L715.5 33.3L707.3 68.7L735.0 68.7L734.4 71.4L705.4 71.4L701.0 90.3L730.0 90.3L729.0 94.7L763.2 94.7L764.2 90.3L793.8 90.3L798.1 71.4L768.6 71.4L769.2 68.7ZM744.6 44.9L743.9 47.6L736.2 47.6L736.8 44.9ZM777.3 47.6L769.5 47.6L770.1 44.9L777.9 44.9ZM734.6 54.2L742.4 54.2L741.8 56.9L734.0 56.9ZM767.3 56.9L768.0 54.2L775.7 54.2L775.1 56.9Z"/></svg></h1>
+      <div class="byline">阿蛋哥製作</div>
+    </div>
+    <div class="side">
+      <div class="gunpla cut"><img src="assets/logos/gunpla.png" alt="GUNPLA BANDAI HOBBY CENTER QUALITY" width="170" height="54"></div>
+      <div class="updated" id="updated">資料截至 —</div>
+    </div>
+  </header>
+
+  <nav class="grades" aria-label="等級">
+    <a class="grade" href="#pg" data-grade="pg"><img src="assets/logos/pg.png" alt="PG"></a>
+    <a class="grade" href="#mg" data-grade="mg"><img src="assets/logos/mg.png" alt="MG"></a>
+    <a class="grade" href="#mgex" data-grade="mgex"><img src="assets/logos/mgex.png" alt="MGEX"></a>
+    <a class="grade" href="#rg" data-grade="rg"><img src="assets/logos/rg.png" alt="RG"></a>
+    <a class="grade" href="#hg" data-grade="hg"><img src="assets/logos/hg.png" alt="HG"></a>
+    <a class="grade" href="#eg" data-grade="eg"><img src="assets/logos/eg.png" alt="EG"></a>
+    <a class="grade" href="#re100" data-grade="re100"><img src="assets/logos/re100.png" alt="RE/100"></a>
+    <a class="grade" href="#fm" data-grade="fm"><img src="assets/logos/fm.png" alt="Full Mechanics"></a>
+    <a class="grade" href="#hirm" data-grade="hirm"><img src="assets/logos/hirm.png" alt="Hi-Resolution Model"></a>
+    <a class="grade" href="#mgsd" data-grade="mgsd"><img src="assets/logos/mgsd.png" alt="MGSD"></a>
+    <a class="grade" href="#ops" data-grade="ops"><img src="assets/logos/ops.png" alt="Option Parts Set"></a>
+    <a class="grade" href="#bb" data-grade="bb"><img src="assets/logos/bb.png" alt="SD鋼彈 BB戰士"></a>
+    <a class="grade" href="#sdcs" data-grade="sdcs"><img src="assets/logos/sdcs.png" alt="SD鋼彈 CROSS SILHOUETTE"></a>
+    <a class="grade" href="#sdex" data-grade="sdex"><img src="assets/logos/sdex.png" alt="SD鋼彈 EX-STANDARD"></a>
+    <a class="grade" href="#sdw" data-grade="sdw"><img src="assets/logos/sdw.png" alt="SD GUNDAM WORLD HEROES"></a>
+    <a class="grade" href="#sangoku" data-grade="sangoku"><img src="assets/logos/sangoku.png" alt="SD GUNDAM WORLD 三國創傑傳"></a>
+    <a class="grade" href="#sdgg" data-grade="sdgg"><span class="gtxt">SD GUNDAM<b>G世代</b></span></a>
+    <a class="grade" href="#sdother" data-grade="sdother"><span class="gtxt">SD 鋼彈<b>其他系列</b></span></a>
+    <a class="grade" href="#decal" data-grade="decal"><img src="assets/logos/decal.png" alt="GUNDAM DECAL 鋼彈水貼紙"></a>
+    <a class="grade" href="#reprint" data-grade="reprint"><span class="gtxt">各等級<b>再版情報</b></span></a>
+  </nav>
+
+  <nav class="subtabs" id="subTabs" aria-label="HG 分類" hidden>
+  </nav>
+
+  <section class="stats" id="statsSec">
+    <div class="panel">
+      <h2 data-code="STATUS"><span id="statTitle" style="font:inherit;color:inherit">統計</span> <span id="statScope">全部品項</span></h2>
+      <div class="tiles" id="tiles"></div>
+      <div class="pbsplit" id="pbsplit"></div>
+    </div>
+    <div class="panel">
+      <h2 data-code="RELEASE LOG">每年發售數 <span>依販售通路堆疊</span></h2>
+      <div class="chart-scroll"><div class="chart" id="chart"></div><div class="axis" id="axis"></div></div>
+      <div class="legend" id="legend" style="margin-top:10px"></div>
+    </div>
+  </section>
+
+  <section class="filters" aria-label="篩選">
+    <div class="row">
+      <input id="q" class="search" type="search" placeholder="搜尋機體、型式番號、作品…（例：獨角獸、RX-78、SEED）" aria-label="搜尋">
+      <select id="rpSort" aria-label="再版排序" hidden>
+        <option value="asc">出貨月份：舊 → 新（最近的在前）</option>
+        <option value="desc">出貨月份：新 → 舊（最遠的在前）</option>
+      </select>
+      <select id="sort" aria-label="排序">
+        <option value="num" id="sortNum" hidden>HGUC 編號：001 →</option>
+        <option value="new">發售日：新 → 舊</option>
+        <option value="old">發售日：舊 → 新</option>
+        <option value="reprint">上次再版：近 → 遠</option>
+        <option value="price">定價：高 → 低</option>
+      </select>
+      <div class="seg" role="group" aria-label="顯示方式">
+        <button id="vCards" aria-pressed="true">卡片</button>
+        <button id="vTable" aria-pressed="false">表格</button>
+      </div>
+    </div>
+    <div class="row" id="pickRow">
+      <select id="lineSel" aria-label="產品線" hidden></select>
+      <select id="seriesSel" aria-label="作品"></select>
+    </div>
+    <div class="row" id="chRow"><span class="lbl">通路</span></div>
+    <div class="row" id="kindRow"><span class="lbl">類型</span>
+      <button class="chip" id="onlyNext" aria-pressed="false" style="--sw:var(--accent)"><span class="dot"></span>只看已公布再版／出貨</button>
+      <span class="count" id="count"></span>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="hMain">
+    <h2 class="sec-h" id="hMain">一般販售＋PB 限定 <span id="mainCount"></span></h2>
+    <main id="list" aria-live="polite"></main>
+  </section>
+
+  <section class="sec" id="secOther" aria-labelledby="hOther">
+    <h2 class="sec-h" id="hOther">其他限定 <span id="otherCount"></span></h2>
+    <p class="sec-sub">鋼彈基地、GUNDAM SIDE-F、模型展與活動會場、7-ELEVEN、STRICT-G、抽獎獎品、海外旗艦店等通路的限定品。上方的搜尋和類型篩選對這區一樣有效。</p>
+    <div id="others"></div>
+  </section>
+
+  <footer>
+    <div>
+      <h3 data-code="FIELD INDEX">欄位說明</h3>
+      <ul>
+        <li><b>No.</b>：RG 為萬代官方編號；RE/100、FM（鐵血的孤兒 1/100）、配件套組、BB戰士、SDEX 與 SD G世代為盒上編號，只有一般販售款有編號（BB戰士三國傳「真」系列另有自己的編號，已寫在名稱裡）。PG 官方沒有編號，用的是玩家慣用的發售順序。</li>
+        <li><b>定價</b>：日本含稅定價，已漲價的品項為目前定價。限定品空白代表尚未查到。</li>
+        <li><b>上次再版</b>：比對了每月再版情報（PG 自 2023 年 9 月、RG 自 2024 年 5 月、MG 自 2025 年 5 月、MGEX、HG、MGSD、FM、RE/100、EG、配件套組、HiRM 與 SD 各系列自 2026 年 1 月起）。顯示「近年無紀錄」代表這段期間沒有找到再版，不代表從未再版。</li>
+        <li><b>下次再版</b>：已公布的一般再版月份（目前排到 2027 年 6 月；只公布「1〜3 月」的顯示為 1–3月），或 PB 的再販出貨月份。該月份過完後（以台灣時間計），網頁會自動把它移到「上次再版」，並換上下一個已公布的月份。</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-code="SOURCE">資料來源</h3>
+      <ul>
+        <li><b>MG：</b><a href="https://bandai-hobby.net/brand/mg/" target="_blank" rel="noopener">萬代官方 MG</a> 與 <a href="https://bandai-hobby.net/brand/mgka/" target="_blank" rel="noopener">MG Ver.Ka</a> 清單（品項、定價、發售日、縮圖）；官方清單未列出的 17 款舊款一般販售 MG（陸戰型鋼彈、Ez-8 等）依 <a href="https://www.dalong.net/reviews/mg/mg_cata_j.htm" target="_blank" rel="noopener">Dalong.net</a> 補上，連結與縮圖用萬代仍保留的官方商品頁</li>
+        <li><b>MGSD、FM、RE/100：</b>萬代官方 <a href="https://bandai-hobby.net/brand/mgsd/" target="_blank" rel="noopener">MGSD</a>、<a href="https://bandai-hobby.net/brand/fullmechanics/" target="_blank" rel="noopener">FULL MECHANICS</a>、<a href="https://bandai-hobby.net/brand/re100/" target="_blank" rel="noopener">RE/100</a> 清單（品項、定價、發售日、縮圖）；FM 另補上官方清單未列、但商品頁仍在的 4 款鐵血的孤兒 1/100（天狼型、殘命、主魔、天狼型［透明配色］）；RE/100 盒上編號依 <a href="https://gunpla.fandom.com/wiki/Reborn-One_Hundred" target="_blank" rel="noopener">Gunpla Wiki</a>；部分譯名參考 <a href="https://global.bandai-hobby.net/tw/" target="_blank" rel="noopener">萬代台灣官網</a> 與 <a href="https://www.toy-people.com/" target="_blank" rel="noopener">玩具人</a></li>
+        <li><b>EG、配件套組：</b>萬代官方 <a href="https://bandai-hobby.net/brand/entry_grade_g/" target="_blank" rel="noopener">ENTRY GRADE</a>、<a href="https://bandai-hobby.net/brand/optionpartsset/" target="_blank" rel="noopener">OPTION PARTS SET</a> 清單（品項、定價、發售日、縮圖）；配件套組只收鋼普拉用（30MM、30MS 的配件套組不列入），EG 只收鋼彈（柯南、卡比等非鋼彈 EG 不列入）；日本 7-ELEVEN 限定的 EG 攻擊鋼彈依 <a href="https://www.toy-people.com/?p=75718" target="_blank" rel="noopener">玩具人</a> 補上，官方沒有圖片，暫不放縮圖</li>
+        <li><b>HiRM、SD 各系列：</b>萬代官方 <a href="https://bandai-hobby.net/brand/hirm/" target="_blank" rel="noopener">Hi-Resolution Model</a>、<a href="https://bandai-hobby.net/brand/bb/" target="_blank" rel="noopener">BB戰士</a>、<a href="https://bandai-hobby.net/brand/sdcs/" target="_blank" rel="noopener">SD CROSS SILHOUETTE</a>、<a href="https://bandai-hobby.net/brand/SDEX/" target="_blank" rel="noopener">SD EX-STANDARD</a>、<a href="https://bandai-hobby.net/series/sdgundamworld_heroes/" target="_blank" rel="noopener">SDW HEROES</a>、<a href="https://bandai-hobby.net/series/soketsuden/" target="_blank" rel="noopener">三國創傑傳</a>、<a href="https://bandai-hobby.net/brand/sdgundamseries/" target="_blank" rel="noopener">SD鋼彈系列</a> 清單（品項、定價、發售日、縮圖），並逐一掃描萬代商品頁補上清單沒列出的款式。SD 原創角色（武者、騎士等）沒有台灣官方譯名時，漢字名改為繁體字、片假名名稱以英文表記；分頁依萬代產品線 Logo 分開，「其他 SD」收 SDBF、SDBD、SDBD:R、SD鋼彈FORCE、Chibi 戰士與戰國英雄等小系列</li>
+        <li><b>鋼彈水貼紙：</b><a href="https://bandai-hobby.net/brand/gundam_decal/" target="_blank" rel="noopener">萬代官方鋼彈水貼紙清單</a>（品項、定價、發售日、縮圖），另補上清單沒列出、但商品頁仍在的 No.23、38、39、54、127；名稱有萬代台灣官網譯名的照官方，其餘依本站各等級的台灣譯名寫出適用機體；卡片左上角標示適用等級（MG 用、HG 用、RG 用、通用、DX 等）；縮圖保留萬代原圖；再版紀錄自 2026 年 10 月起（spotgeeks.news）</li>
+        <li><b>MGEX：</b><a href="https://bandai-hobby.net/brand/mgex/" target="_blank" rel="noopener">萬代官方 MGEX 清單</a>（品項、定價、發售日、縮圖）</li>
+        <li><b>縮圖：</b>一律使用萬代官方圖片，統一為正方形；機體以胸上特寫為主（官方已是正方形局部特寫的保留原樣；SD 系列機體比例不同，保留萬代清單頁的正方形原圖），配件與多機套組則整張放入正方形。官方沒有圖片的款式暫不放縮圖</li>
+        <li><b>HG 分頁：</b>依盒上的產品線後綴分頁：HGUC、HG SEED（2003–2014，含 SEED R）、HGCE（2014 年起）、HG00、HGAGE、HG 鐵血、HG 水星、HG 復國運動、HGAC（W）、HGFC（G 鋼彈）、HGAW（X）、HGCC（∀）、HG ORIGIN／德安之島、HG 雷霆宙域、HG GQuuuuuuX、HGAA（GUNDAM 異軌征途、機動戰士鋼彈RG XARX-ZERO）、HGBF、HGBD、HGBD:R、HGBM、HGBC（創鬥者配件）、HGPG（小卡鋼）、HG GPB（模型戰士鋼普拉 Builders）、HG GBB（鋼彈創壞者），其餘（EXTREME VS.、初代 HG、Ver.G30th 等）列在「其他 HG」。和 HGUC 共用盒上編號的 HGCE、HGAC、HGFC、HGAW 款式（例如 243 振揚自由鋼彈、270 豹式鋼彈）放在各自的後綴分頁，仍標示 HGUC 編號，也能依編號排序。</li>
+        <li><b>HGUC：</b>是否屬於 HGUC 依 <a href="https://www.dalong.net/reviews/hg/hg_cata_j.htm" target="_blank" rel="noopener">Dalong.net HG 目錄</a> 與 <a href="https://www.dalong.net/reviews/cg/cg_cata_j.htm" target="_blank" rel="noopener">PB 目錄</a> 的分區判定與 <a href="https://ja.wikipedia.org/wiki/ハイグレード・ユニバーサルセンチュリー" target="_blank" rel="noopener">維基百科 HGUC 商品一覽</a>（盒上編號 001–271，以及列在限定販售段落的款式）；宇宙世紀機體的配色版、限定版、裝備型與專用機等衍生款（同名機體、共用大部分模具，例如古夫烈焰特裝型、吉姆精兵型（BD隊規格）、傑爾古格猛士）也歸在 HGUC，但 THE ORIGIN／雷霆宙域／GQuuuuuuX 重新開模的款式各自成一頁。</li>
+        <li><b>中文名稱：</b>一律採台灣譯名，機體與塗裝用語以 <a href="https://global.bandai-hobby.net/tw/" target="_blank" rel="noopener">萬代台灣官網</a> 商品名為準（2026 年 12 月逐頁比對 1,788 款，例如殘命鋼彈、托爾吉斯、基恩、興風鋼彈、瞬發型薩克幽靈、量子型00、完美型獨角獸鋼彈、破壞模式、特殊鍍膜）；名稱裡有港、陸譯法不同的常見用語（鋼彈／高達、薩克／渣古／扎古、丘貝雷／卡碧尼、吉翁克／吉翁號、茲寇克／魔蟹、攻擊／突擊／強襲、夏亞／馬沙、傑爾古格／高格／勇士等）時，於名稱後以小字標示「港：」「陸：」譯名（港陸譯名只差在簡繁字體時，合併為「港・陸：」並以繁體顯示），搜尋時也可用港陸譯名找到</li>
+        <li><b>PB 商品頁：</b>PB 限定品優先連到 <a href="https://p-bandai.com/tw/" target="_blank" rel="noopener">台灣 PREMIUM BANDAI</a> 的商品頁（534 款中有 476 款在台灣上架過，依台灣商品圖內的日本商品編號或官方英文品名對應；已結束販售的頁面仍可瀏覽）；台灣沒賣過的維持連到日本 PB（日本 PB 從台灣連線可能無法開啟）</li>
+        <li><b>HG：</b><a href="https://bandai-hobby.net/brand/hg/" target="_blank" rel="noopener">萬代官方 HG 清單</a>（品項、定價、發售日、縮圖；涵蓋 HGUC、HGCE、HGBF 等各產品線）；中文名稱部分取自 <a href="https://global.bandai-hobby.net/tw/brand/hg/" target="_blank" rel="noopener">萬代台灣官網</a>；官方未收錄的 28 款一般販售 HG 依 <a href="https://ja.wikipedia.org/wiki/ハイグレード・ユニバーサルセンチュリー" target="_blank" rel="noopener">維基百科 HGUC 商品一覽</a> 與 <a href="https://www.dalong.net/reviews/hg/hg_cata_j.htm" target="_blank" rel="noopener">Dalong.net</a> 補齊（官方沒有圖片，暫不放縮圖）；另有 56 款官方清單已下架的 HGUC 限定版（活動、PB、雜誌附錄等）依 Dalong.net 與維基百科補上，官方沒有圖片，暫不放縮圖，PB 價格為 Dalong 記載的未稅價</li>
+        <li><b>RG：</b><a href="https://bandai-hobby.net/brand/rg/" target="_blank" rel="noopener">萬代官方 RG 清單</a>（品項、定價、發售日、縮圖）、<a href="https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89" target="_blank" rel="noopener">日文維基百科「リアルグレード」</a>（編號）</li>
+        <li><b>PG：</b><a href="https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89" target="_blank" rel="noopener">日文維基百科「パーフェクトグレード」</a>：品項與發售年月</li>
+        <li><a href="https://ganpura.mizukusa.jp.net/2024/09/05/pg1/" target="_blank" rel="noopener">GUNPLA ROOM PG 一覽</a>：定價</li>
+        <li><a href="https://gunpla-database.doc-sin.life/" target="_blank" rel="noopener">ガンプラデータベース</a>：PB 定價</li>
+        <li><a href="https://spotgeeks.news/archives/15048" target="_blank" rel="noopener">スポットギークス</a>、<a href="https://harmonizers-jp.com/gunpla-reprint-schedule-2026/" target="_blank" rel="noopener">リーチャのガンプラ再販情報</a>、<a href="https://ponplablog.com/2026-12/" target="_blank" rel="noopener">ぽんぷらブログ</a>：2026–2027 再版紀錄與預定</li>
+        <li><a href="https://www.youtube.com/@NYCHOBBY" target="_blank" rel="noopener">NYC HOBBY</a> 每月「高達模型速報」影片：2023–2026 再版紀錄</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-code="NOTICE">注意</h3>
+      <ul>
+        <li>再版日期常會延期，購買前請以萬代與店家公告為準。</li>
+        <li>縮圖與萬代官方網站各等級清單頁使用的商品圖相同，版權屬於 BANDAI SPIRITS。官網沒有收錄的限定品，圖片取自 <a href="https://gundam-official.com/" target="_blank" rel="noopener">GUNDAM Official Website</a>、<a href="https://gunpla.fandom.com/wiki/Perfect_Grade" target="_blank" rel="noopener">Gunpla Wiki</a>、<a href="https://www.scalemates.com/" target="_blank" rel="noopener">Scalemates</a>、<a href="https://www.toy-people.com/" target="_blank" rel="noopener">玩具人</a> 與 <a href="http://glimited.blogspot.com/" target="_blank" rel="noopener">G-Limited</a>。</li>
+        <li>非鋼彈的 PG（新世紀福音戰士、千年鷹號）、RG（機動警察、勇者王、福音戰士等）與 FULL MECHANICS（境界戰機 1/48 等）、SD CROSS SILHOUETTE（無敵鐵金剛、勇者王等）不列入；一番賞獎品版（例如 MGSD 獵魔鋼彈［Solid Clear］）也不列入。</li>
+        <li>「蝦皮購買」按鈕為蝦皮聯盟行銷連結，透過它購買時本站可能獲得分潤，不影響你的購買價格；連到的是查價當時、篩選過的賣家中最便宜的現貨，價格與庫存請以蝦皮頁面為準。</li>
+        <li>有錯誤或漏列歡迎回報。</li>
+      </ul>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const CH = {
+    general:{label:"一般販售",short:"一般",color:"var(--c-general)",ink:"var(--on-general)"},
+    pb:{label:"PB 限定",short:"PB",color:"var(--c-pb)"},
+    gbase:{label:"鋼彈基地限定",short:"鋼彈基地",color:"var(--c-gbase)"},
+    event:{label:"活動限定",short:"活動",color:"var(--c-event)"},
+    other:{label:"其他限定",short:"其他",color:"var(--c-other)"}
+  };
+  const KIND = {kit:"本體",variant:"特別版／配色版",option:"配件・擴充"};
+  const MAIN_CH = ["general","pb"];
+  let DATA = [], META = {}, SUB = "";
+  const st = {q:"",ch:new Set(),kind:new Set(),onlyNext:false,sort:"new",view:"cards",line:"",series:"",limit:120};
+  const PAGE = 120;
+  try{const v=localStorage.getItem("gl-view"); if(v==="table"||v==="cards") st.view=v;}catch(e){}
+  st.rpSort="asc"; try{if(localStorage.getItem("gl-rpsort")==="desc") st.rpSort="desc";}catch(e){}
+
+  const $ = s=>document.querySelector(s);
+  const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const fmtYM = ym=>{ if(!ym) return ""; const [y,m]=ym.split("-"); return m==="Q1"? `${y}.1–3月` : m? `${y}.${m}` : `${y}`; };
+  const yen = p=> p? "¥"+p.toLocaleString("ja-JP") : "";
+
+  const GRADES = {
+    pg:{label:"PG", file:"data/pg.json?v=20"},
+    rg:{label:"RG", file:"data/rg.json?v=12"},
+    mg:{label:"MG", file:"data/mg.json?v=23"},
+    mgex:{label:"MGEX", file:"data/mgex.json?v=10"},
+    hg:{label:"HG", file:"data/hg.json?v=32"},
+    mgsd:{label:"MGSD", file:"data/mgsd.json?v=6"},
+    fm:{label:"FM", file:"data/fm.json?v=7"},
+    re100:{label:"RE/100", file:"data/re100.json?v=8"},
+    eg:{label:"EG", file:"data/eg.json?v=6"},
+    ops:{label:"OPS", file:"data/ops.json?v=6"},
+    hirm:{label:"HiRM", file:"data/hirm.json?v=7"},
+    bb:{label:"BB戰士", file:"data/bb.json?v=9", num:"BB戰士 編號"},
+    sdcs:{label:"SDCS", file:"data/sdcs.json?v=9"},
+    sdex:{label:"SDEX", file:"data/sdex.json?v=7", num:"SDEX 編號"},
+    sdw:{label:"SDW HEROES", file:"data/sdw.json?v=7"},
+    sangoku:{label:"三國創傑傳", file:"data/sangoku.json?v=7"},
+    sdgg:{label:"SD G世代", file:"data/sdgg.json?v=7", num:"G世代 編號"},
+    sdother:{label:"其他 SD", file:"data/sdother.json?v=7"},
+    decal:{label:"鋼彈水貼紙", file:"data/decal.json?v=4", num:"水貼紙 編號"},
+    reprint:{label:"再版情報", file:"data/reprint.json?v=3"}
+  };
+  // other regions' Chinese names, shown small after the Taiwan name
+  function altNames(d){
+    const a=[d.zhHK&&(d.zhHKCN?"港・陸：":"港：")+d.zhHK, !d.zhHKCN&&d.zhCN&&"陸："+d.zhCN].filter(Boolean);
+    return a.length?`<span class="alt">（${esc(a.join("／"))}）</span>`:"";
+  }
+  // English words for searching (e.g. "unicorn" finds ユニコーンVer. kits)
+  const EN={"ユニコーン":"unicorn","バンシィ":"banshee","フェネクス":"phenex","ガンダム":"gundam","ザク":"zaku","グフ":"gouf","ドム":"dom","ゲルググ":"gelgoog","ジム":"gm jim","サザビー":"sazabi","ナイチンゲール":"nightingale","シナンジュ":"sinanju","ジオング":"zeong","キュベレイ":"qubeley","ズゴック":"zgok z'gok","ベース・ジャバー":"base jabber","フリーダム":"freedom","ストライク":"strike","ジャスティス":"justice","デスティニー":"destiny","エクシア":"exia","ウイング":"wing","バルバトス":"barbatos","エアリアル":"aerial","クシャトリヤ":"kshatriya","ヤクト・ドーガ":"jagd doga","ギラ・ドーガ":"geara doga","ジェガン":"jegan","νガンダム":"nu","クリアカラー":"clear","メタリック":"metallic","コーティング":"coating"};
+  const enAlias=ja=>Object.keys(EN).filter(k=>ja&&ja.includes(k)).map(k=>EN[k]).join(" ");
+  // thumbnails: a plain image file, or a cell inside a packed sprite sheet
+  function thumbImg(d, lazy){
+    if(d.image) return `<img src="${esc(d.image)}" alt="${lazy?esc(d.zh):""}" loading="lazy">`;
+    const gm=d.grade&&META.grades?META.grades[d.grade]:null;
+    const sp=gm?gm.sprite:META.sprite;
+    if(d.sprite && sp){
+      const [s,c]=d.sprite, total=gm?gm.spriteTotal:META.__spriteTotal, per=sp.cols*sp.rows;
+      const rows = s<sp.count-1 ? sp.rows : Math.ceil((total-per*(sp.count-1))/sp.cols);
+      const col=c%sp.cols, row=Math.floor(c/sp.cols);
+      const x=sp.cols>1?col/(sp.cols-1)*100:0, y=rows>1?row/(rows-1)*100:0;
+      return `<span class="spr" role="img" aria-label="${esc(d.zh)}" style="background-image:url(${sp.prefix}${String(s).padStart(2,"0")}.jpg${sp.ver?"?v="+sp.ver:""});background-size:${sp.cols*100}% ${rows*100}%;background-position:${x}% ${y}%"></span>`;
+    }
+    return "";
+  }
+  let GRADE = "pg";
+
+  function chips(){
+    const chRow=$("#chRow"), kindRow=$("#kindRow");
+    chRow.querySelectorAll(".chip").forEach(b=>b.remove());
+    kindRow.querySelectorAll(".chip:not(#onlyNext)").forEach(b=>b.remove());
+    MAIN_CH.map(k=>[k,CH[k]]).forEach(([k,v])=>{
+      const n=DATA.filter(d=>d.channel===k).length; if(!n) return;
+      const b=document.createElement("button"); b.className="chip"; b.setAttribute("aria-pressed","false");
+      b.style.setProperty("--sw",v.color); b.dataset.ch=k;
+      b.innerHTML=`<span class="dot"></span>${v.label} <span class="n">${n}</span>`;
+      b.onclick=()=>{toggle(st.ch,k,b)}; chRow.appendChild(b);
+    });
+    const cnt=(key)=>{const m=new Map(); DATA.forEach(d=>{if(d[key]) m.set(d[key],(m.get(d[key])||0)+1)}); return m;};
+    const lines=cnt("line"), ls=$("#lineSel");
+    ls.hidden = lines.size<2;
+    ls.innerHTML=`<option value="">產品線：全部</option>`+[...lines].sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<option value="${esc(k)}">${esc(k)}（${n}）</option>`).join("");
+    const sers=cnt("series"), ss=$("#seriesSel");
+    ss.innerHTML=`<option value="">作品：全部</option>`+[...sers].sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<option value="${esc(k)}">${esc(k)}（${n}）</option>`).join("");
+    const anchor=$("#onlyNext");
+    Object.entries(KIND).forEach(([k,v])=>{
+      const n=DATA.filter(d=>d.kind===k).length;
+      const b=document.createElement("button"); b.className="chip"; b.setAttribute("aria-pressed","false");
+      b.innerHTML=`${v} <span class="n">${n}</span>`; b.onclick=()=>{toggle(st.kind,k,b)};
+      kindRow.insertBefore(b,anchor);
+    });
+  }
+  function toggle(set,k,b){ set.has(k)?set.delete(k):set.add(k); st.limit=PAGE; b.setAttribute("aria-pressed",set.has(k)); render(); }
+
+  function filtered(){
+    const q=st.q.trim().toLowerCase();
+    let r=DATA.filter(d=>{
+      if(st.ch.size && !st.ch.has(d.channel)) return false;
+      if(st.kind.size && !st.kind.has(d.kind)) return false;
+      if(st.onlyNext && !d.nextReprint) return false;
+      if(st.line && d.line!==st.line) return false;
+      if(st.series && d.series!==st.series) return false;
+      if(q){ const hay=[d.zh,d.zhHK,d.zhCN,d.ja,d.model,d.series,d.no,d.channelNote,d.line,enAlias(d.ja)].join(" ").toLowerCase(); if(!hay.includes(q)) return false; }
+      return true;
+    });
+    const key=d=>(d.release||"").padEnd(7,"-");
+    if(st.sort==="num") r.sort((a,b)=>(a.no||"999").localeCompare(b.no||"999"));
+    if(st.sort==="new") r.sort((a,b)=>key(b).localeCompare(key(a)));
+    if(st.sort==="old") r.sort((a,b)=>key(a).localeCompare(key(b)));
+    if(st.sort==="reprint") r.sort((a,b)=>(b.lastReprint||"").localeCompare(a.lastReprint||"")||key(b).localeCompare(key(a)));
+    if(st.sort==="price") r.sort((a,b)=>(b.price||0)-(a.price||0));
+    return r;
+  }
+
+  function stats(rows){
+    const all=DATA;
+    const c=k=>all.filter(d=>d.channel===k).length;
+    const lim=all.length-c("general");
+    const withNext=all.filter(d=>d.nextReprint).length;
+    const kits=all.filter(d=>d.kind==="kit").length;
+    $("#tiles").innerHTML=[
+      ["",all.length,"全部品項"],
+      ["gen",c("general"),"一般販售"],
+      ["pb",c("pb"),"PB 限定"],
+      ["lim",lim-c("pb"),"其他限定（基地・活動等）"],
+      ["",kits,"全新本體"],
+      ["re",withNext,"已公布再版／出貨"]
+    ].map(([cls,n,l])=>`<div class="tile ${cls}"><b>${n}</b><span>${l}</span></div>`).join("");
+    const pb=all.filter(d=>d.channel==="pb");
+    const pk=k=>pb.filter(d=>d.kind===k).length;
+    const pct=Math.round(pb.length/all.length*100);
+    const kn=pk("kit"),vn=pk("variant"),on=pk("option");
+    const firstPB=pb.slice().sort((a,b)=>a.release.localeCompare(b.release))[0];
+    $("#pbsplit").innerHTML=!pb.length?"":`
+      <div><b>PB 限定 ${pb.length} 款</b>，占全部 ${pct}%。最早一款是 ${fmtYM(firstPB.release)} 的${esc(firstPB.zh)}。</div>
+      <div class="bar" aria-hidden="true">
+        <i style="width:${kn/pb.length*100}%;background:var(--c-pb)"></i>
+        <i style="width:${vn/pb.length*100}%;background:color-mix(in srgb,var(--c-pb) 60%,var(--paper))"></i>
+        <i style="width:${on/pb.length*100}%;background:color-mix(in srgb,var(--c-pb) 30%,var(--paper))"></i>
+      </div>
+      <div class="legend">
+        <em style="--sw:var(--c-pb)">全新本體 ${kn}</em>
+        <em style="--sw:color-mix(in srgb,var(--c-pb) 60%,var(--paper))">特別版 ${vn}</em>
+        <em style="--sw:color-mix(in srgb,var(--c-pb) 30%,var(--paper))">配件・擴充 ${on}</em>
+      </div>`;
+    // year chart
+    const ys=all.map(d=>+d.release.slice(0,4)); const y0=Math.min(...ys), y1=Math.max(...ys);
+    const years=[]; for(let y=y0;y<=y1;y++) years.push(y);
+    const order=["general","pb","gbase","event","other"];
+    const byY=years.map(y=>{const o={}; order.forEach(k=>o[k]=all.filter(d=>d.channel===k&&d.release.startsWith(String(y))).length); o.t=order.reduce((s,k)=>s+o[k],0); return o;});
+    const max=Math.max(...byY.map(o=>o.t)); const top=Math.ceil(max/2)*2;
+    let html=""; [top/2,top].forEach(v=>{html+=`<div class="gridline" style="bottom:${v/top*100}%"><span>${v}</span></div>`});
+    html+=byY.map((o,i)=>{
+      const tip=`${years[i]}：${o.t} 款`+order.filter(k=>o[k]).map(k=>`\n${CH[k].short} ${o[k]}`).join("");
+      return `<div class="col" title="${esc(tip)}" style="position:relative;z-index:1">${order.filter(k=>o[k]).map(k=>`<i style="height:${o[k]/top*100}%;background:${CH[k].color}"></i>`).join("")}</div>`;
+    }).join("");
+    $("#chart").innerHTML=html;
+    const step=years.length>20?4:2;
+    $("#axis").innerHTML=years.map((y,i)=>`<span>${(i%step===0||y===y1)?"'"+String(y).slice(2):""}</span>`).join("");
+    $("#legend").innerHTML=order.map(k=>`<em style="--sw:${CH[k].color}">${CH[k].label}</em>`).join("");
+  }
+
+  function reprintCell(d,full){
+    const unreleased = (d.release||"") > (META.updated||"").slice(0,7);
+    const last = d.lastReprint ? `<span>${fmtYM(d.lastReprint)}</span>` : `<span class="na">${unreleased?"尚未發售":d.channel==="general"?"近年無紀錄":"—"}</span>`;
+    const next = d.nextReprint ? `<span class="soon">${fmtYM(d.nextReprint)}</span>` : `<span class="na">未公布</span>`;
+    return {last,next};
+  }
+
+  // Shopee affiliate links (data/shopee.json): cheapest in-stock listing from a vetted seller.
+  let SHOPEE={};
+  function buyLink(d){ const x=SHOPEE[d.id]; if(!x||!x.url) return "";
+    return `<a class="buy" href="${esc(x.url)}" target="_blank" rel="sponsored noopener" title="${esc((x.shop?"賣場："+x.shop+" ":"")+(x.checked?"查價："+x.checked:""))}">蝦皮購買${x.price?` <small>NT$${Number(x.price).toLocaleString()}</small>`:""} ↗</a>`; }
+  function card(d){
+    const ch=CH[d.channel]; const {last,next}=reprintCell(d);
+    const notes=[d.reprints&&d.reprints.length>1&&("近年再版："+d.reprints.map(fmtYM).join("、")), d.lastReprintNote&&("再版備註："+d.lastReprintNote), d.nextReprintNote&&("下次："+d.nextReprintNote), d.note].filter(Boolean);
+    const img=thumbImg(d,true);
+    return `<article class="card" style="--sw:${ch.color};--swi:${ch.ink||"var(--paper)"}">
+      <div class="thumb${img?" has-img":""}">${img}
+        <span class="gtag">${esc(d.line||GRADES[d.grade||GRADE].label)}</span>${d.channel==="pb"?`<img class="pb" src="assets/logos/pb.png" alt="PREMIUM BANDAI">`:d.channel==="gbase"?(d.sidef?`<img class="pb sidef" src="assets/logos/sidef.png" alt="GUNDAM SIDE-F">`:`<img class="pb tgb" src="assets/logos/tgb.png" alt="THE GUNDAM BASE">`):""}${d.no?`<span class="no">No.${esc(d.no)}</span>`:""}
+        <span class="mdl">${esc(d.model||"")}</span><span class="stripe"></span>
+      </div>
+      <div class="body">
+        <div class="badges">
+          <span class="b fill">${ch.label}${d.channelNote&&d.channel!=="pb"?"・"+esc(d.channelNote):""}${d.channel==="pb"&&d.channelNote?"・"+esc(d.channelNote.replace("PB ","")):""}</span>
+          <span class="b" style="--sw:var(--muted)">${KIND[d.kind]}</span>
+          ${d.nextReprint?`<span class="b next">${fmtYM(d.nextReprint)} ${d.channel==="pb"?"出貨":"再版"}</span>`:""}
+        </div>
+        <h3 class="name">${esc(d.zh)}${altNames(d)}</h3>
+        <div class="ja">${esc(d.ja)}</div>
+        <div class="meta">${esc(d.series)}</div>
+        <dl class="facts">
+          <dt>發售</dt><dd>${fmtYM(d.release)}</dd>
+          <dt>定價</dt><dd>${yen(d.price)||'<span class="na">—</span>'}</dd>
+          <dt>上次再版</dt><dd>${last}</dd>
+          <dt>下次再版</dt><dd>${next}</dd>
+        </dl>
+        ${notes.length?`<div class="note">${notes.map(esc).join("<br>")}</div>`:""}
+        <div class="links">${d.twUrl?`<a href="${esc(d.twUrl)}" target="_blank" rel="noopener">台灣 PB 商品頁 ↗</a>`:d.url?`<a href="${esc(d.url)}" target="_blank" rel="noopener">${/dalong\.net/.test(d.url)?"Dalong 評測頁":/gundam\.info/.test(d.url)?"鋼彈官網新聞":/toy-people\.com/.test(d.url)?"玩具人報導":/p-bandai\.jp/.test(d.url)?"日本 PB 商品頁":"官方商品頁"} ↗</a>`:""}${buyLink(d)}</div>
+      </div>
+    </article>`;
+  }
+
+  function table(rows){
+    return `<div class="tablewrap"><table><thead><tr>
+      <th></th><th>No.</th><th>商品</th><th>型式番號</th><th>通路</th><th>類型</th><th>發售</th><th>定價</th><th>上次再版</th><th>下次再版</th></tr></thead><tbody>
+      ${rows.map(d=>{const ch=CH[d.channel];const {last,next}=reprintCell(d);return `<tr>
+        <td class="tn">${thumbImg(d,false)}</td>
+        <td class="m">${esc(d.no||"")}</td>
+        <td><b>${esc(d.zh)}</b>${altNames(d)}<span class="ja">${esc(d.ja)}</span></td>
+        <td class="m">${esc(d.model||"")}</td>
+        <td><span class="b fill" style="--sw:${ch.color};--swi:${ch.ink||"var(--paper)"}">${ch.short}</span></td>
+        <td>${KIND[d.kind]}</td>
+        <td class="m">${fmtYM(d.release)}</td>
+        <td class="m">${yen(d.price)}</td>
+        <td class="m">${last}</td>
+        <td class="m">${next}</td></tr>`}).join("")}
+      </tbody></table></div>`;
+  }
+
+  const RP = ()=>GRADE==="reprint";
+  const monLabel = m=>m.endsWith("Q1")? `${m.slice(0,4)} 年 1–3 月（月份未定）` : `${m.slice(0,4)} 年 ${+m.slice(5)} 月`;
+  const GORDER = Object.keys(GRADES);
+  function renderReprint(all){
+    const rows=all.filter(d=>!st.ch.size||st.ch.has(d.channel));
+    $("#secOther").hidden=true;
+    const ms=[...new Set(rows.flatMap(d=>d.months))].sort((a,b)=>endYM(a).localeCompare(endYM(b))||a.localeCompare(b));
+    if(st.rpSort==="desc") ms.reverse();
+    const ent=[]; ms.forEach(m=>rows.filter(d=>d.months.includes(m)).sort((a,b)=>GORDER.indexOf(a.grade)-GORDER.indexOf(b.grade)||(a.no||"").localeCompare(b.no||"")||(b.release||"").localeCompare(a.release||"")).forEach(d=>ent.push([m,d])));
+    $("#count").textContent=`${rows.length} 款・${ent.length} 筆出貨`;
+    $("#mainCount").textContent=`${rows.length} 款`;
+    $("#vCards").setAttribute("aria-pressed",st.view==="cards"); $("#vTable").setAttribute("aria-pressed",st.view==="table");
+    const list=$("#list");
+    if(!ent.length){ list.innerHTML=`<div class="empty">沒有符合條件的再版品項。</div>`; return; }
+    const shown=ent.slice(0,st.limit); let html="";
+    for(const m of ms){ const g=shown.filter(e=>e[0]===m).map(e=>e[1]); if(!g.length) continue;
+      const tot=ent.filter(e=>e[0]===m).length;
+      html+=`<h3 class="mon-h">${monLabel(m)}<span>${tot} 款</span></h3>`+(st.view==="cards"?`<div class="grid">${g.map(card).join("")}</div>`:table(g)); }
+    list.innerHTML=html+(ent.length>shown.length?`<div class="more"><button id="moreBtn" class="chip">再顯示 ${Math.min(PAGE*2,ent.length-shown.length)} 筆（還有 ${ent.length-shown.length} 筆）</button></div>`:"");
+    const mb=$("#moreBtn"); if(mb) mb.onclick=()=>{st.limit+=PAGE*2; render();};
+  }
+  function render(){
+    if(RP()) return renderReprint(filtered());
+    const all=filtered();
+    const rows=all.filter(d=>MAIN_CH.includes(d.channel)&&(!st.ch.size||st.ch.has(d.channel)));
+    const others=all.filter(d=>!MAIN_CH.includes(d.channel));
+    $("#secOther").hidden = !DATA.some(d=>!MAIN_CH.includes(d.channel));
+    const mainTotal=DATA.filter(d=>MAIN_CH.includes(d.channel)).length;
+    $("#count").textContent=`顯示 ${rows.length} / ${mainTotal} 筆`;
+    $("#mainCount").textContent=`${rows.length} 筆`;
+    $("#otherCount").textContent=`${others.length} 筆`;
+    $("#others").innerHTML = !others.length ? `<div class="empty">沒有符合條件的其他限定品項。</div>`
+      : st.view==="cards" ? `<div class="grid">${others.map(card).join("")}</div>` : table(others);
+    $("#vCards").setAttribute("aria-pressed",st.view==="cards");
+    $("#vTable").setAttribute("aria-pressed",st.view==="table");
+    $("#onlyNext").setAttribute("aria-pressed",st.onlyNext);
+    const list=$("#list");
+    if(!rows.length){ list.innerHTML=`<div class="empty">沒有符合條件的品項。試著清除部分篩選，或換個關鍵字。</div>`; return; }
+    const shown=rows.slice(0,st.limit);
+    list.innerHTML = (st.view==="cards" ? `<div class="grid">${shown.map(card).join("")}</div>` : table(shown))
+      + (rows.length>shown.length ? `<div class="more"><button id="moreBtn" class="chip">再顯示 ${Math.min(PAGE*2,rows.length-shown.length)} 筆（還有 ${rows.length-shown.length} 筆）</button></div>` : "");
+    const mb=$("#moreBtn"); if(mb) mb.onclick=()=>{st.limit+=PAGE*2; render();};
+  }
+
+  function bind(){
+    $("#q").addEventListener("input",e=>{st.q=e.target.value;st.limit=PAGE;render()});
+    $("#sort").addEventListener("change",e=>{st.sort=e.target.value;st.limit=PAGE;render()});
+    $("#rpSort").addEventListener("change",e=>{st.rpSort=e.target.value;st.limit=PAGE;try{localStorage.setItem("gl-rpsort",st.rpSort)}catch(x){};render()});
+    $("#lineSel").addEventListener("change",e=>{st.line=e.target.value;st.limit=PAGE;render()});
+    $("#seriesSel").addEventListener("change",e=>{st.series=e.target.value;st.limit=PAGE;render()});
+    $("#onlyNext").onclick=()=>{st.onlyNext=!st.onlyNext;st.limit=PAGE;render()};
+    const setV=v=>{st.view=v;try{localStorage.setItem("gl-view",v)}catch(e){};render()};
+    $("#vCards").onclick=()=>setV("cards"); $("#vTable").onclick=()=>setV("table");
+  }
+
+  const cache={};
+  fetch("data/shopee.json?v=1").then(r=>r.ok?r.json():{items:{}}).then(j=>{SHOPEE=j.items||{}; if(Object.keys(SHOPEE).length&&typeof DATA!=="undefined"&&DATA&&DATA.length) render();}).catch(()=>{});
+  // A reprint month that has ended moves into 上次再版 on its own (Taiwan time), and the next announced month takes its place.
+  const NOW_YM=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit"}).format(new Date()).slice(0,7);
+  const endYM=m=>m.replace(/-Q(\d)$/,(_,q)=>"-"+String(q*3).padStart(2,"0"));
+  function rollReprints(items){
+    for(const d of items){
+      while(d.nextReprint && endYM(d.nextReprint)<NOW_YM){
+        const m=d.nextReprint, note=d.nextReprintNote||"";
+        d.reprints=[...new Set([...(d.reprints||[]),m])].sort((a,b)=>endYM(a).localeCompare(endYM(b)));
+        if(!d.lastReprint||endYM(m)>endYM(d.lastReprint)){ d.lastReprint=m; delete d.lastReprintNote; }
+        const later=[]; const re=/(\d{4}) 年 ([\d、]+) 月/g; let x;
+        const tail=note.split("另公布")[1]||"";
+        if(!/月份未定/.test(tail)) while((x=re.exec(tail))) x[2].split("、").forEach(n=>later.push(x[1]+"-"+n.padStart(2,"0")));
+        delete d.nextReprint; delete d.nextReprintNote;
+        if(later.length){ d.nextReprint=later.shift(); if(later.length) d.nextReprintNote="另公布 "+later.map(v=>v.slice(0,4)+" 年 "+(+v.slice(5))+" 月").join("、")+"再版"; }
+      }
+    }
+  }
+  // HG is split by line suffix (HGUC, HGCE, HGAC, HGFC, HGAW, HG00, HGBF ...); tools/apply_hg_sub.py sets d.sub and the tab list j.subs
+  let SUBS={};
+  // every series logo gets about the same ink area, so wide and square logos look equally big
+  function sizeLogos(){
+    document.querySelectorAll(".grades .grade img").forEach(img=>{
+      const fit=()=>{ const r=img.naturalWidth/img.naturalHeight; if(!r) return;
+        let h=Math.min(44,Math.max(22,Math.sqrt(3400/r))), w=h*r; if(w>140){ w=140; h=w/r; }
+        img.style.height=h.toFixed(1)+"px"; img.style.width=w.toFixed(1)+"px"; };
+      img.complete?fit():img.addEventListener("load",fit,{once:true});
+    });
+  }
+  sizeLogos();
+  function load(hash){
+    let [g,sub]=(hash||"").split("/");
+    if(!GRADES[g]) g="pg";
+    GRADE=g; SUB = g==="hg" ? (sub||"uc") : "";
+    const tabs=$("#subTabs"); tabs.hidden=!SUB;
+    document.querySelectorAll(".grades a.grade").forEach(a=>{const on=a.dataset.grade===g; a.classList.toggle("on",on); on?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");});
+    const done=j=>{
+      if(SUB){ SUBS={}; (j.subs||[]).forEach(([k,l,n])=>SUBS[k]={label:l,n}); if(!SUBS[SUB]) SUB="uc";
+        tabs.innerHTML=(j.subs||[]).map(([k,l,n])=>`<a href="#hg/${k}" data-sub="${k}"${k===SUB?' aria-current="page"':""}>${esc(l)} <small>${n} 款</small></a>`).join("");
+        const cur=tabs.querySelector('[aria-current]'); if(cur) tabs.scrollLeft=cur.offsetLeft-tabs.offsetLeft-tabs.clientWidth/2+cur.offsetWidth/2; }
+      if(g==="reprint") j.items.forEach(d=>{ d.months=d.months.filter(m=>endYM(m)>=NOW_YM); d.nextReprint=d.months[0]; });
+      $("#statsSec").hidden = g==="reprint"; $("#sort").hidden = g==="reprint"; $("#rpSort").hidden = g!=="reprint"; $("#rpSort").value=st.rpSort; $("#onlyNext").hidden = g==="reprint";
+      $("#hMain").firstChild.textContent = g==="reprint" ? "已公布再版／出貨月份 " : "一般販售＋PB 限定 ";
+      META=j; DATA=SUB?j.items.filter(d=>d.sub===SUB):j.items.filter(d=>g!=="reprint"||d.months.length); META.__spriteTotal=j.items.filter(d=>d.sprite).length; st.ch.clear(); st.kind.clear(); st.onlyNext=false; st.line=""; st.series=""; st.limit=PAGE;
+      const hasNum=SUB==="uc"||!!GRADES[g].num||(SUB&&DATA.some(d=>d.no)); $("#sortNum").hidden=!hasNum;
+      $("#sortNum").textContent=(SUB?"HGUC 編號":GRADES[g].num||"編號")+"：001 →";
+      st.sort = SUB==="uc" ? "num" : (hasNum ? (st.sort==="num"?"num":st.sort) : (st.sort==="num" ? "new" : st.sort)); $("#sort").value=st.sort;
+      const label = SUB ? SUBS[SUB].label : GRADES[g].label;
+      $("#updated").innerHTML=`資料截至 <b>${esc(j.updated)}</b><br>${esc(GRADES[g].label)} 共 <b>${DATA.length}</b> ${g==="reprint"?"款":"筆"}`;
+      $("#statTitle").textContent=`${label} 統計`;
+      document.title=`鋼普拉全系列清單・${label}`;
+      chips(); if(g!=="reprint") stats(); render();
+    };
+    if(cache[g]) return done(cache[g]);
+    $("#list").innerHTML=`<div class="empty">載入 ${GRADES[g].label} 資料中…</div>`;
+    fetch(GRADES[g].file).then(r=>{if(!r.ok) throw new Error(r.status); return r.json();}).then(j=>{if(g!=="reprint") rollReprints(j.items); j.items.forEach(d=>{ if(/SIDE-F/i.test(d.channelNote||"")){ d.channel="gbase"; d.sidef=true; } }); cache[g]=j; if(GRADE===g) done(j);}).catch(err=>{
+      $("#list").innerHTML=`<div class="empty">資料載入失敗（${esc(err.message)}）。請重新整理頁面再試一次。</div>`;
+    });
+  }
+  bind();
+  window.addEventListener("hashchange",()=>load(location.hash.slice(1)));
+  load(location.hash.slice(1)||"pg");
+})();
+</script>
+<button class="totop" id="toTop" type="button" aria-label="回到最上面" title="回到最上面">↑<small>TOP</small></button>
+<script>
+(()=>{const b=document.getElementById("toTop");
+  const f=()=>b.classList.toggle("show",scrollY>600); addEventListener("scroll",f,{passive:true}); f();
+  b.addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));})();
+</script>

@@ -1,0 +1,639 @@
+{
+"grade": "SDEX",
+"gradeName": "SD GUNDAM EX-STANDARD",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "sdex-000",
+"zh": "獵魔鋼彈",
+"ja": "ガンダムバルバトス",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2026-02",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_6885/",
+"sprite": [
+0,
+0
+],
+"zhHK": "巴巴托斯高達",
+"zhCN": "巴巴托斯高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-001",
+"zh": "振揚自由鋼彈",
+"ja": "ライジングフリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED FREEDOM",
+"release": "2024-01",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_5074/",
+"reprints": [
+"2026-02"
+],
+"lastReprint": "2026-02",
+"nextReprint": "2027-04",
+"sprite": [
+0,
+1
+],
+"zhHK": "振揚自由高達",
+"zhCN": "振扬自由高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-002",
+"zh": "風靈鋼彈",
+"ja": "ガンダムエアリアル",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2022-10",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_4260/",
+"reprints": [
+"2026-03",
+"2026-08",
+"2026-11"
+],
+"lastReprint": "2026-11",
+"nextReprint": "2027-02",
+"nextReprintNote": "另公布 2027 年 4 月再版",
+"sprite": [
+0,
+2
+],
+"zhHK": "風靈高達",
+"zhCN": "风灵高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-003",
+"zh": "ZGMF-X10A 自由鋼彈 Ver.GCP",
+"ja": "ガンダムベース限定 ZGMF-X10A フリーダムガンダム Ver.GCP",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2021-09",
+"price": 770,
+"channel": "gbase",
+"kind": "variant",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_3574/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+3
+],
+"zhHK": "ZGMF-X10A 自由高達 Ver.GCP",
+"zhCN": "ZGMF-X10A 自由高达 Ver.GCP",
+"zhHKCN": true
+},
+{
+"id": "sdex-004",
+"zh": "飛翼鋼彈零式",
+"ja": "ウイングガンダムゼロ",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2021-09",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_3509/",
+"reprints": [
+"2026-02",
+"2026-06",
+"2026-09"
+],
+"lastReprint": "2026-09",
+"nextReprint": "2027-03",
+"sprite": [
+0,
+4
+],
+"zhHK": "飛翼高達零式",
+"zhCN": "飞翼高达零式",
+"zhHKCN": true
+},
+{
+"id": "sdex-005",
+"zh": "ν鋼彈 vs 沙薩比套組［透明配色］",
+"ja": "νガンダム vs サザビー セット[クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2021-04",
+"price": 1430,
+"channel": "event",
+"kind": "variant",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_3494/",
+"sprite": [
+0,
+5
+],
+"zhHK": "ν高達 vs 沙煞比套組［透明配色］",
+"zhCN": "ν高达 vs 沙扎比套组［透明配色］"
+},
+{
+"id": "sdex-006",
+"zh": "沙薩比",
+"ja": "サザビー",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2020-12",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_3021/",
+"no": "017",
+"reprints": [
+"2026-02"
+],
+"lastReprint": "2026-02",
+"nextReprint": "2027-02",
+"nextReprintNote": "另公布 2027 年 5 月再版",
+"sprite": [
+0,
+6
+],
+"zhHK": "沙煞比",
+"zhCN": "沙扎比"
+},
+{
+"id": "sdex-007",
+"zh": "ν鋼彈",
+"ja": "νガンダム",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2020-12",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_3020/",
+"no": "016",
+"reprints": [
+"2026-02",
+"2026-06"
+],
+"lastReprint": "2026-06",
+"nextReprint": "2027-01",
+"nextReprintNote": "另公布 2027 年 5 月再版",
+"sprite": [
+0,
+7
+],
+"zhHK": "ν高達",
+"zhCN": "ν高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-008",
+"zh": "HELLO KITTY／RX-78-2 鋼彈［透明配色］",
+"ja": "ハローキティ/RX-78-2 ガンダム[SD EX-STANDARD][クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-06",
+"price": 2530,
+"channel": "event",
+"kind": "variant",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_2924/",
+"sprite": [
+0,
+8
+],
+"zhHK": "HELLO KITTY／RX-78-2 高達［透明配色］",
+"zhCN": "HELLO KITTY／RX-78-2 高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "sdex-009",
+"zh": "HELLO KITTY／RX-78-2 鋼彈",
+"ja": "ハローキティ / RX-78-2 ガンダム [SD EX-STANDARD]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2020-02",
+"price": 2530,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_2587/",
+"sprite": [
+0,
+9
+],
+"zhHK": "HELLO KITTY／RX-78-2 高達",
+"zhCN": "HELLO KITTY／RX-78-2 高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-010",
+"zh": "Baby Milo & RX-78-2 鋼彈",
+"ja": "Baby Milo & RX-78-2 GUNDAM [SD EX-STANDARD]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2018-09",
+"price": 3056,
+"channel": "other",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_2034/",
+"channelNote": "特別商品",
+"sprite": [
+0,
+10
+],
+"zhHK": "Baby Milo & RX-78-2 高達",
+"zhCN": "Baby Milo & RX-78-2 高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-011",
+"zh": "TRY燃燒鋼彈",
+"ja": "トライバーニングガンダム",
+"model": "",
+"series": "鋼彈創鬥者系列",
+"release": "2017-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_874/",
+"no": "011",
+"sprite": [
+0,
+11
+],
+"zhHK": "TRY燃燒高達",
+"zhCN": "TRY燃烧高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-012",
+"zh": "地獄死神鋼彈 EW",
+"ja": "ガンダムデスサイズヘルEW",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2017-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_873/",
+"no": "012",
+"reprints": [
+"2026-02",
+"2026-06",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"nextReprint": "2026-12",
+"nextReprintNote": "另公布 2027 年 3 月再版",
+"sprite": [
+0,
+12
+],
+"zhHK": "地獄死神高達 EW",
+"zhCN": "地狱死神高达 EW",
+"zhHKCN": true
+},
+{
+"id": "sdex-013",
+"zh": "命運鋼彈",
+"ja": "デスティニーガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2017-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_872/",
+"no": "009",
+"reprints": [
+"2026-03",
+"2026-06"
+],
+"lastReprint": "2026-06",
+"nextReprint": "2027-03",
+"nextReprintNote": "另公布 2027 年 4 月再版",
+"sprite": [
+0,
+13
+],
+"zhHK": "命運高達",
+"zhCN": "命运高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-014",
+"zh": "獨角獸鋼彈2號機 報喪女妖 命運女神型（破壞模式）",
+"ja": "ユニコーンガンダム2号機バンシィ・ノルン(デストロイ・モード)",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_855/",
+"no": "015",
+"reprints": [
+"2026-03",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"nextReprint": "2027-02",
+"nextReprintNote": "另公布 2027 年 4 月再版",
+"sprite": [
+0,
+14
+],
+"zhHK": "獨角獸高達2號機 報喪女妖 命運女神型（破壞模式）",
+"zhCN": "独角兽高达2号机 报丧女妖 命运女神型（破坏模式）",
+"zhHKCN": true
+},
+{
+"id": "sdex-015",
+"zh": "新安州",
+"ja": "シナンジュ",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-03",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_729/",
+"no": "013",
+"reprints": [
+"2026-03",
+"2026-04"
+],
+"lastReprint": "2026-04",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+15
+],
+"zhHK": "新安洲",
+"zhCN": "新安洲",
+"zhHKCN": true
+},
+{
+"id": "sdex-016",
+"zh": "天狼型獵魔鋼彈",
+"ja": "ガンダムバルバトスルプス",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2016-12",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_2156/",
+"no": "014",
+"sprite": [
+0,
+16
+],
+"zhHK": "天狼型巴巴托斯高達",
+"zhCN": "天狼型巴巴托斯高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-017",
+"zh": "00鋼彈",
+"ja": "ダブルオーガンダム",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_606/",
+"no": "008",
+"reprints": [
+"2026-01",
+"2026-08",
+"2026-11"
+],
+"lastReprint": "2026-11",
+"nextReprint": "2027-02",
+"sprite": [
+0,
+17
+],
+"zhHK": "00高達",
+"zhCN": "00高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-018",
+"zh": "異端鋼彈 紅色機",
+"ja": "ガンダムアストレイ レッドフレーム",
+"model": "",
+"series": "機動戰士鋼彈SEED ASTRAY",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_605/",
+"no": "007",
+"reprints": [
+"2026-03",
+"2026-06"
+],
+"lastReprint": "2026-06",
+"nextReprint": "2026-12",
+"sprite": [
+0,
+18
+],
+"zhHK": "迷惘高達 紅色機",
+"zhCN": "异端高达 红色机"
+},
+{
+"id": "sdex-019",
+"zh": "攻擊自由鋼彈",
+"ja": "ストライクフリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_604/",
+"no": "006",
+"reprints": [
+"2026-03"
+],
+"lastReprint": "2026-03",
+"nextReprint": "2027-03",
+"sprite": [
+0,
+19
+],
+"zhHK": "突擊自由高達",
+"zhCN": "强袭自由高达"
+},
+{
+"id": "sdex-020",
+"zh": "獨角獸鋼彈（破壞模式）",
+"ja": "ユニコーンガンダム(デストロイモード)",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_602/",
+"no": "005",
+"reprints": [
+"2026-03",
+"2026-04"
+],
+"lastReprint": "2026-04",
+"nextReprint": "2027-01",
+"sprite": [
+0,
+20
+],
+"zhHK": "獨角獸高達（破壞模式）",
+"zhCN": "独角兽高达（破坏模式）",
+"zhHKCN": true
+},
+{
+"id": "sdex-021",
+"zh": "飛翼鋼彈零式 EW",
+"ja": "ウイングガンダムゼロ EW",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_601/",
+"no": "004",
+"reprints": [
+"2026-02",
+"2026-06",
+"2026-09"
+],
+"lastReprint": "2026-09",
+"nextReprint": "2026-12",
+"nextReprintNote": "另公布 2027 年 3 月再版",
+"sprite": [
+0,
+21
+],
+"zhHK": "飛翼高達零式 EW",
+"zhCN": "飞翼高达零式 EW",
+"zhHKCN": true
+},
+{
+"id": "sdex-022",
+"zh": "能天使鋼彈",
+"ja": "ガンダムエクシア",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_600/",
+"no": "003",
+"reprints": [
+"2026-01",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"nextReprint": "2027-02",
+"sprite": [
+0,
+22
+],
+"zhHK": "能天使高達",
+"zhCN": "能天使高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-023",
+"zh": "RX-78-2 鋼彈",
+"ja": "RX-78-2 ガンダム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_599/",
+"no": "001",
+"reprints": [
+"2026-02",
+"2026-04",
+"2026-10"
+],
+"lastReprint": "2026-10",
+"nextReprint": "2027-04",
+"sprite": [
+0,
+23
+],
+"zhHK": "RX-78-2 高達",
+"zhCN": "RX-78-2 高达",
+"zhHKCN": true
+},
+{
+"id": "sdex-024",
+"zh": "翔翼型攻擊鋼彈",
+"ja": "エールストライクガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2016-07",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "SDEX",
+"url": "https://bandai-hobby.net/item/01_598/",
+"no": "002",
+"reprints": [
+"2026-03",
+"2026-06"
+],
+"lastReprint": "2026-06",
+"nextReprint": "2026-12",
+"sprite": [
+0,
+24
+],
+"zhHK": "翔翼型突擊高達",
+"zhCN": "翔翼型强袭高达"
+}
+],
+"sprite": {
+"prefix": "assets/sprites/sdex-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

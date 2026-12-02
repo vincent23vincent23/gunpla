@@ -1,0 +1,264 @@
+{
+"grade": "MGSD",
+"gradeName": "MASTER GRADE SD",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "mgsd-00",
+"zh": "00 強化模組",
+"ja": "ダブルオーライザー",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2027-03",
+"price": 6050,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_7379/",
+"note": "預定發售（2027 年 3 月）；2027 年 6 月已排定追加出貨",
+"sprite": [
+0,
+0
+]
+},
+{
+"id": "mgsd-01",
+"zh": "飛翼鋼彈零式 EW［結構塗裝／黑色］",
+"ja": "ウイングガンダムゼロ EW[ストラクチャルコーティング/ブラック]",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2026-11",
+"price": 12100,
+"channel": "pb",
+"kind": "variant",
+"line": "MGSD",
+"url": "https://p-bandai.jp/item/item-1000253283/",
+"sprite": [
+0,
+1
+],
+"zhHK": "飛翼高達零式 EW［結構塗裝／黑色］",
+"zhCN": "飞翼高达零式 EW［结构涂装／黑色］",
+"zhHKCN": true,
+"twUrl": "https://p-bandai.com/tw/item/A2845076001"
+},
+{
+"id": "mgsd-02",
+"zh": "剎帝利",
+"ja": "クシャトリヤ",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2026-09",
+"price": 7700,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_7135/",
+"reprints": [
+"2026-10",
+"2026-11"
+],
+"lastReprint": "2026-11",
+"nextReprint": "2027-06",
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "mgsd-03",
+"zh": "飛翼鋼彈零式 EW［透明配色］",
+"ja": "ガンダムベース限定 ウイングガンダムゼロ EW[クリアカラー]",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2026-07",
+"price": 5280,
+"channel": "gbase",
+"kind": "variant",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_7308/",
+"sprite": [
+0,
+3
+],
+"zhHK": "飛翼高達零式 EW［透明配色］",
+"zhCN": "飞翼高达零式 EW［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "mgsd-04",
+"zh": "命運鋼彈",
+"ja": "デスティニーガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2026-02",
+"price": 4950,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_6881/",
+"reprints": [
+"2026-03",
+"2026-09",
+"2026-11"
+],
+"lastReprint": "2026-11",
+"nextReprint": "2027-02",
+"nextReprintNote": "另公布 2027 年 5 月再版",
+"sprite": [
+0,
+4
+],
+"zhHK": "命運高達",
+"zhCN": "命运高达",
+"zhHKCN": true
+},
+{
+"id": "mgsd-05",
+"zh": "風靈鋼彈",
+"ja": "ガンダムエアリアル",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2025-08",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_5962/",
+"reprints": [
+"2026-07",
+"2026-08"
+],
+"lastReprint": "2026-08",
+"sprite": [
+0,
+5
+],
+"zhHK": "風靈高達",
+"zhCN": "风灵高达",
+"zhHKCN": true
+},
+{
+"id": "mgsd-06",
+"zh": "獵魔鋼彈［鐵血鍍膜］",
+"ja": "ガンダムベース限定 ガンダムバルバトス [アイアンブラッドコーティング]",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2025-06",
+"price": 7150,
+"channel": "gbase",
+"kind": "variant",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_6739/",
+"sprite": [
+0,
+6
+],
+"zhHK": "巴巴托斯高達［鐵血鍍膜］",
+"zhCN": "巴巴托斯高达［铁血镀膜］",
+"zhHKCN": true
+},
+{
+"id": "mgsd-07",
+"zh": "飛翼鋼彈零式 EW",
+"ja": "ウイングガンダムゼロ EW",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2024-11",
+"price": 4950,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_5377/",
+"nextReprint": "2027-01",
+"nextReprintNote": "原定 2026 年 12 月，延至 2027 年 1 月；另公布 2027 年 5 月再版",
+"sprite": [
+0,
+7
+],
+"zhHK": "飛翼高達零式 EW",
+"zhCN": "飞翼高达零式 EW",
+"zhHKCN": true
+},
+{
+"id": "mgsd-08",
+"zh": "自由鋼彈［透明配色］",
+"ja": "ガンダムベース限定 フリーダムガンダム [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2024-05",
+"price": 4510,
+"channel": "gbase",
+"kind": "variant",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_5332/",
+"sprite": [
+0,
+8
+],
+"zhHK": "自由高達［透明配色］",
+"zhCN": "自由高达［透明配色］",
+"zhHKCN": true
+},
+{
+"id": "mgsd-09",
+"zh": "獵魔鋼彈",
+"ja": "ガンダムバルバトス",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2023-10",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_4994/",
+"reprints": [
+"2026-09"
+],
+"lastReprint": "2026-09",
+"nextReprint": "2027-02",
+"nextReprintNote": "另公布 2027 年 5 月再版",
+"sprite": [
+0,
+9
+],
+"zhHK": "巴巴托斯高達",
+"zhCN": "巴巴托斯高达",
+"zhHKCN": true
+},
+{
+"id": "mgsd-10",
+"zh": "自由鋼彈",
+"ja": "フリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2023-01",
+"price": 4290,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD",
+"url": "https://bandai-hobby.net/item/01_4293/",
+"reprints": [
+"2026-03",
+"2026-11"
+],
+"lastReprint": "2026-11",
+"nextReprint": "2027-02",
+"nextReprintNote": "另公布 2027 年 4 月再版",
+"sprite": [
+0,
+10
+],
+"zhHK": "自由高達",
+"zhCN": "自由高达",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/mgsd-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

@@ -1,0 +1,159 @@
+{
+"grade": "MGEX",
+"gradeName": "MASTER GRADE EXTREME",
+"updated": "2026-11-30",
+"items": [
+{
+"id": "mgex-00",
+"zh": "全能攻擊自由鋼彈",
+"ja": "マイティーストライクフリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED FREEDOM",
+"release": "2027-03",
+"price": 26400,
+"channel": "general",
+"kind": "kit",
+"line": "MGEX",
+"url": "https://bandai-hobby.net/item/01_7378/",
+"note": "預定發售（2027 年 3 月）；2027 年 5、6 月已排定追加出貨",
+"sprite": [
+0,
+0
+],
+"zhHK": "全能突擊自由高達",
+"zhCN": "非凡强袭自由高达"
+},
+{
+"id": "mgex-01",
+"zh": "攻擊自由鋼彈［機械內構透明］",
+"ja": "ストライクフリーダムガンダム [メカニカルクリア]",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2026-01",
+"price": 18700,
+"channel": "pb",
+"kind": "variant",
+"line": "MGEX",
+"url": "https://p-bandai.jp/item/item-1000251319/",
+"sprite": [
+0,
+1
+],
+"zhHK": "突擊自由高達［機械內構透明］",
+"zhCN": "强袭自由高达［机械内构透明］"
+},
+{
+"id": "mgex-02",
+"zh": "攻擊自由鋼彈［TWILIGHT COATING］",
+"ja": "ストライクフリーダムガンダム [TWILIGHT COATING]",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2025-12",
+"price": 66000,
+"channel": "event",
+"kind": "variant",
+"line": "MGEX",
+"url": "https://bandai-hobby.net/item/01_7001/",
+"sprite": [
+0,
+2
+],
+"zhHK": "突擊自由高達［TWILIGHT COATING］",
+"zhCN": "强袭自由高达［TWILIGHT COATING］"
+},
+{
+"id": "mgex-03",
+"zh": "攻擊自由鋼彈",
+"ja": "ストライクフリーダムガンダム",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2022-11",
+"price": 17050,
+"channel": "general",
+"kind": "kit",
+"line": "MGEX",
+"url": "https://bandai-hobby.net/item/01_4230/",
+"reprints": [
+"2026-03"
+],
+"lastReprint": "2026-03",
+"sprite": [
+0,
+3
+],
+"zhHK": "突擊自由高達",
+"zhCN": "强袭自由高达"
+},
+{
+"id": "mgex-04",
+"zh": "獨角獸鋼彈 Ver.TWC",
+"ja": "ユニコーンガンダム Ver.TWC",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2020-12",
+"price": 27500,
+"channel": "gbase",
+"kind": "variant",
+"line": "MGEX",
+"url": "https://bandai-hobby.net/item/01_3364/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+4
+],
+"zhHK": "獨角獸高達 Ver.TWC",
+"zhCN": "独角兽高达 Ver.TWC",
+"zhHKCN": true
+},
+{
+"id": "mgex-05",
+"zh": "獨角獸鋼彈 Ver.Ka",
+"ja": "ユニコーンガンダム Ver.Ka",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2020-09",
+"price": 25300,
+"channel": "general",
+"kind": "kit",
+"line": "MGEX",
+"url": "https://bandai-hobby.net/item/01_3010/",
+"nextReprint": "2027-02",
+"nextReprintNote": "再版定價 ¥27,940",
+"sprite": [
+0,
+5
+],
+"zhHK": "獨角獸高達 Ver.Ka",
+"zhCN": "独角兽高达 Ver.Ka",
+"zhHKCN": true
+},
+{
+"id": "mgex-06",
+"zh": "獨角獸鋼彈 Ver.Ka［豪華「獨角獸模式」盒裝］",
+"ja": "ユニコーンガンダム Ver.Ka ［プレミアム“ユニコーンモード”ボックス］",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2020-09",
+"price": 25300,
+"channel": "pb",
+"kind": "variant",
+"line": "MGEX",
+"url": "https://p-bandai.jp/item/item-1000147393/",
+"sprite": [
+0,
+6
+],
+"zhHK": "獨角獸高達 Ver.Ka［豪華「獨角獸模式」盒裝］",
+"zhCN": "独角兽高达 Ver.Ka［豪华「独角兽模式」盒装］",
+"zhHKCN": true,
+"twUrl": "https://p-bandai.com/tw/item/A2544526001"
+}
+],
+"sprite": {
+"prefix": "assets/sprites/mgex-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12020014"
+}
+}

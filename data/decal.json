@@ -1,0 +1,3628 @@
+{
+"grade": "鋼彈水貼紙",
+"gradeName": "GUNDAM DECAL",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "decal-161",
+"zh": "MGSD 飛翼鋼彈零式 EW用",
+"ja": "MGSD ウイングガンダムゼロ EW用",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2027-06",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD 用",
+"url": "https://bandai-hobby.net/item/01_7503/",
+"no": "161",
+"sprite": [
+0,
+0
+],
+"zhHK": "MGSD 飛翼高達零式 EW用",
+"zhCN": "MGSD 飞翼高达零式 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-160",
+"zh": "1/144 攻擊者背包系統用①",
+"ja": "1/144 ストライカーパックシステム用1",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2027-06",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "其他",
+"url": "https://bandai-hobby.net/item/01_7502/",
+"no": "160",
+"sprite": [
+0,
+1
+],
+"zhHK": "1/144 突擊者背包系統用①",
+"zhCN": "1/144 强袭者背包系统用①"
+},
+{
+"id": "decal-159",
+"zh": "MGSD 獵魔鋼彈用",
+"ja": "MGSD ガンダムバルバトス用",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2027-05",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD 用",
+"url": "https://bandai-hobby.net/item/01_7482/",
+"no": "159",
+"sprite": [
+0,
+2
+],
+"zhHK": "MGSD 巴巴托斯高達用",
+"zhCN": "MGSD 巴巴托斯高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-158",
+"zh": "HG 1/144 機動戰士鋼彈SEED C.E.73 STARGAZER 通用①",
+"ja": "HG 1/144 機動戦士ガンダムSEED C.E.73 STARGAZER汎用1",
+"model": "",
+"series": "機動戰士鋼彈SEED C.E.73 STARGAZER",
+"release": "2027-05",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7481/",
+"no": "158",
+"sprite": [
+0,
+3
+],
+"zhHK": "HG 1/144 機動戰士高達SEED C.E.73 STARGAZER 通用①",
+"zhCN": "HG 1/144 机动战士高达SEED C.E.73 STARGAZER 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-157",
+"zh": "RG 1/144 飛翼鋼彈零式用",
+"ja": "RG 1/144 ウイングガンダムゼロ用",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2027-04",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_7469/",
+"no": "157",
+"sprite": [
+0,
+4
+],
+"zhHK": "RG 1/144 飛翼高達零式用",
+"zhCN": "RG 1/144 飞翼高达零式用",
+"zhHKCN": true
+},
+{
+"id": "decal-156",
+"zh": "RG 1/144 次代鋼彈用",
+"ja": "RG 1/144 ガンダムエピオン用",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2027-04",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_7468/",
+"no": "156",
+"sprite": [
+0,
+5
+],
+"zhHK": "RG 1/144 次代高達用",
+"zhCN": "RG 1/144 次代高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-x017467",
+"zh": "鋼彈軟式貼紙 No.1 機動戰士鋼彈 通用①",
+"ja": "ガンダムフレキシブルシールNo.1 機動戦士ガンダム汎用①",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2027-04",
+"price": 660,
+"channel": "general",
+"kind": "kit",
+"line": "軟式貼紙",
+"url": "https://bandai-hobby.net/item/01_7467/",
+"sprite": [
+0,
+6
+],
+"zhHK": "高達軟式貼紙 No.1 機動戰士高達 通用①",
+"zhCN": "高达软式贴纸 No.1 机动战士高达 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-155",
+"zh": "MG 1/100 獵魔鋼彈用",
+"ja": "MG 1/100 ガンダムバルバトス用",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2027-03",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_7385/",
+"no": "155",
+"sprite": [
+0,
+7
+],
+"zhHK": "MG 1/100 巴巴托斯高達用",
+"zhCN": "MG 1/100 巴巴托斯高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-154",
+"zh": "HG 1/144 機動戰士鋼彈 MS IGLOO通用②",
+"ja": "HG 1/144 機動戦士ガンダム MS IGLOO汎用2",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2027-03",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7384/",
+"no": "154",
+"sprite": [
+0,
+8
+],
+"zhHK": "HG 1/144 機動戰士高達 MS IGLOO通用②",
+"zhCN": "HG 1/144 机动战士高达 MS IGLOO通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-153",
+"zh": "RG 1/144 飛翼鋼彈用",
+"ja": "RG 1/144 ウイングガンダム用",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2027-03",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_7383/",
+"no": "153",
+"sprite": [
+0,
+9
+],
+"zhHK": "RG 1/144 飛翼高達用",
+"zhCN": "RG 1/144 飞翼高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-152",
+"zh": "機動新世紀鋼彈X 通用①",
+"ja": "HG 1/144 機動新世紀ガンダムX汎用1",
+"model": "",
+"series": "機動新世紀鋼彈X",
+"release": "2027-03",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7382/",
+"no": "152",
+"sprite": [
+0,
+10
+],
+"zhHK": "機動新世紀高達X 通用①",
+"zhCN": "机动新世纪高达X 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-151",
+"zh": "HG 1/144 機動戰士鋼彈 MS IGLOO通用①",
+"ja": "HG 1/144 機動戦士ガンダム MS IGLOO汎用1",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2027-02",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7369/",
+"no": "151",
+"sprite": [
+0,
+11
+],
+"zhHK": "HG 1/144 機動戰士高達 MS IGLOO通用①",
+"zhCN": "HG 1/144 机动战士高达 MS IGLOO通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-150",
+"zh": "MGSD自由鋼彈用",
+"ja": "MGSD フリーダムガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2027-02",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "MGSD 用",
+"url": "https://bandai-hobby.net/item/01_7368/",
+"no": "150",
+"sprite": [
+0,
+12
+],
+"zhHK": "MGSD自由高達用",
+"zhCN": "MGSD自由高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-149",
+"zh": "機動戰士鋼彈SEED DESTINY 通用①",
+"ja": "HG 1/144 機動戦士ガンダムSEED DESTINY汎用1",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2027-02",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7367/",
+"no": "149",
+"sprite": [
+0,
+13
+],
+"zhHK": "機動戰士高達SEED DESTINY 通用①",
+"zhCN": "机动战士高达SEED DESTINY 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-148",
+"zh": "機動戰士鋼彈第08MS小隊 通用①",
+"ja": "HG 1/144 機動戦士ガンダム第08MS小隊汎用1",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2027-02",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7366/",
+"no": "148",
+"sprite": [
+0,
+14
+],
+"zhHK": "機動戰士高達第08MS小隊 通用①",
+"zhCN": "机动战士高达第08MS小队 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-147",
+"zh": "RG 1/144 RX-78-2 鋼彈 Ver.2.0用",
+"ja": "RG 1/144 RX-78-2 ガンダム Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2027-01",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_7357/",
+"no": "147",
+"sprite": [
+0,
+15
+],
+"zhHK": "RG 1/144 RX-78-2 高達 Ver.2.0用",
+"zhCN": "RG 1/144 RX-78-2 高达 Ver.2.0用",
+"zhHKCN": true
+},
+{
+"id": "decal-146",
+"zh": "RG 1/144 曉鋼彈(大鷲裝備)用",
+"ja": "RG 1/144 アカツキガンダム(オオワシ装備)用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2027-01",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_7356/",
+"no": "146",
+"sprite": [
+0,
+16
+],
+"zhHK": "RG 1/144 曉高達(大鷲裝備)用",
+"zhCN": "RG 1/144 晓高达(大鹫装备)用",
+"zhHKCN": true
+},
+{
+"id": "decal-145",
+"zh": "RG 1/144 威力型脈衝鋼彈SpecⅡ用",
+"ja": "RG 1/144 フォースインパルスガンダムSpecII用",
+"model": "",
+"series": "機動戰士鋼彈SEED FREEDOM",
+"release": "2027-01",
+"price": 770,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_7355/",
+"no": "145",
+"sprite": [
+0,
+17
+],
+"zhHK": "RG 1/144 威力型脈衝高達SpecⅡ用",
+"zhCN": "RG 1/144 威力型脉冲高达SpecⅡ用",
+"zhHKCN": true
+},
+{
+"id": "decal-144",
+"zh": "機動戰士Z鋼彈 通用①",
+"ja": "HG 1/144 機動戦士Zガンダム汎用1",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2027-01",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7354/",
+"no": "144",
+"sprite": [
+0,
+18
+],
+"zhHK": "機動戰士Z高達 通用①",
+"zhCN": "机动战士Z高达 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-143",
+"zh": "HG 1/144 機動戰士鋼彈閃光的哈薩威 通用②",
+"ja": "HG 1/144 機動戦士ガンダム 閃光のハサウェイ汎用2",
+"model": "",
+"series": "機動戰士鋼彈 閃光的哈薩威",
+"release": "2026-04",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_7094/",
+"no": "143",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+19
+],
+"nextReprint": "2027-01",
+"zhHK": "HG 1/144 機動戰士高達閃光的哈薩威 通用②",
+"zhCN": "HG 1/144 机动战士高达闪光的哈萨威 通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-dx10",
+"zh": "DX 10",
+"ja": "ガンダムデカールDX 10",
+"model": "",
+"series": "鋼彈系列",
+"release": "2026-03",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_7072/",
+"no": "DX10",
+"sprite": [
+0,
+20
+]
+},
+{
+"id": "decal-140",
+"zh": "機動戰士Gundam GQuuuuuuX 通用②",
+"ja": "機動戦士Gundam GQuuuuuuX汎用2",
+"model": "",
+"series": "機動戰士鋼彈 GQuuuuuuX",
+"release": "2025-09",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_5988/",
+"no": "140",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+21
+]
+},
+{
+"id": "decal-139",
+"zh": "機動戰士Gundam GQuuuuuuX 通用①",
+"ja": "機動戦士Gundam GQuuuuuuX汎用1",
+"model": "",
+"series": "機動戰士鋼彈 GQuuuuuuX",
+"release": "2025-09",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_5987/",
+"no": "139",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+22
+]
+},
+{
+"id": "decal-142",
+"zh": "機動戰士鋼彈SEED FREEDOM 通用②",
+"ja": "機動戦士ガンダムSEED FREEDOM汎用2",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2025-09",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_5970/",
+"no": "142",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+23
+],
+"nextReprint": "2026-12",
+"zhHK": "機動戰士高達SEED FREEDOM 通用②",
+"zhCN": "机动战士高达SEED FREEDOM 通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-141",
+"zh": "機動戰士鋼彈SEED FREEDOM 通用①",
+"ja": "機動戦士ガンダムSEED FREEDOM汎用1",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2025-09",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_5969/",
+"no": "141",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+24
+],
+"nextReprint": "2026-12",
+"zhHK": "機動戰士高達SEED FREEDOM 通用①",
+"zhCN": "机动战士高达SEED FREEDOM 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-x016720",
+"zh": "RG 1/144 MSN-04FF 沙薩比用 SP Ver.",
+"ja": "RG 1/144 MSN-04FF サザビー用 SP Ver.",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2025-04",
+"price": 990,
+"channel": "gbase",
+"kind": "variant",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_6720/",
+"channelNote": "GUNDAM SIDE-F 限定",
+"sprite": [
+0,
+25
+],
+"zhHK": "RG 1/144 MSN-04FF 沙煞比用 SP Ver.",
+"zhCN": "RG 1/144 MSN-04FF 沙扎比用 SP Ver."
+},
+{
+"id": "decal-x016719",
+"zh": "RG 1/144 RX-93ff ν鋼彈用 SP Ver.",
+"ja": "RG 1/144 RX-93ff νガンダム用 SP Ver.",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2025-04",
+"price": 1320,
+"channel": "gbase",
+"kind": "variant",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_6719/",
+"channelNote": "GUNDAM SIDE-F 限定",
+"sprite": [
+0,
+26
+],
+"zhHK": "RG 1/144 RX-93ff ν高達用 SP Ver.",
+"zhCN": "RG 1/144 RX-93ff ν高达用 SP Ver.",
+"zhHKCN": true
+},
+{
+"id": "decal-x014971",
+"zh": "HG 1/144 宇宙世紀紋章組 1",
+"ja": "ガンダムベース限定 HG 1/144 ユニバーサルセンチュリーエンブレムセット 1",
+"model": "",
+"series": "鋼彈系列",
+"release": "2023-04",
+"price": 550,
+"channel": "gbase",
+"kind": "variant",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4971/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+27
+]
+},
+{
+"id": "decal-138",
+"zh": "RG 1/144 神鋼彈用",
+"ja": "RG 1/144 ゴッドガンダム用",
+"model": "",
+"series": "機動武鬥傳G鋼彈",
+"release": "2023-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_4335/",
+"no": "138",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+0,
+28
+],
+"nextReprint": "2027-06",
+"zhHK": "RG 1/144 神高達用",
+"zhCN": "RG 1/144 神高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-137",
+"zh": "機動戰士鋼彈外傳SIDE STORIES通用②",
+"ja": "機動戦士ガンダム サイドストーリーズ汎用2",
+"model": "",
+"series": "鋼彈系列",
+"release": "2023-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4334/",
+"no": "137",
+"sprite": [
+0,
+29
+],
+"zhHK": "機動戰士高達外傳SIDE STORIES通用②",
+"zhCN": "机动战士高达外传SIDE STORIES通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-136",
+"zh": "機動戰士鋼彈外傳SIDE STORIES通用①",
+"ja": "機動戦士ガンダム サイドストーリーズ汎用1",
+"model": "",
+"series": "鋼彈系列",
+"release": "2023-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4333/",
+"no": "136",
+"sprite": [
+0,
+30
+],
+"zhHK": "機動戰士高達外傳SIDE STORIES通用①",
+"zhCN": "机动战士高达外传SIDE STORIES通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-135",
+"zh": "機動戰士鋼彈 水星的魔女通用③",
+"ja": "機動戦士ガンダム 水星の魔女汎用3",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2023-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4332/",
+"no": "135",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+31
+],
+"zhHK": "機動戰士高達 水星的魔女通用③",
+"zhCN": "机动战士高达 水星的魔女通用③",
+"zhHKCN": true
+},
+{
+"id": "decal-134",
+"zh": "機動戰士鋼彈 水星的魔女通用②",
+"ja": "機動戦士ガンダム 水星の魔女汎用2",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2023-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4331/",
+"no": "134",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+32
+],
+"zhHK": "機動戰士高達 水星的魔女通用②",
+"zhCN": "机动战士高达 水星的魔女通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-133",
+"zh": "機動戰士鋼彈 水星的魔女通用①",
+"ja": "機動戦士ガンダム 水星の魔女汎用1",
+"model": "",
+"series": "機動戰士鋼彈 水星的魔女",
+"release": "2023-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4330/",
+"no": "133",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+33
+],
+"nextReprint": "2027-04",
+"zhHK": "機動戰士高達 水星的魔女通用①",
+"zhCN": "机动战士高达 水星的魔女通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-dx07",
+"zh": "機動戰士鋼彈 鐵血孤兒系列用",
+"ja": "機動戦士ガンダム 鉄血のオルフェンズシリーズ用",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2022-08",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://p-bandai.jp/item/item-1000172977/",
+"no": "DX07",
+"sprite": [
+0,
+34
+],
+"zhHK": "機動戰士高達 鐵血孤兒系列用",
+"zhCN": "机动战士高达 铁血孤儿系列用",
+"zhHKCN": true
+},
+{
+"id": "decal-x014197",
+"zh": "HG 1/144 其他世紀紋章組 1",
+"ja": "ガンダムベース限定 HG 1/144 アザーセンチュリーズエンブレムセット1",
+"model": "",
+"series": "鋼彈系列",
+"release": "2022-04",
+"price": 550,
+"channel": "gbase",
+"kind": "variant",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_4197/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+35
+]
+},
+{
+"id": "decal-132",
+"zh": "RG 1/144 Hi-ν鋼彈用",
+"ja": "RG 1/144 Hi-νガンダム用",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2021-12",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_3675/",
+"no": "132",
+"sprite": [
+0,
+36
+],
+"zhHK": "RG 1/144 Hi-ν高達用",
+"zhCN": "RG 1/144 Hi-ν高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-131",
+"zh": "RG 1/144 吉翁克用",
+"ja": "RG 1/144 ジオング用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2021-12",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_3674/",
+"no": "131",
+"sprite": [
+0,
+37
+],
+"zhHK": "RG 1/144 吉翁號用",
+"zhCN": "RG 1/144 吉翁号用",
+"zhHKCN": true
+},
+{
+"id": "decal-130",
+"zh": "RG 1/144 威力型脈衝鋼彈用",
+"ja": "RG 1/144 フォースインパルスガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2021-12",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_3673/",
+"no": "130",
+"sprite": [
+0,
+38
+],
+"zhHK": "RG 1/144 威力型脈衝高達用",
+"zhCN": "RG 1/144 威力型脉冲高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-129",
+"zh": "HG 1/144 夜鶯用",
+"ja": "HG 1/144 ナイチンゲール用",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2021-12",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_3672/",
+"no": "129",
+"sprite": [
+0,
+39
+]
+},
+{
+"id": "decal-128",
+"zh": "HG 1/144 機動戰士鋼彈00劇場版 通用②",
+"ja": "HG 1/144 劇場版 機動戦士ガンダム00汎用2",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2021-12",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_3671/",
+"no": "128",
+"sprite": [
+0,
+40
+],
+"nextReprint": "2027-05",
+"zhHK": "HG 1/144 機動戰士高達00劇場版 通用②",
+"zhCN": "HG 1/144 机动战士高达00剧场版 通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-127",
+"zh": "HG 1/144 機動戰士鋼彈00劇場版 通用①",
+"ja": "HG 1/144 劇場版 機動戦士ガンダム00汎用1",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2021-12",
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_3670/",
+"no": "127",
+"sprite": [
+0,
+41
+],
+"nextReprint": "2027-05",
+"zhHK": "HG 1/144 機動戰士高達00劇場版 通用①",
+"zhCN": "HG 1/144 机动战士高达00剧场版 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-126",
+"zh": "RG 1/144 沙薩比用",
+"ja": "RG 1/144 サザビー用",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2021-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_3505/",
+"no": "126",
+"sprite": [
+0,
+42
+],
+"nextReprint": "2027-06",
+"zhHK": "RG 1/144 沙煞比用",
+"zhCN": "RG 1/144 沙扎比用"
+},
+{
+"id": "decal-125",
+"zh": "RG 1/144 ν鋼彈用",
+"ja": "RG 1/144 νガンダム用",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2021-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_3504/",
+"no": "125",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+0,
+43
+],
+"nextReprint": "2027-06",
+"zhHK": "RG 1/144 ν高達用",
+"zhCN": "RG 1/144 ν高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-124",
+"zh": "鋼彈創鬥者潛網大戰系列 通用①",
+"ja": "ガンダムビルドダイバーズシリーズ汎用1",
+"model": "",
+"series": "鋼彈創鬥者 潛網大戰",
+"release": "2021-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_3503/",
+"no": "124",
+"sprite": [
+0,
+44
+],
+"zhHK": "高達創鬥者潛網大戰系列 通用①",
+"zhCN": "高达创斗者潜网大战系列 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-123",
+"zh": "機動戰士鋼彈 THE ORIGIN 通用④",
+"ja": "機動戦士ガンダム THE ORIGIN汎用4",
+"model": "",
+"series": "機動戰士鋼彈 THE ORIGIN",
+"release": "2021-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_3502/",
+"no": "123",
+"sprite": [
+0,
+45
+],
+"nextReprint": "2027-02",
+"zhHK": "機動戰士高達 THE ORIGIN 通用④",
+"zhCN": "机动战士高达 THE ORIGIN 通用④",
+"zhHKCN": true
+},
+{
+"id": "decal-122",
+"zh": "機動戰士鋼彈 閃光的哈薩威 通用①",
+"ja": "HG 1/144 機動戦士ガンダム 閃光のハサウェイ汎用1",
+"model": "",
+"series": "機動戰士鋼彈 閃光的哈薩威",
+"release": "2021-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_3501/",
+"no": "122",
+"sprite": [
+0,
+46
+],
+"nextReprint": "2026-12",
+"zhHK": "機動戰士高達 閃光的哈薩威 通用①",
+"zhCN": "机动战士高达 闪光的哈萨威 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-121",
+"zh": "機動戰士鋼彈AGE 通用①",
+"ja": "機動戦士ガンダムAGE汎用1",
+"model": "",
+"series": "機動戰士鋼彈AGE",
+"release": "2021-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_3500/",
+"no": "121",
+"sprite": [
+0,
+47
+],
+"zhHK": "機動戰士高達AGE 通用①",
+"zhCN": "机动战士高达AGE 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-120",
+"zh": "機動戰士鋼彈外傳 THE BLUE DESTINY 通用①",
+"ja": "機動戦士ガンダム外伝 THE BLUE DESTINY汎用1",
+"model": "",
+"series": "機動戰士鋼彈外傳 藍色命運",
+"release": "2018-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1269/",
+"no": "120",
+"sprite": [
+0,
+48
+],
+"nextReprint": "2027-05",
+"zhHK": "機動戰士高達外傳 THE BLUE DESTINY 通用①",
+"zhCN": "机动战士高达外传 THE BLUE DESTINY 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-119",
+"zh": "HG 1/144 機動戰士鋼彈 THE ORIGIN 通用③",
+"ja": "HG 1/144 機動戦士ガンダム THE ORIGIN汎用3",
+"model": "",
+"series": "機動戰士鋼彈 THE ORIGIN",
+"release": "2018-01",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1267/",
+"no": "119",
+"sprite": [
+0,
+49
+],
+"nextReprint": "2027-02",
+"zhHK": "HG 1/144 機動戰士高達 THE ORIGIN 通用③",
+"zhCN": "HG 1/144 机动战士高达 THE ORIGIN 通用③",
+"zhHKCN": true
+},
+{
+"id": "decal-118",
+"zh": "MG 1/100 吉姆狙擊型II／吉姆指揮官型用",
+"ja": "MG 1/100 ジム・スナイパーII/ジム・コマンド用",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2018-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1266/",
+"no": "118",
+"sprite": [
+0,
+50
+],
+"nextReprint": "2027-01"
+},
+{
+"id": "decal-117",
+"zh": "RG 1/144 量子型00用",
+"ja": "RG 1/144 ダブルオークアンタ用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2018-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1265/",
+"no": "117",
+"sprite": [
+0,
+51
+],
+"nextReprint": "2027-03"
+},
+{
+"id": "decal-116",
+"zh": "RG 1/144 MS-06R 通用①",
+"ja": "RG 1/144 MS-06R汎用1",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "2018-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1264/",
+"no": "116",
+"sprite": [
+0,
+52
+]
+},
+{
+"id": "decal-115",
+"zh": "RG 1/144 新安州用",
+"ja": "RG 1/144 シナンジュ用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2018-01",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1263/",
+"no": "115",
+"sprite": [
+0,
+53
+],
+"zhHK": "RG 1/144 新安洲用",
+"zhCN": "RG 1/144 新安洲用",
+"zhHKCN": true
+},
+{
+"id": "decal-114",
+"zh": "HG 1/144 機動戰士鋼彈 雷霆宙域戰線 通用①",
+"ja": "HG 1/144 機動戦士ガンダム サンダーボルト汎用1",
+"model": "",
+"series": "機動戰士鋼彈 雷霆宙域",
+"release": "2017-10",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1141/",
+"no": "114",
+"sprite": [
+0,
+54
+],
+"nextReprint": "2027-02",
+"zhHK": "HG 1/144 機動戰士高達 雷霆宙域戰線 通用①",
+"zhCN": "HG 1/144 机动战士高达 雷霆宙域战线 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-113",
+"zh": "HG 1/144 機動戰士鋼彈 THE ORIGIN 通用②",
+"ja": "HG 1/144 機動戦士ガンダム THE ORIGIN汎用2",
+"model": "",
+"series": "機動戰士鋼彈 THE ORIGIN",
+"release": "2017-10",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1140/",
+"no": "113",
+"sprite": [
+0,
+55
+],
+"zhHK": "HG 1/144 機動戰士高達 THE ORIGIN 通用②",
+"zhCN": "HG 1/144 机动战士高达 THE ORIGIN 通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-112",
+"zh": "RG 1/144 獨角獸鋼彈用",
+"ja": "RG 1/144 ユニコーンガンダム用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-10",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1139/",
+"no": "112",
+"sprite": [
+0,
+56
+],
+"nextReprint": "2027-01",
+"zhHK": "RG 1/144 獨角獸高達用",
+"zhCN": "RG 1/144 独角兽高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-111",
+"zh": "RG 1/144 異端鋼彈 紅色機用",
+"ja": "RG 1/144 ガンダムアストレイレッドフレーム用",
+"model": "",
+"series": "機動戰士鋼彈SEED ASTRAY",
+"release": "2017-10",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1138/",
+"no": "111",
+"sprite": [
+0,
+57
+],
+"zhHK": "RG 1/144 迷惘高達 紅色機用",
+"zhCN": "RG 1/144 异端高达 红色机用"
+},
+{
+"id": "decal-110",
+"zh": "HG 1/144 機動戰士鋼彈MSV通用1",
+"ja": "HG 1/144 機動戦士ガンダムMSV汎用1",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "2017-10",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1137/",
+"no": "110",
+"sprite": [
+0,
+58
+],
+"zhHK": "HG 1/144 機動戰士高達MSV通用1",
+"zhCN": "HG 1/144 机动战士高达MSV通用1",
+"zhHKCN": true
+},
+{
+"id": "decal-109",
+"zh": "RG 1/144 00強化模組用",
+"ja": "RG 1/144 ダブルオーライザー用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2017-10",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1136/",
+"no": "109",
+"sprite": [
+0,
+59
+]
+},
+{
+"id": "decal-108",
+"zh": "機動戰士Z鋼彈／機動戰士鋼彈ZZ 通用①",
+"ja": "機動戦士Zガンダム/機動戦士ガンダムZZ汎用1",
+"model": "",
+"series": "機動戰士鋼彈ZZ",
+"release": "2017-06",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1042/",
+"no": "108",
+"sprite": [
+1,
+0
+],
+"nextReprint": "2027-05",
+"zhHK": "機動戰士Z高達／機動戰士高達ZZ 通用①",
+"zhCN": "机动战士Z高达／机动战士高达ZZ 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-107",
+"zh": "機動戰士鋼彈UC 通用①",
+"ja": "機動戦士ガンダムUC汎用1",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-06",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1041/",
+"no": "107",
+"sprite": [
+1,
+1
+],
+"zhHK": "機動戰士高達UC 通用①",
+"zhCN": "机动战士高达UC 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-106",
+"zh": "RG 1/144 能天使鋼彈用",
+"ja": "RG 1/144 ガンダムエクシア用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2017-06",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_1040/",
+"no": "106",
+"sprite": [
+1,
+2
+],
+"zhHK": "RG 1/144 能天使高達用",
+"zhCN": "RG 1/144 能天使高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-105",
+"zh": "HG 1/144 機動戰士鋼彈 THE ORIGIN 通用①",
+"ja": "HG 1/144 機動戦士ガンダム THE ORIGIN汎用1",
+"model": "",
+"series": "機動戰士鋼彈 THE ORIGIN",
+"release": "2017-06",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1039/",
+"no": "105",
+"sprite": [
+1,
+3
+],
+"zhHK": "HG 1/144 機動戰士高達 THE ORIGIN 通用①",
+"zhCN": "HG 1/144 机动战士高达 THE ORIGIN 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-104",
+"zh": "機動戰士鋼彈 鐵血孤兒 通用②",
+"ja": "機動戦士ガンダム 鉄血のオルフェンズ汎用2",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2017-06",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1038/",
+"no": "104",
+"sprite": [
+1,
+4
+],
+"zhHK": "機動戰士高達 鐵血孤兒 通用②",
+"zhCN": "机动战士高达 铁血孤儿 通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-103",
+"zh": "機動戰士鋼彈 鐵血孤兒 通用①",
+"ja": "機動戦士ガンダム 鉄血のオルフェンズ汎用1",
+"model": "",
+"series": "機動戰士鋼彈 鐵血的孤兒",
+"release": "2017-06",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1037/",
+"no": "103",
+"sprite": [
+1,
+5
+],
+"zhHK": "機動戰士高達 鐵血孤兒 通用①",
+"zhCN": "机动战士高达 铁血孤儿 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-dx06",
+"zh": "機動戰士鋼彈UC MS用【建議1/100比例】",
+"ja": "機動戦士ガンダムUC MS用 【1/100スケール 推奨】",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2014-04",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_4417/",
+"no": "DX06",
+"sprite": [
+1,
+6
+],
+"zhHK": "機動戰士高達UC MS用【建議1/100比例】",
+"zhCN": "机动战士高达UC MS用【建议1/100比例】",
+"zhHKCN": true
+},
+{
+"id": "decal-101",
+"zh": "RG 1/144 Z鋼彈用",
+"ja": "RG 1/144 ゼータガンダム用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2013-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_9/",
+"no": "101",
+"sprite": [
+1,
+7
+],
+"zhHK": "RG 1/144 Z高達用",
+"zhCN": "RG 1/144 Z高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-100",
+"zh": "MG 1/100 重武裝鋼彈 EW用",
+"ja": "MG 1/100 ガンダムヘビーアームズ EW用",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2013-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_8/",
+"no": "100",
+"sprite": [
+1,
+8
+],
+"zhHK": "MG 1/100 重武裝高達 EW用",
+"zhCN": "MG 1/100 重武装高达 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-099",
+"zh": "MG 1/100 沙漠鋼彈 EW用",
+"ja": "MG 1/100 ガンダムサンドロック EX用",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2013-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_7/",
+"no": "099",
+"sprite": [
+1,
+9
+],
+"zhHK": "MG 1/100 沙漠高達 EW用",
+"zhCN": "MG 1/100 沙漠高达 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-098",
+"zh": "MG 1/100 次代鋼彈 EW用",
+"ja": "MG 1/100 ガンダムエピオンEW用",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2013-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_6/",
+"no": "098",
+"sprite": [
+1,
+10
+],
+"zhHK": "MG 1/100 次代高達 EW用",
+"zhCN": "MG 1/100 次代高达 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-097",
+"zh": "MG 1/100 鋼彈 Ver.3.0用",
+"ja": "MG 1/100 ガンダム Ver.3.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2013-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_5/",
+"no": "097",
+"sprite": [
+1,
+11
+],
+"zhHK": "MG 1/100 高達 Ver.3.0用",
+"zhCN": "MG 1/100 高达 Ver.3.0用",
+"zhHKCN": true
+},
+{
+"id": "decal-102",
+"zh": "RG 1/144 鋼彈Mk-II（幽谷規格）用",
+"ja": "RG 1/144 ガンダムMk-II(エゥーゴ仕様)用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2013-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_10/",
+"no": "102",
+"sprite": [
+1,
+12
+],
+"nextReprint": "2027-03",
+"zhHK": "RG 1/144 高達Mk-II（幽谷規格）用",
+"zhCN": "RG 1/144 高达Mk-II（幽谷规格）用",
+"zhHKCN": true
+},
+{
+"id": "decal-096",
+"zh": "RG 1/144 鋼彈試作1號機 西洋杜鵑／全方位推進型用",
+"ja": "RG 1/144 ガンダム試作1号機 ゼフィランサス/フルバーニアン用",
+"model": "",
+"series": "機動戰士鋼彈0083",
+"release": "2013-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_5904/",
+"no": "096",
+"sprite": [
+1,
+13
+],
+"zhHK": "RG 1/144 高達試作1號機 西洋杜鵑／全方位推進型用",
+"zhCN": "RG 1/144 高达试作1号机 西洋杜鹃／全方位推进型用",
+"zhHKCN": true
+},
+{
+"id": "decal-095",
+"zh": "RG 1/144 命運鋼彈用",
+"ja": "RG 1/144 デスティニーガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2013-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_5903/",
+"no": "095",
+"sprite": [
+1,
+14
+],
+"zhHK": "RG 1/144 命運高達用",
+"zhCN": "RG 1/144 命运高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-094",
+"zh": "RG 1/144 攻擊自由鋼彈用",
+"ja": "RG 1/144 ストライクフリーダムガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2013-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_5901/",
+"no": "094",
+"sprite": [
+1,
+15
+],
+"zhHK": "RG 1/144 突擊自由高達用",
+"zhCN": "RG 1/144 强袭自由高达用"
+},
+{
+"id": "decal-093",
+"zh": "MG 1/100 飛翼鋼彈 原型零式 EW用",
+"ja": "MG 1/100 ウイングガンダムプロトゼロ EW用",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2013-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_5900/",
+"no": "093",
+"sprite": [
+1,
+16
+],
+"zhHK": "MG 1/100 飛翼高達 原型零式 EW用",
+"zhCN": "MG 1/100 飞翼高达 原型零式 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-092",
+"zh": "MG 1/100 神龍鋼彈 EW用",
+"ja": "MG 1/100 シェンロンガンダム EW用",
+"model": "",
+"series": "新機動戰記鋼彈W Endless Waltz",
+"release": "2013-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_5899/",
+"no": "092",
+"sprite": [
+1,
+17
+],
+"zhHK": "MG 1/100 神龍高達 EW用",
+"zhCN": "MG 1/100 神龙高达 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-091",
+"zh": "MG 1/100 翔翼型攻擊鋼彈 Ver.RM用",
+"ja": "MG 1/100 エールストライクガンダム Ver.RM用",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2013-11",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_5898/",
+"no": "091",
+"sprite": [
+1,
+18
+],
+"zhHK": "MG 1/100 翔翼型突擊高達 Ver.RM用",
+"zhCN": "MG 1/100 翔翼型强袭高达 Ver.RM用"
+},
+{
+"id": "decal-dx05",
+"zh": "機動戰士鋼彈 吉翁軍MS用【建議1/100比例】",
+"ja": "機動戦士ガンダム ジオン軍MS用【1/100スケール推奨】",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2013-05",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_4415/",
+"no": "DX05",
+"sprite": [
+1,
+19
+],
+"zhHK": "機動戰士高達 吉翁軍MS用【建議1/100比例】",
+"zhCN": "机动战士高达 吉翁军MS用【建议1/100比例】",
+"zhHKCN": true
+},
+{
+"id": "decal-dx04",
+"zh": "機動戰士鋼彈 地球聯邦軍MS用【建議1/100比例】",
+"ja": "機動戦士ガンダム 地球連邦軍MS用【1/100スケール推奨】",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2013-05",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_4414/",
+"no": "DX04",
+"sprite": [
+1,
+20
+],
+"zhHK": "機動戰士高達 地球聯邦軍MS用【建議1/100比例】",
+"zhCN": "机动战士高达 地球联邦军MS用【建议1/100比例】",
+"zhHKCN": true
+},
+{
+"id": "decal-dx03",
+"zh": "機動戰士鋼彈SEED系列用",
+"ja": "機動戦士ガンダムSEEDシリーズ用",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2012-10",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_4413/",
+"no": "DX03",
+"sprite": [
+1,
+21
+],
+"zhHK": "機動戰士高達SEED系列用",
+"zhCN": "机动战士高达SEED系列用",
+"zhHKCN": true
+},
+{
+"id": "decal-dx02",
+"zh": "機動戰士鋼彈UC MS用【建議1/144比例】",
+"ja": "機動戦士ガンダムUC MS用 【1/144スケール 推奨】",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2012-08",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_4412/",
+"no": "DX02",
+"sprite": [
+1,
+22
+],
+"zhHK": "機動戰士高達UC MS用【建議1/144比例】",
+"zhCN": "机动战士高达UC MS用【建议1/144比例】",
+"zhHKCN": true
+},
+{
+"id": "decal-dx01",
+"zh": "機動戰士鋼彈 地球聯邦軍MS・吉翁軍MS用【建議1/144比例】",
+"ja": "機動戦士ガンダム 地球連邦軍MS・ジオン軍MS用【1/144スケール推奨】",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2012-03",
+"price": 1650,
+"channel": "pb",
+"kind": "kit",
+"line": "DX",
+"url": "https://bandai-hobby.net/item/01_4411/",
+"no": "DX01",
+"sprite": [
+1,
+23
+],
+"zhHK": "機動戰士高達 地球聯邦軍MS・吉翁軍MS用【建議1/144比例】",
+"zhCN": "机动战士高达 地球联邦军MS・吉翁军MS用【建议1/144比例】",
+"zhHKCN": true
+},
+{
+"id": "decal-090",
+"zh": "MG 1/100 THE-O用",
+"ja": "MG 1/100 ジ・O用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2010-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_5686/",
+"no": "090",
+"sprite": [
+1,
+24
+]
+},
+{
+"id": "decal-089",
+"zh": "MG 1/100 量子型00用",
+"ja": "MG 1/100 ダブルオークアンタ用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2010-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4563/",
+"no": "089",
+"sprite": [
+1,
+25
+]
+},
+{
+"id": "decal-088",
+"zh": "MG 1/100 死神鋼彈 EW用",
+"ja": "MG 1/100 ガンダムデスサイズ EW用",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2010-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4562/",
+"no": "088",
+"sprite": [
+1,
+26
+],
+"zhHK": "MG 1/100 死神高達 EW用",
+"zhCN": "MG 1/100 死神高达 EW用",
+"zhHKCN": true
+},
+{
+"id": "decal-087",
+"zh": "RG 1/144 夏亞專用薩克用",
+"ja": "RG 1/144 シャア専用ザク用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2010-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_4561/",
+"no": "087",
+"sprite": [
+1,
+27
+],
+"zhHK": "RG 1/144 馬沙專用渣古用",
+"zhCN": "RG 1/144 夏亚专用扎古用"
+},
+{
+"id": "decal-086",
+"zh": "HG 1/144 量子型00用",
+"ja": "HG 1/144 ダブルオークアンタ用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2010-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4559/",
+"no": "086",
+"sprite": [
+1,
+28
+]
+},
+{
+"id": "decal-085",
+"zh": "HGUC 1/144 新安州用",
+"ja": "HGUC 1/144 シナンジュ用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2010-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4558/",
+"no": "085",
+"sprite": [
+1,
+29
+],
+"nextReprint": "2027-05",
+"zhHK": "HGUC 1/144 新安洲用",
+"zhCN": "HGUC 1/144 新安洲用",
+"zhHKCN": true
+},
+{
+"id": "decal-080",
+"zh": "MG 1/100 機動戰士鋼彈00 通用③",
+"ja": "MG 1/100 機動戦士ガンダムOO汎用3",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2010-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4751/",
+"no": "080",
+"sprite": [
+1,
+30
+],
+"zhHK": "MG 1/100 機動戰士高達00 通用③",
+"zhCN": "MG 1/100 机动战士高达00 通用③",
+"zhHKCN": true
+},
+{
+"id": "decal-084",
+"zh": "RG 1/144 鋼彈用",
+"ja": "RG 1/144 ガンダム用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2010-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "RG 用",
+"url": "https://bandai-hobby.net/item/01_4553/",
+"no": "084",
+"sprite": [
+1,
+31
+],
+"zhHK": "RG 1/144 高達用",
+"zhCN": "RG 1/144 高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-083",
+"zh": "MG 1/100 全裝甲型鋼彈用",
+"ja": "MG 1/100 フルアーマーガンダム用",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "2010-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4552/",
+"no": "083",
+"sprite": [
+1,
+32
+],
+"zhHK": "MG 1/100 全裝甲型高達用",
+"zhCN": "MG 1/100 全装甲型高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-082",
+"zh": "MG 1/100 武者鋼彈Mk-II用",
+"ja": "MG 1/100 武者ガンダムMk-II用",
+"model": "",
+"series": "鋼彈系列",
+"release": "2010-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4551/",
+"no": "082",
+"sprite": [
+1,
+33
+],
+"zhHK": "MG 1/100 武者高達Mk-II用",
+"zhCN": "MG 1/100 武者高达Mk-II用",
+"zhHKCN": true
+},
+{
+"id": "decal-081",
+"zh": "MG 1/100 飛翼鋼彈用",
+"ja": "MG 1/100 ウイングガンダム用",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2010-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4550/",
+"no": "081",
+"sprite": [
+1,
+34
+],
+"zhHK": "MG 1/100 飛翼高達用",
+"zhCN": "MG 1/100 飞翼高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-079",
+"zh": "HGUC 1/144 薩克II F2型用",
+"ja": "HGUC 1/144 ザクIIF2型用",
+"model": "",
+"series": "機動戰士鋼彈0083",
+"release": "2010-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4548/",
+"no": "079",
+"sprite": [
+1,
+35
+],
+"zhHK": "HGUC 1/144 渣古II F2型用",
+"zhCN": "HGUC 1/144 扎古II F2型用"
+},
+{
+"id": "decal-078",
+"zh": "PG 1/60 00強化模組2（強化模組）用",
+"ja": "PG 1/60 ダブルオーライザー2(オーライザー)用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "PG 用",
+"url": "https://bandai-hobby.net/item/01_4750/",
+"no": "078",
+"sprite": [
+1,
+36
+]
+},
+{
+"id": "decal-077",
+"zh": "PG 1/60 00強化模組1（00鋼彈）用",
+"ja": "PG 1/60 ダブルオーライザー1(ダブルオーガンダム)用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "PG 用",
+"url": "https://bandai-hobby.net/item/01_4541/",
+"no": "077",
+"sprite": [
+1,
+37
+],
+"zhHK": "PG 1/60 00強化模組1（00高達）用",
+"zhCN": "PG 1/60 00强化模组1（00高达）用",
+"zhHKCN": true
+},
+{
+"id": "decal-076",
+"zh": "HGUC 1/144 獨角獸鋼彈用",
+"ja": "HGUC 1/144 ユニコーンガンダム用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2009-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4540/",
+"no": "076",
+"sprite": [
+1,
+38
+],
+"zhHK": "HGUC 1/144 獨角獸高達用",
+"zhCN": "HGUC 1/144 独角兽高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-075",
+"zh": "MG 1/100 V鋼彈 Ver.Ka用",
+"ja": "MG 1/100 Vガンダム Ver.Ka用",
+"model": "",
+"series": "機動戰士V鋼彈",
+"release": "2009-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4538/",
+"no": "075",
+"sprite": [
+1,
+39
+],
+"nextReprint": "2027-02",
+"zhHK": "MG 1/100 V高達 Ver.Ka用",
+"zhCN": "MG 1/100 V高达 Ver.Ka用",
+"zhHKCN": true
+},
+{
+"id": "decal-074",
+"zh": "MG 1/100 異端鋼彈 藍色機 第二型改用",
+"ja": "MG 1/100 ガンダムアストレイブルーフレームセカンドリバイ用",
+"model": "",
+"series": "機動戰士鋼彈SEED ASTRAY",
+"release": "2009-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4537/",
+"no": "074",
+"sprite": [
+1,
+40
+],
+"zhHK": "MG 1/100 迷惘高達 藍色機 第二型改用",
+"zhCN": "MG 1/100 异端高达 蓝色机 第二型改用"
+},
+{
+"id": "decal-073",
+"zh": "MG 1/100 鋼坦克用",
+"ja": "MG 1/100 ガンタンク用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2009-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4536/",
+"no": "073",
+"sprite": [
+1,
+41
+]
+},
+{
+"id": "decal-072",
+"zh": "HGUC 1/144 機動戰士鋼彈 逆襲的夏亞 新吉翁軍MS用",
+"ja": "HGUC 1/144 機動戦士ガンダム 逆襲のシャア ネオ・ジオン軍MS用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2009-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4533/",
+"no": "072",
+"sprite": [
+1,
+42
+],
+"zhHK": "HGUC 1/144 機動戰士高達 逆襲的馬沙 新吉翁軍MS用",
+"zhCN": "HGUC 1/144 机动战士高达 逆袭的夏亚 新吉翁军MS用"
+},
+{
+"id": "decal-071",
+"zh": "HGUC 1/144 機動戰士鋼彈 逆襲的夏亞 地球聯邦軍MS用",
+"ja": "HGUC 1/144 機動戦士ガンダム 逆襲のシャア 地球連邦軍MS用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2009-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4532/",
+"no": "071",
+"sprite": [
+1,
+43
+],
+"zhHK": "HGUC 1/144 機動戰士高達 逆襲的馬沙 地球聯邦軍MS用",
+"zhCN": "HGUC 1/144 机动战士高达 逆袭的夏亚 地球联邦军MS用"
+},
+{
+"id": "decal-068",
+"zh": "MG 1/100 古夫 Ver.2.0用",
+"ja": "MG 1/100 グフ Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2009-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4531/",
+"no": "068",
+"sprite": [
+1,
+44
+],
+"zhHK": "MG 1/100 老虎 Ver.2.0用",
+"zhCN": "MG 1/100 老虎 Ver.2.0用",
+"zhHKCN": true
+},
+{
+"id": "decal-070",
+"zh": "MG 1/100 G裝甲 寫實配色用",
+"ja": "MG 1/100 Gアーマー リアルタイプカラー用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2009-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1879/",
+"no": "070",
+"sprite": [
+1,
+45
+]
+},
+{
+"id": "decal-069",
+"zh": "MG 1/100 能天使鋼彈用",
+"ja": "MG 1/100 ガンダムエクシア用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1878/",
+"no": "069",
+"sprite": [
+1,
+46
+],
+"zhHK": "MG 1/100 能天使高達用",
+"zhCN": "MG 1/100 能天使高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-067",
+"zh": "MG 1/100 巨劍型脈衝鋼彈用",
+"ja": "MG 1/100 ソードインパルスガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2009-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1876/",
+"no": "067",
+"sprite": [
+1,
+47
+],
+"zhHK": "MG 1/100 巨劍型脈衝高達用",
+"zhCN": "MG 1/100 巨剑型脉冲高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-066",
+"zh": "1/100 熾天使鋼彈用",
+"ja": "1/100 セラヴィ―ガンダム用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "其他",
+"url": "https://bandai-hobby.net/item/01_1875/",
+"no": "066",
+"sprite": [
+1,
+48
+],
+"zhHK": "1/100 熾天使高達用",
+"zhCN": "1/100 炽天使高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-065",
+"zh": "1/100 墮天使鋼彈用",
+"ja": "1/100 アリオスガンダム用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "其他",
+"url": "https://bandai-hobby.net/item/01_1874/",
+"no": "065",
+"sprite": [
+1,
+49
+],
+"zhHK": "1/100 墮天使高達用",
+"zhCN": "1/100 堕天使高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-064",
+"zh": "1/100 智天使鋼彈用",
+"ja": "1/100 ケルディムガンダム用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "其他",
+"url": "https://bandai-hobby.net/item/01_1873/",
+"no": "064",
+"sprite": [
+1,
+50
+],
+"zhHK": "1/100 智天使高達用",
+"zhCN": "1/100 智天使高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-063",
+"zh": "1/100 00強化模組用",
+"ja": "1/100 ダブルオーライザー用",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2009-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "其他",
+"url": "https://bandai-hobby.net/item/01_1872/",
+"no": "063",
+"sprite": [
+1,
+51
+]
+},
+{
+"id": "decal-062",
+"zh": "MG 1/100 G戰機 鋼彈Ver.2.0用 V作戰模型用",
+"ja": "MG 1/100 Gファイター ガンダムVer.2.0用 V作戦モデル用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2009-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1871/",
+"no": "062",
+"sprite": [
+1,
+52
+],
+"zhHK": "MG 1/100 G戰機 高達Ver.2.0用 V作戰模型用",
+"zhCN": "MG 1/100 G战机 高达Ver.2.0用 V作战模型用",
+"zhHKCN": true
+},
+{
+"id": "decal-061",
+"zh": "MG 1/100 吉姆 Ver.2.0用",
+"ja": "MG 1/100 ジム Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2009-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1870/",
+"no": "061",
+"sprite": [
+1,
+53
+]
+},
+{
+"id": "decal-060",
+"zh": "MG 1/100 鋼彈 Ver.2.0用 寫實型",
+"ja": "MG 1/100 ガンダムVer.2.0用リアルタイプ",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2008-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4749/",
+"no": "060",
+"sprite": [
+1,
+54
+],
+"zhHK": "MG 1/100 高達 Ver.2.0用 寫實型",
+"zhCN": "MG 1/100 高达 Ver.2.0用 写实型",
+"zhHKCN": true
+},
+{
+"id": "decal-057",
+"zh": "MG 1/100 新安州 Ver.Ka用",
+"ja": "MG 1/100 シナンジュVer.Ka用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2008-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4522/",
+"no": "057",
+"sprite": [
+1,
+55
+],
+"zhHK": "MG 1/100 新安洲 Ver.Ka用",
+"zhCN": "MG 1/100 新安洲 Ver.Ka用",
+"zhHKCN": true
+},
+{
+"id": "decal-059",
+"zh": "MG 1/100 量產型薩克 Ver.2.0用 寫實型",
+"ja": "MG 1/100 量産型ザクVer.2.0用リアルタイプ",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2008-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1869/",
+"no": "059",
+"sprite": [
+1,
+56
+],
+"zhHK": "MG 1/100 量產型渣古 Ver.2.0用 寫實型",
+"zhCN": "MG 1/100 量产型扎古 Ver.2.0用 写实型"
+},
+{
+"id": "decal-058",
+"zh": "MG 1/100 薩克加農用",
+"ja": "MG 1/100 ザクキャノン用",
+"model": "",
+"series": "機動戰士鋼彈 THE ORIGIN",
+"release": "2008-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1868/",
+"no": "058",
+"sprite": [
+1,
+57
+],
+"zhHK": "MG 1/100 渣古加農用",
+"zhCN": "MG 1/100 扎古加农用"
+},
+{
+"id": "decal-056",
+"zh": "MG 1/100 強尼・萊汀專用薩克 Ver.2.0用／真・松永專用薩克 Ver.2.0用",
+"ja": "MG 1/100 ジョニーライデン専用ザク Ver.2.0用/シンマツナガ専用ザク Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "2008-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1867/",
+"no": "056",
+"sprite": [
+1,
+58
+],
+"zhHK": "MG 1/100 強尼・萊汀專用渣古 Ver.2.0用／真・松永專用渣古 Ver.2.0用",
+"zhCN": "MG 1/100 强尼・莱汀专用扎古 Ver.2.0用／真・松永专用扎古 Ver.2.0用"
+},
+{
+"id": "decal-055",
+"zh": "MG 1/100 無限正義鋼彈用",
+"ja": "MG 1/100 インフィニットジャスティスガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2008-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1864/",
+"no": "055",
+"sprite": [
+1,
+59
+],
+"zhHK": "MG 1/100 無限正義高達用",
+"zhCN": "MG 1/100 无限正义高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-054",
+"zh": "HGUC 0800系列 吉翁用",
+"ja": "機動戦士ガンダム0080シリーズ汎用2",
+"model": "",
+"series": "機動戰士鋼彈0080",
+"release": "2008-08",
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1863/",
+"no": "054",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+0
+]
+},
+{
+"id": "decal-053",
+"zh": "HGUC 0800系列 地球聯邦軍用",
+"ja": "機動戦士ガンダム0080シリーズ汎用1",
+"model": "",
+"series": "機動戰士鋼彈0080",
+"release": "2008-08",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1862/",
+"no": "053",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+1
+]
+},
+{
+"id": "decal-052",
+"zh": "MG 1/100 鋼彈 Ver.2.0用",
+"ja": "MG 1/100 ガンダム Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2008-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1861/",
+"no": "052",
+"sprite": [
+2,
+2
+],
+"zhHK": "MG 1/100 高達 Ver.2.0用",
+"zhCN": "MG 1/100 高达 Ver.2.0用",
+"zhHKCN": true
+},
+{
+"id": "decal-051",
+"zh": "MG 1/100 真武者頑駄無用",
+"ja": "MG 1/100 真武者頑駄無用",
+"model": "",
+"series": "鋼彈系列",
+"release": "2008-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1860/",
+"no": "051",
+"sprite": [
+2,
+3
+]
+},
+{
+"id": "decal-050",
+"zh": "MG 1/100 威力型脈衝鋼彈用",
+"ja": "MG 1/100 フォースインパルスガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2008-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1859/",
+"no": "050",
+"sprite": [
+2,
+4
+],
+"zhHK": "MG 1/100 威力型脈衝高達用",
+"zhCN": "MG 1/100 威力型脉冲高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-049",
+"zh": "MG 1/100 攻擊鋼彈用",
+"ja": "MG 1/100 ストライクガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2008-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1858/",
+"no": "049",
+"sprite": [
+2,
+5
+],
+"zhHK": "MG 1/100 突擊高達用",
+"zhCN": "MG 1/100 强袭高达用"
+},
+{
+"id": "decal-044",
+"zh": "MG 1/100 獨角獸鋼彈 Ver.Ka用",
+"ja": "MG 1/100 ユニコーンガンダム Ver.Ka用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2008-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4515/",
+"no": "044",
+"sprite": [
+2,
+6
+],
+"zhHK": "MG 1/100 獨角獸高達 Ver.Ka用",
+"zhCN": "MG 1/100 独角兽高达 Ver.Ka用",
+"zhHKCN": true
+},
+{
+"id": "decal-048",
+"zh": "機動戰士鋼彈SEED FRAME ASTRAYS 通用",
+"ja": "機動戦士ガンダムSEED FRAME ASTRAYS汎用",
+"model": "",
+"series": "機動戰士鋼彈SEED ASTRAY",
+"release": "2008-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1857/",
+"no": "048",
+"sprite": [
+2,
+7
+],
+"zhHK": "機動戰士高達SEED FRAME ASTRAYS 通用",
+"zhCN": "机动战士高达SEED FRAME ASTRAYS 通用",
+"zhHKCN": true
+},
+{
+"id": "decal-047",
+"zh": "機動戰士鋼彈 OO 通用②",
+"ja": "HG 1/144 機動戦士ガンダムOO用2",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2008-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1856/",
+"no": "047",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+2,
+8
+],
+"zhHK": "機動戰士高達 OO 通用②",
+"zhCN": "机动战士高达 OO 通用②",
+"zhHKCN": true
+},
+{
+"id": "decal-046",
+"zh": "鋼彈00 天上人陣營 通用①",
+"ja": "機動戦士ガンダムOO汎用1",
+"model": "",
+"series": "機動戰士鋼彈00",
+"release": "2008-03",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1855/",
+"no": "046",
+"reprints": [
+"2026-10"
+],
+"lastReprint": "2026-10",
+"sprite": [
+2,
+9
+],
+"zhHK": "高達00 天上人陣營 通用①",
+"zhCN": "高达00 天上人阵营 通用①",
+"zhHKCN": true
+},
+{
+"id": "decal-045",
+"zh": "MG 1/100 黑色三連星薩克 Ver.2.0用",
+"ja": "MG 1/100 黒い三連星ザク Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈 MSV",
+"release": "2008-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1853/",
+"no": "045",
+"sprite": [
+2,
+10
+],
+"zhHK": "MG 1/100 黑色三連星渣古 Ver.2.0用",
+"zhCN": "MG 1/100 黑色三连星扎古 Ver.2.0用"
+},
+{
+"id": "decal-043",
+"zh": "MG 1/100 命運鋼彈用",
+"ja": "MG 1/100 デスティニーガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2008-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1852/",
+"no": "043",
+"sprite": [
+2,
+11
+],
+"zhHK": "MG 1/100 命運高達用",
+"zhCN": "MG 1/100 命运高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-042",
+"zh": "HG 1/144 機動戰士鋼彈SEED系列用",
+"ja": "HG 1/144 機動戦士ガンダムSEEDシリーズ用",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2007-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4505/",
+"no": "042",
+"sprite": [
+2,
+12
+],
+"zhHK": "HG 1/144 機動戰士高達SEED系列用",
+"zhCN": "HG 1/144 机动战士高达SEED系列用",
+"zhHKCN": true
+},
+{
+"id": "decal-041",
+"zh": "MG 1/100 夏亞專用傑爾古格 Ver.2.0用／夏亞專用薩克 Ver.2.0用",
+"ja": "MG 1/100 シャア専用ゲルググ Ver.2.0用/シャア専用ザク Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2007-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4504/",
+"no": "041",
+"sprite": [
+2,
+13
+],
+"zhHK": "MG 1/100 馬沙專用高格 Ver.2.0用／馬沙專用渣古 Ver.2.0用",
+"zhCN": "MG 1/100 夏亚专用勇士 Ver.2.0用／夏亚专用扎古 Ver.2.0用"
+},
+{
+"id": "decal-040",
+"zh": "MG 1/100 MS-06J 薩克 Ver.2.0用",
+"ja": "MG 1/100 MS-06J ザク Ver.2.0用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2007-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1851/",
+"no": "040",
+"sprite": [
+2,
+14
+],
+"zhHK": "MG 1/100 MS-06J 渣古 Ver.2.0用",
+"zhCN": "MG 1/100 MS-06J 扎古 Ver.2.0用"
+},
+{
+"id": "decal-039",
+"zh": "HGUC 通用「吉翁用④」",
+"ja": "HGUC 1/144 ジオン軍MS用4",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2007-07",
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1850/",
+"no": "039",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+15
+]
+},
+{
+"id": "decal-038",
+"zh": "HGUC 通用「吉翁用③」",
+"ja": "HGUC 1/144 ジオン軍MS用3",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2007-07",
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1849/",
+"no": "038",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+16
+]
+},
+{
+"id": "decal-037",
+"zh": "HGUC 通用「地球聯邦用②」",
+"ja": "HGUC 1/144 地球連邦軍MS用2",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2007-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1848/",
+"no": "037",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+17
+]
+},
+{
+"id": "decal-036",
+"zh": "1/100 機動戰士鋼彈SEED DESTINY MS用",
+"ja": "1/100 機動戦士ガンダムSEED DESTINYモビルスーツ用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2007-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "通用",
+"url": "https://bandai-hobby.net/item/01_1847/",
+"no": "036",
+"sprite": [
+2,
+18
+],
+"zhHK": "1/100 機動戰士高達SEED DESTINY MS用",
+"zhCN": "1/100 机动战士高达SEED DESTINY MS用",
+"zhHKCN": true
+},
+{
+"id": "decal-035",
+"zh": "HGUC 1/144 ADVANCE OF Z 系列用",
+"ja": "HGUC 1/144 アドバンス オブ ゼータ シリーズ用",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2007-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_1846/",
+"no": "035",
+"sprite": [
+2,
+19
+]
+},
+{
+"id": "decal-034",
+"zh": "MG 1/100 漆黑攻擊鋼彈用",
+"ja": "MG 1/100 ストライクノワールガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED ASTRAY",
+"release": "2007-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1845/",
+"no": "034",
+"sprite": [
+2,
+20
+],
+"zhHK": "MG 1/100 漆黑突擊高達用",
+"zhCN": "MG 1/100 漆黑强袭高达用"
+},
+{
+"id": "decal-033",
+"zh": "MG 1/100 骷髏鋼彈X1（Ver.Ka）用",
+"ja": "MG 1/100 クロスボーンガンダムX1(Ver.Ka)用",
+"model": "",
+"series": "海盜鋼彈",
+"release": "2007-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1844/",
+"no": "033",
+"sprite": [
+2,
+21
+],
+"zhHK": "MG 1/100 海盜高達X1（Ver.Ka）用",
+"zhCN": "MG 1/100 海盗高达X1（Ver.Ka）用",
+"zhHKCN": true
+},
+{
+"id": "decal-032",
+"zh": "MG 1/100 Hi-ν鋼彈用",
+"ja": "MG 1/100 Hi-ニューガンダム用",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2007-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1842/",
+"no": "032",
+"sprite": [
+2,
+22
+],
+"zhHK": "MG 1/100 Hi-ν高達用",
+"zhCN": "MG 1/100 Hi-ν高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-031",
+"zh": "MG 1/100 攻擊自由鋼彈用",
+"ja": "MG 1/100 ストライクフリーダムガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED DESTINY",
+"release": "2007-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1841/",
+"no": "031",
+"sprite": [
+2,
+23
+],
+"zhHK": "MG 1/100 突擊自由高達用",
+"zhCN": "MG 1/100 强袭自由高达用"
+},
+{
+"id": "decal-030",
+"zh": "HGUC 通用「地球聯邦用①」",
+"ja": "HGUC 1/144 地球連邦軍MS用1",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2006-08",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4499/",
+"no": "030",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+24
+]
+},
+{
+"id": "decal-029",
+"zh": "HGUC 通用「吉翁MS用②」",
+"ja": "HGUC 1/144 ジオン軍MS用2",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2006-08",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4498/",
+"no": "029",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+25
+]
+},
+{
+"id": "decal-028",
+"zh": "HGUC 通用「吉翁MS用①」",
+"ja": "HGUC 1/144 ジオン軍MS用1",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2006-08",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "HG 用",
+"url": "https://bandai-hobby.net/item/01_4497/",
+"no": "028",
+"reprints": [
+"2026-11"
+],
+"lastReprint": "2026-11",
+"sprite": [
+2,
+26
+]
+},
+{
+"id": "decal-027",
+"zh": "EX 1/1700 艦船模型用",
+"ja": "EX 1/1700 艦船モデル用",
+"model": "",
+"series": "鋼彈系列",
+"release": "2006-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "其他",
+"url": "https://bandai-hobby.net/item/01_1840/",
+"no": "027",
+"sprite": [
+2,
+27
+]
+},
+{
+"id": "decal-026",
+"zh": "MG 1/100 吉昂用",
+"ja": "MG 1/100 ギャン用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2006-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1839/",
+"no": "026",
+"sprite": [
+2,
+28
+]
+},
+{
+"id": "decal-025",
+"zh": "MG 1/100 鋼彈F91用",
+"ja": "MG 1/100 ガンダムF91用",
+"model": "",
+"series": "機動戰士鋼彈F91",
+"release": "2006-08",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1838/",
+"no": "025",
+"sprite": [
+2,
+29
+],
+"zhHK": "MG 1/100 高達F91用",
+"zhCN": "MG 1/100 高达F91用",
+"zhHKCN": true
+},
+{
+"id": "decal-024",
+"zh": "MG 1/100 機動戰士鋼彈0083系列用",
+"ja": "MG 1/100 機動戦士ガンダム0083シリーズ用",
+"model": "",
+"series": "機動戰士鋼彈0083",
+"release": "2005-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1837/",
+"no": "024",
+"sprite": [
+2,
+30
+],
+"nextReprint": "2027-02",
+"zhHK": "MG 1/100 機動戰士高達0083系列用",
+"zhCN": "MG 1/100 机动战士高达0083系列用",
+"zhHKCN": true
+},
+{
+"id": "decal-023",
+"zh": "MG 通用「逆襲的夏亞」",
+"ja": "MG 1/100 機動戦士ガンダム 逆襲のシャアシリーズ用",
+"model": "",
+"series": "機動戰士鋼彈 逆襲的夏亞",
+"release": "2005-12",
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1836/",
+"no": "023",
+"sprite": [
+2,
+31
+],
+"zhHK": "MG 通用「逆襲的馬沙」"
+},
+{
+"id": "decal-022",
+"zh": "MG 1/100 機動戰士Z鋼彈系列用",
+"ja": "MG 1/100 機動戦士Zガンダムシリーズ用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-12",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1835/",
+"no": "022",
+"sprite": [
+2,
+32
+],
+"zhHK": "MG 1/100 機動戰士Z高達系列用",
+"zhCN": "MG 1/100 机动战士Z高达系列用",
+"zhHKCN": true
+},
+{
+"id": "decal-020",
+"zh": "MG 1/100 Z鋼彈（Ver.2.0）用",
+"ja": "MG 1/100 ゼータガンダム(Ver.2.0)用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1834/",
+"no": "020",
+"sprite": [
+2,
+33
+],
+"zhHK": "MG 1/100 Z高達（Ver.2.0）用",
+"zhCN": "MG 1/100 Z高达（Ver.2.0）用",
+"zhHKCN": true
+},
+{
+"id": "decal-019",
+"zh": "MG 1/100 鋼彈Mk-II（Ver.2.0）用",
+"ja": "MG 1/100 ガンダムMk-II (Ver.2.0)用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1833/",
+"no": "019",
+"sprite": [
+2,
+34
+],
+"zhHK": "MG 1/100 高達Mk-II（Ver.2.0）用",
+"zhCN": "MG 1/100 高达Mk-II（Ver.2.0）用",
+"zhHKCN": true
+},
+{
+"id": "decal-021",
+"zh": "MG 1/100 鋼彈前哨戰系列用",
+"ja": "MG 1/100 ガンダムセンチネルシリーズ用",
+"model": "",
+"series": "鋼彈前哨戰",
+"release": "2005-12",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1831/",
+"no": "021",
+"sprite": [
+2,
+35
+],
+"zhHK": "MG 1/100 高達前哨戰系列用",
+"zhCN": "MG 1/100 高达前哨战系列用",
+"zhHKCN": true
+},
+{
+"id": "decal-017",
+"zh": "MG通用 吉翁用",
+"ja": "MG 1/100 ジオン軍MS用1",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4494/",
+"no": "017",
+"sprite": [
+2,
+36
+]
+},
+{
+"id": "decal-016",
+"zh": "MG通用 地球聯邦用",
+"ja": "MG 1/100 地球連邦軍MS用1",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4493/",
+"no": "016",
+"sprite": [
+2,
+37
+]
+},
+{
+"id": "decal-013",
+"zh": "MG 1/100 飛翼鋼彈 Ver.Ka用",
+"ja": "MG 1/100 ウイングガンダム Ver.Ka用",
+"model": "",
+"series": "新機動戰記鋼彈W",
+"release": "2005-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4492/",
+"no": "013",
+"sprite": [
+2,
+38
+],
+"zhHK": "MG 1/100 飛翼高達 Ver.Ka用",
+"zhCN": "MG 1/100 飞翼高达 Ver.Ka用",
+"zhHKCN": true
+},
+{
+"id": "decal-018",
+"zh": "MG 1/100 SEED MS用①",
+"ja": "MG 1/100 SEEDモビルスーツ用1",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2005-07",
+"price": 550,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1830/",
+"no": "018",
+"sprite": [
+2,
+39
+],
+"nextReprint": "2026-12"
+},
+{
+"id": "decal-015",
+"zh": "MG 1/100 德姆用／里克・德姆用",
+"ja": "MG 1/100 ドム用/リック・ドム用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1829/",
+"no": "015",
+"sprite": [
+2,
+40
+],
+"zhHK": "MG 1/100 大魔用／里克・大魔用",
+"zhCN": "MG 1/100 大魔用／里克・大魔用",
+"zhHKCN": true
+},
+{
+"id": "decal-014",
+"zh": "MG 1/100 亞凱用",
+"ja": "MG 1/100 アッガイ用",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2005-07",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1828/",
+"no": "014",
+"sprite": [
+2,
+41
+]
+},
+{
+"id": "decal-010",
+"zh": "MG 1/100 古夫用",
+"ja": "MG 1/100 グフ用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4491/",
+"no": "010",
+"sprite": [
+2,
+42
+],
+"zhHK": "MG 1/100 老虎用",
+"zhCN": "MG 1/100 老虎用",
+"zhHKCN": true
+},
+{
+"id": "decal-012",
+"zh": "MG 1/100 鋼加農用",
+"ja": "MG 1/100 ガンキャノン用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1827/",
+"no": "012",
+"sprite": [
+2,
+43
+]
+},
+{
+"id": "decal-011",
+"zh": "MG 1/100 力克・迪亞斯用／力克・迪亞斯（克瓦特羅・巴吉納配色）用",
+"ja": "MG 1/100 リック・ディアス用/リック・ディアス(クワトロ・バジ-ナカラー)用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1826/",
+"no": "011",
+"sprite": [
+2,
+44
+]
+},
+{
+"id": "decal-009",
+"zh": "MG 1/100 球艇（第08MS小隊版）用",
+"ja": "MG 1/100 ボール(第08MS小隊版)用",
+"model": "",
+"series": "機動戰士鋼彈 第08MS小隊",
+"release": "2005-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1825/",
+"no": "009",
+"sprite": [
+2,
+45
+]
+},
+{
+"id": "decal-008",
+"zh": "MG 1/100 百式用",
+"ja": "MG 1/100 百式用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1824/",
+"no": "008",
+"sprite": [
+2,
+46
+]
+},
+{
+"id": "decal-007",
+"zh": "MG 1/100 超級鋼彈用／鋼彈Mk-II（迪坦斯）用",
+"ja": "MG 1/100 スーパーガンダム用/ガンダムMk-II(ティターンズ)用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-05",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1823/",
+"no": "007",
+"sprite": [
+2,
+47
+],
+"zhHK": "MG 1/100 超級高達用／高達Mk-II（迪坦斯）用",
+"zhCN": "MG 1/100 超级高达用／高达Mk-II（迪坦斯）用",
+"zhHKCN": true
+},
+{
+"id": "decal-005",
+"zh": "MG 1/100 MS-06S 薩克II用／MS-06F/J 薩克II用",
+"ja": "MG 1/100 MS-06S ザクII用/MS-06F/J ザクII用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4490/",
+"no": "005",
+"sprite": [
+2,
+48
+],
+"zhHK": "MG 1/100 MS-06S 渣古II用／MS-06F/J 渣古II用",
+"zhCN": "MG 1/100 MS-06S 扎古II用／MS-06F/J 扎古II用"
+},
+{
+"id": "decal-002",
+"zh": "MG 1/100 鋼彈 Ver.Ka用",
+"ja": "MG 1/100 ガンダム Ver.Ka用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_4489/",
+"no": "002",
+"sprite": [
+2,
+49
+],
+"zhHK": "MG 1/100 高達 Ver.Ka用",
+"zhCN": "MG 1/100 高达 Ver.Ka用",
+"zhHKCN": true
+},
+{
+"id": "decal-006",
+"zh": "MG 1/100 鋼彈Mk-II（幽谷）用／高性能薩克用",
+"ja": "MG 1/100 ガンダムMk-II(エゥーゴ)用/ハイザック用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1822/",
+"no": "006",
+"sprite": [
+2,
+50
+],
+"zhHK": "MG 1/100 高達Mk-II（幽谷）用／高性能渣古用",
+"zhCN": "MG 1/100 高达Mk-II（幽谷）用／高性能扎古用"
+},
+{
+"id": "decal-004",
+"zh": "MG 1/100 鋼彈 Ver.ONE YEAR WAR 0079用",
+"ja": "MG 1/100 ガンダム Ver.ONE YEAR WAR 0079用",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2005-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1820/",
+"no": "004",
+"sprite": [
+2,
+51
+],
+"nextReprint": "2027-04",
+"zhHK": "MG 1/100 高達 Ver.ONE YEAR WAR 0079用",
+"zhCN": "MG 1/100 高达 Ver.ONE YEAR WAR 0079用",
+"zhHKCN": true
+},
+{
+"id": "decal-003",
+"zh": "MG 1/100 自由鋼彈用",
+"ja": "MG 1/100 フリーダムガンダム用",
+"model": "",
+"series": "機動戰士鋼彈SEED",
+"release": "2005-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1819/",
+"no": "003",
+"sprite": [
+2,
+52
+],
+"zhHK": "MG 1/100 自由高達用",
+"zhCN": "MG 1/100 自由高达用",
+"zhHKCN": true
+},
+{
+"id": "decal-001",
+"zh": "MG 1/100 Z鋼彈用",
+"ja": "MG 1/100 ゼータガンダム用",
+"model": "",
+"series": "機動戰士Z鋼彈",
+"release": "2005-03",
+"price": 440,
+"channel": "general",
+"kind": "kit",
+"line": "MG 用",
+"url": "https://bandai-hobby.net/item/01_1818/",
+"no": "001",
+"sprite": [
+2,
+53
+],
+"zhHK": "MG 1/100 Z高達用",
+"zhCN": "MG 1/100 Z高达用",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/decal-",
+"cols": 10,
+"rows": 6,
+"count": 3,
+"ver": "12021008"
+}
+}
