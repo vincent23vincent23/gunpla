@@ -1,0 +1,589 @@
+{
+"grade": "LEGEND BB",
+"gradeName": "SD GUNDAM LEGEND BB",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "lbb-000",
+"zh": "烈光頑駄無",
+"ja": "烈光頑駄無",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2020-10",
+"price": 3520,
+"channel": "pb",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://p-bandai.jp/item/item-1000147614/",
+"sprite": [
+0,
+0
+],
+"twUrl": "https://p-bandai.com/tw/item/A2537400001"
+},
+{
+"id": "lbb-001",
+"zh": "飛驅鳥大將軍［透明配色］",
+"ja": "ガンダムベース限定 飛駆鳥大将軍 [クリアカラー]",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2020-01",
+"price": 6050,
+"channel": "gbase",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_2724/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+1
+]
+},
+{
+"id": "lbb-002",
+"zh": "新世大將軍",
+"ja": "新世大将軍",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2019-11",
+"price": 5060,
+"channel": "pb",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_2464/",
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "lbb-003",
+"zh": "飛驅鳥大將軍",
+"ja": "飛駆鳥大将軍",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2018-09",
+"price": 5500,
+"channel": "pb",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1973/",
+"sprite": [
+0,
+3
+],
+"nextReprint": "2027-02"
+},
+{
+"id": "lbb-004",
+"zh": "真驅參大將軍＆新世將頑駄無（超鋼 Ver.）",
+"ja": "真駆参大将軍&新世将頑駄無 (超鋼Ver.)",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2017-12",
+"price": 5060,
+"channel": "pb",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1229/",
+"sprite": [
+0,
+4
+]
+},
+{
+"id": "lbb-005",
+"zh": "武者頑駄無真惡參",
+"ja": "武者頑駄無真悪参",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2017-11",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1155/",
+"sprite": [
+0,
+5
+]
+},
+{
+"id": "lbb-006",
+"zh": "Versal 騎士鋼彈［金屬］",
+"ja": "バーサル騎士ガンダム[メタリック]",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2017-09",
+"price": 3300,
+"channel": "pb",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1122/",
+"sprite": [
+0,
+6
+],
+"zhHK": "Versal 騎士高達［金屬］",
+"zhCN": "Versal 骑士高达［金属］",
+"zhHKCN": true
+},
+{
+"id": "lbb-007",
+"zh": "武者號斗丸（最終決戰 Ver.）［透明配色］",
+"ja": "ガンダムベース限定 武者號斗丸(最終決戦Ver.) [クリアカラー]",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2017-08",
+"price": 2200,
+"channel": "gbase",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1912/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+7
+]
+},
+{
+"id": "lbb-008",
+"zh": "騎士 Superior Dragon［透明配色］",
+"ja": "ガンダムベース限定 騎士スペリオルドラゴン[クリアカラー]",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2017-08",
+"price": 2200,
+"channel": "gbase",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1077/",
+"channelNote": "鋼彈基地限定",
+"sprite": [
+0,
+8
+]
+},
+{
+"id": "lbb-009",
+"zh": "真驅參大將軍",
+"ja": "真駆参大将軍",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2017-05",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_999/",
+"no": "403",
+"sprite": [
+0,
+9
+]
+},
+{
+"id": "lbb-010",
+"zh": "武者飛驅鳥 超鋼 Ver.",
+"ja": "武者飛駆鳥 超鋼Ver.",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2016-12",
+"price": 2750,
+"channel": "pb",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_4048/",
+"sprite": [
+0,
+10
+]
+},
+{
+"id": "lbb-011",
+"zh": "騎士 Superior Dragon 超金屬 Ver.",
+"ja": "騎士スペリオルドラゴン 超メタリックVer.",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2016-11",
+"price": 3850,
+"channel": "event",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_4823/",
+"sprite": [
+0,
+11
+]
+},
+{
+"id": "lbb-012",
+"zh": "騎士 Superior Dragon",
+"ja": "騎士スペリオルドラゴン",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2016-05",
+"price": 3300,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_559/",
+"no": "400",
+"sprite": [
+0,
+12
+]
+},
+{
+"id": "lbb-013",
+"zh": "二代目頑駄無大將軍（白鋼 Ver.）",
+"ja": "二代目頑駄無大将軍(白鋼Ver.)",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2015-08",
+"price": 2750,
+"channel": "pb",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3974/",
+"sprite": [
+0,
+13
+]
+},
+{
+"id": "lbb-014",
+"zh": "Versal 騎士鋼彈",
+"ja": "バーサル騎士ガンダム",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2015-08",
+"price": 1980,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_392/",
+"no": "399",
+"sprite": [
+0,
+14
+],
+"zhHK": "Versal 騎士高達",
+"zhCN": "Versal 骑士高达",
+"zhHKCN": true
+},
+{
+"id": "lbb-015",
+"zh": "全裝甲騎士鋼彈（傳說的巨人篇 Ver.）",
+"ja": "フルアーマー騎士ガンダム(伝説の巨人編Ver.)",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2015-05",
+"price": 2750,
+"channel": "pb",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3959/",
+"sprite": [
+0,
+15
+],
+"zhHK": "全裝甲騎士高達（傳說的巨人篇 Ver.）",
+"zhCN": "全装甲骑士高达（传说的巨人篇 Ver.）",
+"zhHKCN": true
+},
+{
+"id": "lbb-016",
+"zh": "武者飛驅鳥",
+"ja": "武者飛駆鳥",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2015-01",
+"price": 1320,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_254/",
+"no": "397",
+"sprite": [
+0,
+16
+]
+},
+{
+"id": "lbb-017",
+"zh": "二代目頑駄無大將軍",
+"ja": "二代目頑駄無大将軍",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2014-10",
+"price": 1650,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_198/",
+"no": "395",
+"sprite": [
+0,
+17
+]
+},
+{
+"id": "lbb-018",
+"zh": "殺驅頭（闇將軍 超鋼 Ver.）",
+"ja": "殺駆頭(闇将軍 超鋼Ver.)",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2014-09",
+"price": 3300,
+"channel": "pb",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3940/",
+"sprite": [
+0,
+18
+]
+},
+{
+"id": "lbb-019",
+"zh": "全裝甲騎士鋼彈",
+"ja": "フルアーマー騎士ガンダム",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2014-07",
+"price": 1650,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_142/",
+"no": "393",
+"sprite": [
+0,
+19
+],
+"zhHK": "全裝甲騎士高達",
+"zhCN": "全装甲骑士高达",
+"zhHKCN": true
+},
+{
+"id": "lbb-020",
+"zh": "騎士獨角獸鋼彈（獸化模式 終極決戰 Ver.）",
+"ja": "騎士ユニコーンガンダム(ビーストモード アルティメットバトルVer.)",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2014-06",
+"price": 3080,
+"channel": "pb",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3921/",
+"sprite": [
+0,
+20
+],
+"zhHK": "騎士獨角獸高達（獸化模式 終極決戰 Ver.）",
+"zhCN": "骑士独角兽高达（兽化模式 终极决战 Ver.）",
+"zhHKCN": true
+},
+{
+"id": "lbb-021",
+"zh": "武者號斗丸（最終決戰 Ver.）",
+"ja": "武者號斗丸(最終決戦Ver.)",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2014-01",
+"price": 2750,
+"channel": "pb",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3903/",
+"sprite": [
+0,
+21
+]
+},
+{
+"id": "lbb-022",
+"zh": "騎士獨角獸鋼彈",
+"ja": "騎士ユニコーンガンダム",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2013-11",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_5897/",
+"no": "385",
+"sprite": [
+0,
+22
+],
+"zhHK": "騎士獨角獸高達",
+"zhCN": "骑士独角兽高达",
+"zhHKCN": true
+},
+{
+"id": "lbb-023",
+"zh": "武者頑駄無（超鋼 Ver.）",
+"ja": "武者頑駄無(超鋼Ver.)",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2013-07",
+"price": 3300,
+"channel": "pb",
+"kind": "variant",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3874/",
+"sprite": [
+0,
+23
+]
+},
+{
+"id": "lbb-024",
+"zh": "攻擊劉備鋼彈",
+"ja": "ストライク劉備ガンダム",
+"model": "",
+"series": "BB戰士三國傳",
+"release": "2013-06",
+"price": 1540,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_5820/",
+"no": "383",
+"sprite": [
+0,
+24
+],
+"zhHK": "突擊劉備高達",
+"zhCN": "强袭刘备高达"
+},
+{
+"id": "lbb-025",
+"zh": "殺驅頭（闇將軍）",
+"ja": "殺駆頭(闇将軍)",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2013-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_5790/",
+"no": "381",
+"sprite": [
+0,
+25
+]
+},
+{
+"id": "lbb-026",
+"zh": "魔龍劍士零式鋼彈",
+"ja": "魔竜剣士ゼロガンダム",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2013-01",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1800/",
+"no": "378",
+"sprite": [
+0,
+26
+],
+"zhHK": "魔龍劍士零式高達",
+"zhCN": "魔龙剑士零式高达",
+"zhHKCN": true
+},
+{
+"id": "lbb-027",
+"zh": "武者號斗丸",
+"ja": "武者號斗丸",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2012-12",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_3058/",
+"no": "377",
+"sprite": [
+0,
+27
+]
+},
+{
+"id": "lbb-028",
+"zh": "Command 鋼彈",
+"ja": "コマンドガンダム",
+"model": "",
+"series": "SD Command 戰記",
+"release": "2012-10",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1795/",
+"no": "375",
+"sprite": [
+0,
+28
+],
+"zhHK": "Command 高達",
+"zhCN": "Command 高达",
+"zhHKCN": true
+},
+{
+"id": "lbb-029",
+"zh": "武者頑駄無",
+"ja": "武者頑駄無",
+"model": "",
+"series": "SD戰國傳（武者）",
+"release": "2012-10",
+"price": 1430,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1793/",
+"no": "373",
+"sprite": [
+0,
+29
+]
+},
+{
+"id": "lbb-030",
+"zh": "騎士鋼彈",
+"ja": "騎士ガンダム",
+"model": "",
+"series": "SD鋼彈外傳（騎士）",
+"release": "2012-04",
+"price": 1100,
+"channel": "general",
+"kind": "kit",
+"line": "LEGEND BB",
+"url": "https://bandai-hobby.net/item/01_1790/",
+"no": "370",
+"sprite": [
+0,
+30
+],
+"zhHK": "騎士高達",
+"zhCN": "骑士高达",
+"zhHKCN": true
+}
+],
+"sprite": {
+"prefix": "assets/sprites/lbb-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12030031"
+}
+}
