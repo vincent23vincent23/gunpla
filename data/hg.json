@@ -910,7 +910,7 @@
 "zh": "獵魔鋼彈 適應型",
 "ja": "ガンダムバルバトスアダプト",
 "model": "",
-"series": "機動戰士鋼彈 GQuuuuuuX",
+"series": "機動戰士鋼彈 鐵血的孤兒",
 "release": "2026-05",
 "price": 2420,
 "channel": "pb",
@@ -921,7 +921,7 @@
 0,
 41
 ],
-"sub": "gq",
+"sub": "ibo",
 "zhHK": "巴巴托斯高達 適應型",
 "zhCN": "巴巴托斯高达 适应型",
 "zhHKCN": true
@@ -1073,10 +1073,10 @@
 },
 {
 "id": "hg-0048",
-"zh": "量產型露卡專用薩克",
+"zh": "量產型Ruka專用薩克",
 "ja": "量産型ルカ専用ザク",
 "model": "",
-"series": "機動戰士鋼彈 GQuuuuuuX",
+"series": "量產型RuKa～模型社社員的青春反擊～",
 "release": "2026-03",
 "price": 2970,
 "channel": "pb",
@@ -1087,9 +1087,9 @@
 0,
 48
 ],
-"sub": "gq",
-"zhHK": "量產型露卡專用渣古",
-"zhCN": "量产型露卡专用扎古"
+"sub": "uc",
+"zhHK": "量產型Ruka專用渣古",
+"zhCN": "量产型Ruka专用扎古"
 },
 {
 "id": "hg-0049",
@@ -2109,7 +2109,7 @@
 "zh": "沙漠型薩克 粉紅豹隊機",
 "ja": "ザク・デザートタイプ ピンクパンサー隊機",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2025-04",
 "price": 2640,
 "channel": "pb",
@@ -2155,7 +2155,7 @@
 "zh": "夏亞專用高機動型薩克II",
 "ja": "シャア専用高機動型ザクII",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2025-03",
 "price": 2750,
 "channel": "pb",
@@ -2629,7 +2629,7 @@
 "zh": "鋼彈FSD（with 試作型長程光束步槍）",
 "ja": "ガンダムFSD (試作型ロングレンジ・ビームライフル装備)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2024-10",
 "price": 2860,
 "channel": "gbase",
@@ -2767,7 +2767,7 @@
 "zh": "吉姆夜間搜索型II",
 "ja": "ジム・ナイトシーカーII",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2024-09",
 "price": 2860,
 "channel": "pb",
@@ -3726,7 +3726,7 @@
 "zh": "吉姆 (肩部加農砲裝備/飛彈莢艙裝備)",
 "ja": "ジム (ショルダー・キャノン装備/ミサイルポッド装備)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2023-11",
 "price": 2530,
 "channel": "general",
@@ -3937,7 +3937,7 @@
 "zh": "高機動型薩克 地上用（塞爾瑪機）",
 "ja": "高機動型ザク 地上用 (セルマ機)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2023-08",
 "price": 2970,
 "channel": "pb",
@@ -3958,7 +3958,7 @@
 "zh": "高機動型薩克 地上用（沃爾德機）",
 "ja": "高機動型ザク 地上用 (ウォルド機)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2023-08",
 "price": 3080,
 "channel": "pb",
@@ -4293,7 +4293,7 @@
 "zh": "吉姆（摩洛哥戰線規格）",
 "ja": "ジム (モロッコ戦線仕様)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2023-06",
 "price": 2200,
 "channel": "pb",
@@ -4466,7 +4466,7 @@
 "zh": "高機動型薩克 地上用（艾格巴機）",
 "ja": "高機動型ザク 地上用 (エグバ機)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2023-04",
 "price": 2970,
 "channel": "pb",
@@ -4651,7 +4651,7 @@
 "zh": "全裝甲型鋼彈",
 "ja": "フルアーマーガンダム",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2023-02",
 "price": 3300,
 "channel": "pb",
@@ -5075,7 +5075,7 @@
 "zh": "吉姆（史雷格搭乘機）",
 "ja": "ジム (スレッガー搭乗機)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "庫克羅斯・德安之島",
 "release": "2022-11",
 "price": 2090,
 "channel": "pb",
@@ -5745,7 +5745,7 @@
 "zh": "太陽神鋼彈［透明配色］",
 "ja": "ガンダムヘリオス[クリアカラー]",
 "model": "",
-"series": "機動戰士鋼彈 鐵血的孤兒",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-02",
 "price": 2530,
 "channel": "event",
@@ -5756,7 +5756,7 @@
 4,
 18
 ],
-"sub": "ibo",
+"sub": "gbb",
 "zhHK": "太陽神高達［透明配色］",
 "zhCN": "太阳神高达［透明配色］",
 "zhHKCN": true
@@ -5823,7 +5823,7 @@
 "zh": "飛翼鋼彈天空零式",
 "ja": "ウイングガンダムスカイゼロ",
 "model": "",
-"series": "新機動戰記鋼彈W",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-02",
 "price": 1870,
 "channel": "pb",
@@ -5835,7 +5835,7 @@
 22
 ],
 "uc": true,
-"sub": "ac",
+"sub": "gbb",
 "zhHK": "飛翼高達天空零式",
 "zhCN": "飞翼高达天空零式",
 "zhHKCN": true
@@ -5845,7 +5845,7 @@
 "zh": "異端鋼彈紅色機 反轉型",
 "ja": "ガンダムアストレイレッドフレームインバージョン",
 "model": "",
-"series": "機動戰士鋼彈SEED ASTRAY",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-02",
 "price": 1980,
 "channel": "pb",
@@ -5856,16 +5856,16 @@
 4,
 23
 ],
-"sub": "ce",
+"sub": "gbb",
 "zhHK": "迷惘高達紅色機 反轉型",
 "zhCN": "异端高达红色机 反转型"
 },
 {
 "id": "hg-0267",
-"zh": "古夫深紅特裝型",
+"zh": "古夫緋紅特裝型",
 "ja": "グフクリムゾンカスタム",
 "model": "",
-"series": "鋼彈創壞者系列",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-02",
 "price": 1980,
 "channel": "pb",
@@ -5877,8 +5877,8 @@
 24
 ],
 "sub": "gbb",
-"zhHK": "老虎深紅特裝型",
-"zhCN": "老虎深红特装型",
+"zhHK": "老虎緋紅特裝型",
+"zhCN": "老虎绯红特装型",
 "zhHKCN": true
 },
 {
@@ -5886,7 +5886,7 @@
 "zh": "陸戰型鋼彈（市街地戰規格）",
 "ja": "陸戦型ガンダム(市街地戦仕様)",
 "model": "",
-"series": "機動戰士鋼彈 第08MS小隊",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-02",
 "price": 1980,
 "channel": "pb",
@@ -5898,7 +5898,7 @@
 25
 ],
 "uc": true,
-"sub": "uc",
+"sub": "gbb",
 "zhHK": "陸戰型高達（市街地戰規格）",
 "zhCN": "陆战型高达（市街地战规格）",
 "zhHKCN": true
@@ -5952,7 +5952,7 @@
 "zh": "量子型00指揮官鋼彈",
 "ja": "ガンダムダブルオーコマンドクアンタ",
 "model": "",
-"series": "鋼彈創鬥元宇宙",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-01",
 "price": 2200,
 "channel": "general",
@@ -5963,7 +5963,7 @@
 4,
 28
 ],
-"sub": "bm",
+"sub": "gbb",
 "zhHK": "量子型00指揮官高達",
 "zhCN": "量子型00指挥官高达",
 "zhHKCN": true
@@ -5973,7 +5973,7 @@
 "zh": "人馬獵魔鋼彈",
 "ja": "ガンダムバルバタウロス",
 "model": "",
-"series": "鋼彈創鬥元宇宙",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2022-01",
 "price": 2420,
 "channel": "general",
@@ -5984,7 +5984,7 @@
 4,
 29
 ],
-"sub": "bm",
+"sub": "gbb",
 "zhHK": "人馬巴巴托斯高達",
 "zhCN": "人马巴巴托斯高达",
 "zhHKCN": true
@@ -6016,7 +6016,7 @@
 "zh": "熾烈鋼彈",
 "ja": "ブレイジングガンダム",
 "model": "",
-"series": "鋼彈創鬥元宇宙",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2021-12",
 "price": 2200,
 "channel": "general",
@@ -6027,7 +6027,7 @@
 4,
 31
 ],
-"sub": "bm",
+"sub": "gbb",
 "zhHK": "熾烈高達",
 "zhCN": "炽烈高达",
 "zhHKCN": true
@@ -6037,7 +6037,7 @@
 "zh": "全備型攻擊自由鋼彈",
 "ja": "ガンダムパーフェクトストライクフリーダム",
 "model": "",
-"series": "鋼彈創鬥元宇宙",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2021-12",
 "price": 2530,
 "channel": "general",
@@ -6048,7 +6048,7 @@
 4,
 32
 ],
-"sub": "bm",
+"sub": "gbb",
 "zhHK": "全備型突擊自由高達",
 "zhCN": "全备型强袭自由高达"
 },
@@ -6175,7 +6175,7 @@
 "zh": "天堂聖徒鋼彈",
 "ja": "ガンダムリヴランスヘブン",
 "model": "",
-"series": "鋼彈創鬥元宇宙",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2021-11",
 "price": 2200,
 "channel": "general",
@@ -6186,7 +6186,7 @@
 4,
 38
 ],
-"sub": "bm",
+"sub": "gbb",
 "zhHK": "天堂聖徒高達",
 "zhCN": "天堂圣徒高达",
 "zhHKCN": true
@@ -6196,7 +6196,7 @@
 "zh": "太陽神鋼彈",
 "ja": "ガンダムヘリオス",
 "model": "",
-"series": "機動戰士鋼彈 鐵血的孤兒",
+"series": "鋼彈創壞者 對戰風雲錄",
 "release": "2021-11",
 "price": 2530,
 "channel": "general",
@@ -6207,7 +6207,7 @@
 4,
 39
 ],
-"sub": "ibo",
+"sub": "gbb",
 "zhHK": "太陽神高達",
 "zhCN": "太阳神高达",
 "zhHKCN": true
@@ -6323,7 +6323,7 @@
 "zh": "沙漠型薩克（雙天線規格）",
 "ja": "ザク・デザートタイプ(ダブルアンテナ仕様)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2021-10",
 "price": 2640,
 "channel": "pb",
@@ -7152,7 +7152,7 @@
 "zh": "LIGHT LINER",
 "ja": "ライトライナー",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2021-02",
 "price": 1430,
 "channel": "pb",
@@ -7582,7 +7582,7 @@
 "zh": "吉姆加農（火箭火箭筒裝備）",
 "ja": "ジム・キャノン(ロケット・バズーカ装備)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2020-11",
 "price": 2530,
 "channel": "pb",
@@ -8079,7 +8079,7 @@
 "zh": "吉姆夜間搜索型",
 "ja": "ジム・ナイトシーカー",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2020-08",
 "price": 2530,
 "channel": "pb",
@@ -8755,7 +8755,7 @@
 "zh": "沙漠型薩克",
 "ja": "ザク・デザートタイプ",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2020-05",
 "price": 2420,
 "channel": "pb",
@@ -9005,7 +9005,7 @@
 "zh": "吉姆防衛特裝型（E-2光束噴射槍裝備）",
 "ja": "ジム・ガードカスタム(E-2ビーム・スプレーガン装備)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2020-03",
 "price": 2530,
 "channel": "pb",
@@ -9328,7 +9328,7 @@
 "zh": "鋼彈G40（Industrial Design Ver.）",
 "ja": "ガンダムG40 (Industrial Design Ver.)",
 "model": "",
-"series": "鋼彈創壞者系列",
+"series": "鋼彈系列",
 "release": "2019-12",
 "price": 3300,
 "channel": "general",
@@ -9339,7 +9339,7 @@
 7,
 6
 ],
-"sub": "gbb",
+"sub": "other",
 "zhHK": "高達G40（Industrial Design Ver.）",
 "zhCN": "高达G40（Industrial Design Ver.）",
 "zhHKCN": true
@@ -9899,7 +9899,7 @@
 "zh": "吉姆攔截特裝型（費洛推進器裝備）",
 "ja": "ジム・インターセプトカスタム(フェロウ・ブースター装備)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2019-09",
 "price": 3300,
 "channel": "pb",
@@ -10243,7 +10243,7 @@
 "zh": "薩克加農",
 "ja": "ザク・キャノン",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2019-06",
 "price": 2420,
 "channel": "pb",
@@ -11126,7 +11126,7 @@
 "zh": "吉姆加農（空間突擊規格）",
 "ja": "ジム・キャノン(空間突撃仕様)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-12",
 "price": 2090,
 "channel": "pb",
@@ -11234,7 +11234,7 @@
 "zh": "吉姆攔截特裝型",
 "ja": "ジム・インターセプトカスタム",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-11",
 "price": 1980,
 "channel": "general",
@@ -11403,7 +11403,7 @@
 "zh": "重裝鋼彈（出廠配色）",
 "ja": "ヘビーガンダム(ロールアウトカラー)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-10",
 "price": 2420,
 "channel": "pb",
@@ -11918,7 +11918,7 @@
 "zh": "吉姆防衛特裝型",
 "ja": "ジム・ガードカスタム",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-07",
 "price": 1980,
 "channel": "general",
@@ -12466,7 +12466,7 @@
 "zh": "重裝鋼彈",
 "ja": "ヘビーガンダム",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-05",
 "price": 2420,
 "channel": "pb",
@@ -12660,7 +12660,7 @@
 "zh": "鋼彈FSD",
 "ja": "ガンダムFSD",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-04",
 "price": 2420,
 "channel": "general",
@@ -13028,7 +13028,7 @@
 "zh": "戰鬥型薩克（奇西莉亞部隊機）",
 "ja": "アクト・ザク(キシリア部隊機)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2018-01",
 "price": 2200,
 "channel": "general",
@@ -13234,7 +13234,7 @@
 "zh": "薩克加農 測試型",
 "ja": "ザク・キャノン テストタイプ",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2017-12",
 "price": 2200,
 "channel": "pb",
@@ -13399,7 +13399,7 @@
 "zh": "薩克 半加農型",
 "ja": "ザク・ハーフキャノン",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2017-11",
 "price": 1980,
 "channel": "general",
@@ -13564,7 +13564,7 @@
 "zh": "局地型鋼彈（出廠配色）",
 "ja": "局地型ガンダム (ロールアウトカラー)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2017-11",
 "price": 2200,
 "channel": "pb",
@@ -13686,7 +13686,7 @@
 "zh": "局地型鋼彈（北美戰規格）",
 "ja": "局地型ガンダム(北米戦仕様)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2017-10",
 "price": 2200,
 "channel": "general",
@@ -16002,7 +16002,7 @@
 "zh": "水中型鋼彈",
 "ja": "水中型ガンダム",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2016-10",
 "price": 2200,
 "channel": "pb",
@@ -16501,7 +16501,7 @@
 "zh": "局地型鋼彈",
 "ja": "局地型ガンダム",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2016-07",
 "price": 2200,
 "channel": "general",
@@ -17033,7 +17033,7 @@
 "zh": "MS-06RD-4 高機動試作型薩克",
 "ja": "MS-06RD-4 高機動試作型ザク",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2016-04",
 "price": 2420,
 "channel": "pb",
@@ -17422,7 +17422,7 @@
 "zh": "YMS-07A-0 原型古夫（機動實證機 藍色配色 Ver.）",
 "ja": "YMS-07A-0 プロトタイプグフ(機動実証機 ブルーカラーVer.)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2016-01",
 "price": 1980,
 "channel": "pb",
@@ -17810,7 +17810,7 @@
 "zh": "YMS-07A-0 原型古夫（機動實證機 沙色 Ver.）",
 "ja": "YMS-07A-0 プロトタイプグフ(機動実証機 サンドカラーVer.)",
 "model": "",
-"series": "機動戰士鋼彈 THE ORIGIN",
+"series": "機動戰士鋼彈 THE ORIGIN MSD",
 "release": "2015-11",
 "price": 1980,
 "channel": "pb",
@@ -32751,7 +32751,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12021514"
+"ver": "12022324"
 },
 "subs": [
 [
@@ -32767,7 +32767,7 @@
 [
 "ce",
 "HGCE",
-58
+57
 ],
 [
 "00",
@@ -32782,7 +32782,7 @@
 [
 "ibo",
 "HG 鐵血",
-93
+92
 ],
 [
 "wfm",
@@ -32797,7 +32797,7 @@
 [
 "ac",
 "HGAC",
-34
+33
 ],
 [
 "fc",
@@ -32827,7 +32827,7 @@
 [
 "gq",
 "HG GQuuuuuuX",
-22
+20
 ],
 [
 "aa",
@@ -32852,7 +32852,7 @@
 [
 "bm",
 "HGBM",
-13
+8
 ],
 [
 "bc",
@@ -32872,12 +32872,12 @@
 [
 "gbb",
 "HG GBB",
-2
+11
 ],
 [
 "other",
 "其他 HG",
-28
+29
 ]
 ]
 }
