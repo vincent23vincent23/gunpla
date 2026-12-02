@@ -396,7 +396,7 @@ footer a{color:var(--link)}
     rg:{label:"RG", file:"data/rg.json?v=12"},
     mg:{label:"MG", file:"data/mg.json?v=23"},
     mgex:{label:"MGEX", file:"data/mgex.json?v=10"},
-    hg:{label:"HG", file:"data/hg.json?v=32"},
+    hg:{label:"HG", file:"data/hg.json?v=33"},
     mgsd:{label:"MGSD", file:"data/mgsd.json?v=6"},
     fm:{label:"FM", file:"data/fm.json?v=7"},
     re100:{label:"RE/100", file:"data/re100.json?v=8"},
@@ -411,7 +411,7 @@ footer a{color:var(--link)}
     sdgg:{label:"SD G世代", file:"data/sdgg.json?v=7", num:"G世代 編號"},
     sdother:{label:"其他 SD", file:"data/sdother.json?v=7"},
     decal:{label:"鋼彈水貼紙", file:"data/decal.json?v=4", num:"水貼紙 編號"},
-    reprint:{label:"再版情報", file:"data/reprint.json?v=3"}
+    reprint:{label:"再版情報", file:"data/reprint.json?v=4"}
   };
   // other regions' Chinese names, shown small after the Taiwan name
   function altNames(d){
@@ -646,7 +646,7 @@ footer a{color:var(--link)}
   }
 
   const cache={};
-  fetch("data/shopee.json?v=1").then(r=>r.ok?r.json():{items:{}}).then(j=>{SHOPEE=j.items||{}; if(Object.keys(SHOPEE).length&&typeof DATA!=="undefined"&&DATA&&DATA.length) render();}).catch(()=>{});
+  fetch("data/shop/shopee.json?v=2").then(r=>r.ok?r.json():{items:{}}).then(j=>{SHOPEE=j.items||{}; if(Object.keys(SHOPEE).length&&typeof DATA!=="undefined"&&DATA&&DATA.length) render();}).catch(()=>{});
   // A reprint month that has ended moves into 上次再版 on its own (Taiwan time), and the next announced month takes its place.
   const NOW_YM=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit"}).format(new Date()).slice(0,7);
   const endYM=m=>m.replace(/-Q(\d)$/,(_,q)=>"-"+String(q*3).padStart(2,"0"));
