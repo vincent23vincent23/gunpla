@@ -1,0 +1,276 @@
+{
+"grade": "MEGA SIZE",
+"gradeName": "MEGA SIZE MODEL 1/48",
+"updated": "2026-12-01",
+"items": [
+{
+"id": "mega-00",
+"zh": "RX-0 獨角獸鋼彈 Ver.TWC FINAL",
+"ja": "ガンダムベース限定 RX-0 ユニコーンガンダム Ver. TWC FINAL",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2027-03",
+"price": 14300,
+"channel": "gbase",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_7413/",
+"note": "預定發售（2027 年 3 月）",
+"zhHK": "RX-0 獨角獸高達 Ver.TWC FINAL",
+"zhCN": "RX-0 独角兽高达 Ver.TWC FINAL",
+"zhHKCN": true,
+"sprite": [
+0,
+0
+]
+},
+{
+"id": "mega-01",
+"zh": "RX-0 獨角獸鋼彈 Ver.TWC",
+"ja": "ガンダムベース限定 RX-0 ユニコーンガンダム Ver.TWC",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-12",
+"price": 12650,
+"channel": "gbase",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_1933/",
+"zhHK": "RX-0 獨角獸高達 Ver.TWC",
+"zhCN": "RX-0 独角兽高达 Ver.TWC",
+"zhHKCN": true,
+"sprite": [
+0,
+1
+]
+},
+{
+"id": "mega-02",
+"zh": "RX-78-2 鋼彈［金屬光澤射出成形］",
+"ja": "ガンダムベース限定 RX-78-2 ガンダム [メタリックグロスインジェクション]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2017-09",
+"price": 11550,
+"channel": "gbase",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_1925/",
+"zhHK": "RX-78-2 高達［金屬光澤射出成形］",
+"zhCN": "RX-78-2 高达［金属光泽射出成形］",
+"zhHKCN": true,
+"sprite": [
+0,
+2
+]
+},
+{
+"id": "mega-03",
+"zh": "獨角獸鋼彈（破壞模式）",
+"ja": "ユニコーンガンダム(デストロイモード)",
+"model": "",
+"series": "機動戰士鋼彈UC",
+"release": "2017-08",
+"price": 11000,
+"channel": "general",
+"kind": "kit",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_1084/",
+"zhHK": "獨角獸高達（破壞模式）",
+"zhCN": "独角兽高达（破坏模式）",
+"zhHKCN": true,
+"sprite": [
+0,
+3
+]
+},
+{
+"id": "mega-04",
+"zh": "鋼彈 彩色透明",
+"ja": "ガンダム カラークリアー",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2014-07",
+"price": 8608,
+"channel": "event",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4961/",
+"zhHK": "高達 彩色透明",
+"zhCN": "高达 彩色透明",
+"zhHKCN": true,
+"sprite": [
+0,
+4
+]
+},
+{
+"id": "mega-05",
+"zh": "夏亞專用薩克 Ver.GFT",
+"ja": "シャア専用ザク Ver.GFT",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2012-12",
+"price": 8172,
+"channel": "event",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4784/",
+"channelNote": "GUNDAM FRONT TOKYO",
+"zhHK": "馬沙專用渣古 Ver.GFT",
+"zhCN": "夏亚专用扎古 Ver.GFT",
+"sprite": [
+0,
+5
+]
+},
+{
+"id": "mega-06",
+"zh": "鋼彈 Ver.GFT",
+"ja": "ガンダム Ver.GFT",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2012-04",
+"price": 8172,
+"channel": "event",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4782/",
+"channelNote": "GUNDAM FRONT TOKYO",
+"zhHK": "高達 Ver.GFT",
+"zhCN": "高达 Ver.GFT",
+"zhHKCN": true,
+"sprite": [
+0,
+6
+]
+},
+{
+"id": "mega-07",
+"zh": "鋼彈AGE-2 普通型",
+"ja": "ガンダムAGE-2 ノーマル",
+"model": "",
+"series": "機動戰士鋼彈AGE",
+"release": "2012-03",
+"price": 9680,
+"channel": "general",
+"kind": "kit",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4607/",
+"zhHK": "高達AGE-2 普通型",
+"zhCN": "高达AGE-2 普通型",
+"zhHKCN": true,
+"sprite": [
+0,
+7
+]
+},
+{
+"id": "mega-08",
+"zh": "鋼彈AGE-1 普通型",
+"ja": "ガンダムAGE-1 ノーマル",
+"model": "",
+"series": "機動戰士鋼彈AGE",
+"release": "2011-12",
+"price": 9350,
+"channel": "general",
+"kind": "kit",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4586/",
+"zhHK": "高達AGE-1 普通型",
+"zhCN": "高达AGE-1 普通型",
+"zhHKCN": true,
+"sprite": [
+0,
+8
+]
+},
+{
+"id": "mega-09",
+"zh": "量產型薩克",
+"ja": "量産型ザク",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2011-03",
+"price": 8580,
+"channel": "general",
+"kind": "kit",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4569/",
+"zhHK": "量產型渣古",
+"zhCN": "量产型扎古",
+"sprite": [
+0,
+9
+]
+},
+{
+"id": "mega-10",
+"zh": "夏亞專用薩克",
+"ja": "シャア専用ザク",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2010-12",
+"price": 9680,
+"channel": "general",
+"kind": "kit",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4557/",
+"zhHK": "馬沙專用渣古",
+"zhCN": "夏亚专用扎古",
+"sprite": [
+0,
+10
+]
+},
+{
+"id": "mega-11",
+"zh": "鋼彈 RG1/1 鋼彈計畫 Ver.",
+"ja": "ガンダム RG1/1ガンダムプロジェクトVer.",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2010-12",
+"price": 7800,
+"channel": "event",
+"kind": "variant",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_3806/",
+"channelNote": "GREEN TOKYO GUNDAM PROJECT",
+"zhHK": "高達 RG1/1 高達計畫 Ver.",
+"zhCN": "高达 RG1/1 高达计划 Ver.",
+"zhHKCN": true,
+"sprite": [
+0,
+11
+]
+},
+{
+"id": "mega-12",
+"zh": "鋼彈",
+"ja": "ガンダム",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2010-03",
+"price": 9130,
+"channel": "general",
+"kind": "kit",
+"line": "MEGA SIZE",
+"url": "https://bandai-hobby.net/item/01_4545/",
+"note": "鋼普拉 30 週年紀念第 1 彈",
+"zhHK": "高達",
+"zhCN": "高达",
+"zhHKCN": true,
+"sprite": [
+0,
+12
+]
+}
+],
+"sprite": {
+"prefix": "assets/sprites/mega-",
+"cols": 10,
+"rows": 6,
+"count": 1,
+"ver": "12021516"
+}
+}
