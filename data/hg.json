@@ -8,7 +8,7 @@
 "zh": "提耶爾瓦",
 "ja": "ティエルヴァ",
 "model": "",
-"series": "鋼彈系列",
+"series": "機動戰士鋼彈AGE",
 "release": "2027-06",
 "price": 2640,
 "channel": "pb",
@@ -20,7 +20,7 @@
 0,
 0
 ],
-"sub": "other",
+"sub": "age",
 "twUrl": "https://p-bandai.com/tw/item/A2881516001"
 },
 {
@@ -7149,10 +7149,10 @@
 },
 {
 "id": "hg-0326",
-"zh": "光之行者",
+"zh": "LIGHT LINER",
 "ja": "ライトライナー",
 "model": "",
-"series": "EXTREME VS.",
+"series": "機動戰士鋼彈 THE ORIGIN",
 "release": "2021-02",
 "price": 1430,
 "channel": "pb",
@@ -7163,7 +7163,7 @@
 5,
 23
 ],
-"sub": "other",
+"sub": "origin",
 "twUrl": "https://p-bandai.com/tw/item/A2525316002"
 },
 {
@@ -32124,7 +32124,7 @@
 "zh": "G-Saviour（無重力規格）",
 "ja": "1/144 HG ジーセイバー(無重力仕様)",
 "model": "",
-"series": "鋼彈系列",
+"series": "G-SAVIOUR",
 "release": "2000-12",
 "price": 1650,
 "channel": "general",
@@ -32135,7 +32135,7 @@
 24,
 26
 ],
-"sub": "other"
+"sub": "uc"
 },
 {
 "id": "hg-1426",
@@ -32751,13 +32751,13 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12021507"
+"ver": "12021509"
 },
 "subs": [
 [
 "uc",
 "HGUC",
-582
+583
 ],
 [
 "seed",
@@ -32777,7 +32777,7 @@
 [
 "age",
 "HGAGE",
-42
+43
 ],
 [
 "ibo",
@@ -32817,7 +32817,7 @@
 [
 "origin",
 "HG ORIGIN／德安之島",
-62
+63
 ],
 [
 "tb",
@@ -32877,7 +32877,7 @@
 [
 "other",
 "其他 HG",
-31
+28
 ]
 ]
 }
