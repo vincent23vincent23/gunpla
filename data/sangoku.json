@@ -26,7 +26,8 @@
 ],
 "zhHK": "武聖關羽雲長ν高達",
 "zhCN": "武圣关羽云长ν高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2794"
 },
 {
 "id": "sangoku-001",
@@ -50,7 +51,8 @@
 ],
 "zhHK": "炎皇張飛神高達",
 "zhCN": "炎皇张飞神高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2793"
 },
 {
 "id": "sangoku-002",
@@ -75,7 +77,8 @@
 ],
 "zhHK": "龍賢劉備獨角獸高達",
 "zhCN": "龙贤刘备独角兽高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2792"
 },
 {
 "id": "sangoku-003",
@@ -99,7 +102,8 @@
 ],
 "zhHK": "大喬阿蒂米高達／小喬GN弓兵",
 "zhCN": "大乔阿蒂米高达／小乔GN弓兵",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2644"
 },
 {
 "id": "sangoku-004",
@@ -123,7 +127,8 @@
 ],
 "zhHK": "甘寧海盜高達",
 "zhCN": "甘宁海盗高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2643"
 },
 {
 "id": "sangoku-005",
@@ -148,7 +153,8 @@
 ],
 "zhHK": "天霸曹操飛翼高達",
 "zhCN": "天霸曹操飞翼高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2642"
 },
 {
 "id": "sangoku-006",
@@ -173,7 +179,8 @@
 ],
 "zhHK": "徐晃死神高達",
 "zhCN": "徐晃死神高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2615"
 },
 {
 "id": "sangoku-007",
@@ -197,7 +204,8 @@
 ],
 "zhHK": "典韋尊者高達",
 "zhCN": "典韦尊者高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2614"
 },
 {
 "id": "sangoku-008",
@@ -221,7 +229,8 @@
 ],
 "zhHK": "太史慈決鬥高達",
 "zhCN": "太史慈决斗高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2507"
 },
 {
 "id": "sangoku-009",
@@ -240,7 +249,8 @@
 9
 ],
 "zhHK": "孫策迷惘高達",
-"zhCN": "孙策异端高达"
+"zhCN": "孙策异端高达",
+"page": "sangoku-01_2506"
 },
 {
 "id": "sangoku-010",
@@ -258,7 +268,8 @@
 0,
 10
 ],
-"zhHK": "夏侯淵多爾基斯"
+"zhHK": "夏侯淵多爾基斯",
+"page": "sangoku-01_2505"
 },
 {
 "id": "sangoku-011",
@@ -275,7 +286,8 @@
 "sprite": [
 0,
 11
-]
+],
+"page": "sangoku-01_2355"
 },
 {
 "id": "sangoku-012",
@@ -295,7 +307,8 @@
 0,
 12
 ],
-"zhHK": "夏侯惇多爾基斯III"
+"zhHK": "夏侯惇多爾基斯III",
+"page": "sangoku-01_2354"
 },
 {
 "id": "sangoku-013",
@@ -315,7 +328,8 @@
 ],
 "zhHK": "張郃雙頭龍高達",
 "zhCN": "张郃双头龙高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2352"
 },
 {
 "id": "sangoku-014",
@@ -337,7 +351,8 @@
 ],
 "zhHK": "黃忠力天使高達",
 "zhCN": "黄忠力天使高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2351"
 },
 {
 "id": "sangoku-015",
@@ -357,7 +372,8 @@
 15
 ],
 "zhHK": "孫權迷惘高達",
-"zhCN": "孙权异端高达"
+"zhCN": "孙权异端高达",
+"page": "sangoku-01_2315"
 },
 {
 "id": "sangoku-016",
@@ -379,7 +395,8 @@
 ],
 "zhHK": "馬超巴巴托斯高達",
 "zhCN": "马超巴巴托斯高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2314"
 },
 {
 "id": "sangoku-017",
@@ -400,7 +417,8 @@
 17
 ],
 "zhHK": "荀彧漆黑突擊高達",
-"zhCN": "荀彧漆黑强袭高达"
+"zhCN": "荀彧漆黑强袭高达",
+"page": "sangoku-01_2557"
 },
 {
 "id": "sangoku-018",
@@ -421,7 +439,8 @@
 ],
 "zhHK": "司馬懿命運高達",
 "zhCN": "司马懿命运高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2556"
 },
 {
 "id": "sangoku-019",
@@ -445,7 +464,8 @@
 ],
 "zhHK": "周瑜曉高達",
 "zhCN": "周瑜晓高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2555"
 },
 {
 "id": "sangoku-020",
@@ -468,7 +488,8 @@
 20
 ],
 "zhHK": "孫尚香嫣紅突擊高達",
-"zhCN": "孙尚香嫣红强袭高达"
+"zhCN": "孙尚香嫣红强袭高达",
+"page": "sangoku-01_2523"
 },
 {
 "id": "sangoku-021",
@@ -491,7 +512,8 @@
 21
 ],
 "zhHK": "張遼沙煞比",
-"zhCN": "张辽沙扎比"
+"zhCN": "张辽沙扎比",
+"page": "sangoku-01_2522"
 },
 {
 "id": "sangoku-022",
@@ -516,7 +538,8 @@
 ],
 "zhHK": "諸葛亮自由高達",
 "zhCN": "诸葛亮自由高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2521"
 },
 {
 "id": "sangoku-023",
@@ -537,7 +560,8 @@
 "sprite": [
 0,
 23
-]
+],
+"page": "sangoku-01_2313"
 },
 {
 "id": "sangoku-024",
@@ -561,7 +585,8 @@
 ],
 "zhHK": "呂布新安洲＆赤兔馬",
 "zhCN": "吕布新安洲＆赤兔马",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2312"
 },
 {
 "id": "sangoku-025",
@@ -586,7 +611,8 @@
 ],
 "zhHK": "趙雲00高達＆碧龍驅",
 "zhCN": "赵云00高达＆碧龙驱",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2310"
 },
 {
 "id": "sangoku-026",
@@ -608,7 +634,8 @@
 "sprite": [
 0,
 26
-]
+],
+"page": "sangoku-01_2616"
 },
 {
 "id": "sangoku-027",
@@ -629,7 +656,8 @@
 "sprite": [
 0,
 27
-]
+],
+"page": "sangoku-01_2316"
 },
 {
 "id": "sangoku-028",
@@ -654,7 +682,8 @@
 ],
 "zhHK": "董卓天意高達",
 "zhCN": "董卓天意高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2206"
 },
 {
 "id": "sangoku-029",
@@ -673,7 +702,8 @@
 29
 ],
 "zhHK": "孫堅迷惘高達",
-"zhCN": "孙坚异端高达"
+"zhCN": "孙坚异端高达",
+"page": "sangoku-01_2205"
 },
 {
 "id": "sangoku-030",
@@ -698,7 +728,8 @@
 ],
 "zhHK": "曹操飛翼高達",
 "zhCN": "曹操飞翼高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2203"
 },
 {
 "id": "sangoku-031",
@@ -722,7 +753,8 @@
 ],
 "zhHK": "張飛神高達",
 "zhCN": "张飞神高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2202"
 },
 {
 "id": "sangoku-032",
@@ -746,7 +778,8 @@
 ],
 "zhHK": "關羽雲長ν高達",
 "zhCN": "关羽云长ν高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2201"
 },
 {
 "id": "sangoku-033",
@@ -770,7 +803,8 @@
 ],
 "zhHK": "劉備獨角獸高達",
 "zhCN": "刘备独角兽高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sangoku-01_2200"
 }
 ],
 "sprite": {

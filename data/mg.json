@@ -19,7 +19,8 @@
 0,
 0
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2857411001"
+"twUrl": "https://p-bandai.com/tw/item/A2857411001",
+"page": "mg-item-1000257635"
 },
 {
 "id": "mg-001",
@@ -40,7 +41,8 @@
 1
 ],
 "zhHK": "自由迷惘高達 紅色機",
-"zhCN": "自由异端高达 红色机"
+"zhCN": "自由异端高达 红色机",
+"page": "mg-01_7269"
 },
 {
 "id": "mg-002",
@@ -60,7 +62,8 @@
 ],
 "zhHK": "天狼型巴巴托斯高達［透明配色］",
 "zhCN": "天狼型巴巴托斯高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_7531"
 },
 {
 "id": "mg-003",
@@ -80,7 +83,8 @@
 "zhHK": "高達Mk-V（聯邦配色）",
 "zhCN": "高达Mk-V（联邦配色）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2845067002"
+"twUrl": "https://p-bandai.com/tw/item/A2845067002",
+"page": "mg-item-1000253221"
 },
 {
 "id": "mg-004",
@@ -99,7 +103,8 @@
 ],
 "zhHK": "主天使高達（TRANS-AM 模式）［金屬光澤射出成形］",
 "zhCN": "主天使高达（TRANS-AM 模式）［金属光泽射出成形］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_7414"
 },
 {
 "id": "mg-005",
@@ -118,7 +123,8 @@
 ],
 "zhHK": "瞬發型渣古幽靈（海涅專用機）",
 "zhCN": "瞬发型扎古幽灵（海涅专用机）",
-"twUrl": "https://p-bandai.com/tw/item/A2815193001"
+"twUrl": "https://p-bandai.com/tw/item/A2815193001",
+"page": "mg-item-1000251330"
 },
 {
 "id": "mg-006",
@@ -138,7 +144,8 @@
 "zhHK": "沙漠高達 EW（犰狳蜥裝備）",
 "zhCN": "沙漠高达 EW（犰狳蜥装备）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2753048001"
+"twUrl": "https://p-bandai.com/tw/item/A2753048001",
+"page": "mg-item-1000221095"
 },
 {
 "id": "mg-007",
@@ -158,7 +165,8 @@
 "nextReprint": "2027-02",
 "zhHK": "F90IIIY 叢集高達用 任務背包 X 型",
 "zhCN": "F90IIIY 丛集高达用 任务背包 X 型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-item-1000253806"
 },
 {
 "id": "mg-008",
@@ -177,7 +185,8 @@
 ],
 "zhHK": "吉姆狙擊特裝型（Z高達版）",
 "zhCN": "吉姆狙击特装型（Z高达版）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_7097"
 },
 {
 "id": "mg-009",
@@ -196,7 +205,8 @@
 ],
 "zhHK": "天狼型巴巴托斯高達用 擴充零件組",
 "zhCN": "天狼型巴巴托斯高达用 扩充零件组",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-item-1000246286"
 },
 {
 "id": "mg-010",
@@ -215,7 +225,8 @@
 ],
 "zhHK": "德天使高達［透明配色］",
 "zhCN": "德天使高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_7000"
 },
 {
 "id": "mg-011",
@@ -231,7 +242,8 @@
 "sprite": [
 0,
 11
-]
+],
+"page": "mg-01_6999"
 },
 {
 "id": "mg-012",
@@ -259,7 +271,8 @@
 ],
 "zhHK": "天狼型巴巴托斯高達",
 "zhCN": "天狼型巴巴托斯高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6764"
 },
 {
 "id": "mg-013",
@@ -277,7 +290,8 @@
 13
 ],
 "zhHK": "迷惘高達幻惑機二型",
-"zhCN": "异端高达幻惑机二型"
+"zhCN": "异端高达幻惑机二型",
+"page": "mg-item-1000238021"
 },
 {
 "id": "mg-014",
@@ -293,7 +307,8 @@
 "sprite": [
 0,
 14
-]
+],
+"page": "mg-01_6742"
 },
 {
 "id": "mg-015",
@@ -312,7 +327,8 @@
 ],
 "zhHK": "瞬發型渣古幽靈（迪亞哥專用機）",
 "zhCN": "瞬发型扎古幽灵（迪亚哥专用机）",
-"twUrl": "https://p-bandai.com/tw/item/A2801712002"
+"twUrl": "https://p-bandai.com/tw/item/A2801712002",
+"page": "mg-item-1000230407"
 },
 {
 "id": "mg-016",
@@ -332,7 +348,8 @@
 "zhHK": "Ex-S 高達／S 高達（α任務部隊 Ver.）",
 "zhCN": "Ex-S 高达／S 高达（α任务部队 Ver.）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2540816005"
+"twUrl": "https://p-bandai.com/tw/item/A2540816005",
+"page": "mg-item-1000242860"
 },
 {
 "id": "mg-017",
@@ -349,7 +366,8 @@
 0,
 17
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2762135002"
+"twUrl": "https://p-bandai.com/tw/item/A2762135002",
+"page": "mg-item-1000224327"
 },
 {
 "id": "mg-018",
@@ -367,7 +385,8 @@
 18
 ],
 "zhHK": "迷惘高達 紅色機［再生循環配色／霓虹粉］",
-"zhCN": "异端高达 红色机［再生循环配色／霓虹粉］"
+"zhCN": "异端高达 红色机［再生循环配色／霓虹粉］",
+"page": "mg-01_5994"
 },
 {
 "id": "mg-019",
@@ -391,7 +410,8 @@
 ],
 "zhHK": "維達爾高達",
 "zhCN": "维达尔高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5469"
 },
 {
 "id": "mg-020",
@@ -410,7 +430,8 @@
 ],
 "zhHK": "獨角獸高達［再生循環配色／透明霓虹綠］",
 "zhCN": "独角兽高达［再生循环配色／透明霓虹绿］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6681"
 },
 {
 "id": "mg-021",
@@ -429,7 +450,8 @@
 ],
 "zhHK": "老虎 Ver.2.0［透明配色］",
 "zhCN": "老虎 Ver.2.0［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6680"
 },
 {
 "id": "mg-022",
@@ -448,7 +470,8 @@
 ],
 "zhHK": "正義高達［CROSS CONTRAST COLORS／透明綠］",
 "zhCN": "正义高达［CROSS CONTRAST COLORS／透明绿］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6679"
 },
 {
 "id": "mg-023",
@@ -467,7 +490,8 @@
 ],
 "zhHK": "自由高達 Ver.2.0［CROSS CONTRAST COLORS／透明藍］",
 "zhCN": "自由高达 Ver.2.0［CROSS CONTRAST COLORS／透明蓝］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6678"
 },
 {
 "id": "mg-024",
@@ -486,7 +510,8 @@
 ],
 "zhHK": "高達Mk-V［透明配色］",
 "zhCN": "高达Mk-V［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5593"
 },
 {
 "id": "mg-025",
@@ -506,7 +531,8 @@
 "zhHK": "正義女神高達＋原型 GN 雙闊劍",
 "zhCN": "正义女神高达＋原型 GN 双阔剑",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2733995002"
+"twUrl": "https://p-bandai.com/tw/item/A2733995002",
+"page": "mg-item-1000216602"
 },
 {
 "id": "mg-026",
@@ -524,7 +550,8 @@
 26
 ],
 "zhHK": "量產型理可專用渣古",
-"zhCN": "量产型理可专用扎古"
+"zhCN": "量产型理可专用扎古",
+"page": "mg-01_5414"
 },
 {
 "id": "mg-027",
@@ -543,7 +570,8 @@
 ],
 "zhHK": "能天使高達［透明配色］",
 "zhCN": "能天使高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5526"
 },
 {
 "id": "mg-028",
@@ -563,7 +591,8 @@
 "zhHK": "F90IIIY 叢集高達",
 "zhCN": "F90IIIY 丛集高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2690473005"
+"twUrl": "https://p-bandai.com/tw/item/A2690473005",
+"page": "mg-item-1000211614"
 },
 {
 "id": "mg-029",
@@ -582,7 +611,8 @@
 ],
 "zhHK": "G-3 高達 Ver.3.0",
 "zhCN": "G-3 高达 Ver.3.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5509"
 },
 {
 "id": "mg-030",
@@ -602,7 +632,8 @@
 "zhHK": "興風高達 P.F.",
 "zhCN": "兴风高达 P.F.",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2704809006"
+"twUrl": "https://p-bandai.com/tw/item/A2704809006",
+"page": "mg-item-1000208236"
 },
 {
 "id": "mg-031",
@@ -621,7 +652,8 @@
 ],
 "zhHK": "命運高達（海涅專用機）",
 "zhCN": "命运高达（海涅专用机）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5421"
 },
 {
 "id": "mg-032",
@@ -641,7 +673,8 @@
 "zhHK": "高達F90 N 型",
 "zhCN": "高达F90 N 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2690472003"
+"twUrl": "https://p-bandai.com/tw/item/A2690472003",
+"page": "mg-item-1000203900"
 },
 {
 "id": "mg-033",
@@ -660,7 +693,8 @@
 ],
 "zhHK": "武者高達Mk-II 德川家康 南蠻胴具足 Ver.",
 "zhCN": "武者高达Mk-II 德川家康 南蛮胴具足 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5353"
 },
 {
 "id": "mg-034",
@@ -679,7 +713,8 @@
 34
 ],
 "zhHK": "Re-GZ（逆襲的馬沙 Ver.）",
-"twUrl": "https://p-bandai.com/tw/item/A2563568004"
+"twUrl": "https://p-bandai.com/tw/item/A2563568004",
+"page": "mg-item-1000219110"
 },
 {
 "id": "mg-035",
@@ -696,7 +731,8 @@
 0,
 35
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2576820001"
+"twUrl": "https://p-bandai.com/tw/item/A2576820001",
+"page": "mg-item-1000200169"
 },
 {
 "id": "mg-036",
@@ -715,7 +751,8 @@
 ],
 "zhHK": "飛翼高達零式 EW［CROSS CONTRAST COLORS／透明紫］",
 "zhCN": "飞翼高达零式 EW［CROSS CONTRAST COLORS／透明紫］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6683"
 },
 {
 "id": "mg-037",
@@ -734,7 +771,8 @@
 ],
 "zhHK": "次代高達 EW［CROSS CONTRAST COLORS／透明白］",
 "zhCN": "次代高达 EW［CROSS CONTRAST COLORS／透明白］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6682"
 },
 {
 "id": "mg-038",
@@ -753,7 +791,8 @@
 ],
 "zhHK": "神盾高達［透明配色］",
 "zhCN": "神盾高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5221"
 },
 {
 "id": "mg-039",
@@ -773,7 +812,8 @@
 "zhHK": "高達F90用 任務背包 A 型＆L 型",
 "zhCN": "高达F90用 任务背包 A 型＆L 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2690471003"
+"twUrl": "https://p-bandai.com/tw/item/A2690471003",
+"page": "mg-item-1000223368"
 },
 {
 "id": "mg-040",
@@ -793,7 +833,8 @@
 "zhHK": "次代高達 EW（狂飆突進裝備）",
 "zhCN": "次代高达 EW（狂飙突进装备）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2605760003"
+"twUrl": "https://p-bandai.com/tw/item/A2605760003",
+"page": "mg-item-1000194972"
 },
 {
 "id": "mg-041",
@@ -811,7 +852,8 @@
 41
 ],
 "zhHK": "渣古加農（Z高達 Ver.）",
-"zhCN": "扎古加农（Z高达 Ver.）"
+"zhCN": "扎古加农（Z高达 Ver.）",
+"page": "mg-01_5104"
 },
 {
 "id": "mg-042",
@@ -831,7 +873,8 @@
 "zhHK": "高達F90用 任務背包 J 型＆Q 型",
 "zhCN": "高达F90用 任务背包 J 型＆Q 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2654099004"
+"twUrl": "https://p-bandai.com/tw/item/A2654099004",
+"page": "mg-item-1000223367"
 },
 {
 "id": "mg-043",
@@ -850,7 +893,8 @@
 ],
 "zhHK": "處女座高達",
 "zhCN": "处女座高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5102"
 },
 {
 "id": "mg-044",
@@ -869,7 +913,8 @@
 ],
 "zhHK": "星蝕高達2號機",
 "zhCN": "天蚀高达2号机",
-"twUrl": "https://p-bandai.com/tw/item/A2595698001"
+"twUrl": "https://p-bandai.com/tw/item/A2595698001",
+"page": "mg-item-1000190858"
 },
 {
 "id": "mg-045",
@@ -885,7 +930,8 @@
 "sprite": [
 0,
 45
-]
+],
+"page": "mg-01_4987"
 },
 {
 "id": "mg-046",
@@ -903,7 +949,8 @@
 46
 ],
 "zhHK": "強尼・萊汀專用高格",
-"zhCN": "强尼・莱汀专用勇士"
+"zhCN": "强尼・莱汀专用勇士",
+"page": "mg-01_4970"
 },
 {
 "id": "mg-047",
@@ -923,7 +970,8 @@
 "zhHK": "高達F90用 任務背包 P 型",
 "zhCN": "高达F90用 任务背包 P 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2596332006"
+"twUrl": "https://p-bandai.com/tw/item/A2596332006",
+"page": "mg-item-1000214719"
 },
 {
 "id": "mg-048",
@@ -942,7 +990,8 @@
 ],
 "zhHK": "大魔［透明配色］",
 "zhCN": "大魔［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4977"
 },
 {
 "id": "mg-049",
@@ -961,7 +1010,8 @@
 ],
 "zhHK": "迷惘高達 非規格機D",
 "zhCN": "异端高达 非规格机D",
-"twUrl": "https://p-bandai.com/tw/item/A2560673007"
+"twUrl": "https://p-bandai.com/tw/item/A2560673007",
+"page": "mg-item-1000183861"
 },
 {
 "id": "mg-050",
@@ -977,7 +1027,8 @@
 "sprite": [
 0,
 50
-]
+],
+"page": "mg-01_4406"
 },
 {
 "id": "mg-051",
@@ -994,7 +1045,8 @@
 0,
 51
 ],
-"zhHK": "武裝強化型積根"
+"zhHK": "武裝強化型積根",
+"page": "mg-01_4374"
 },
 {
 "id": "mg-052",
@@ -1015,7 +1067,8 @@
 "zhHK": "高達F90用 任務背包 C 型＆T 型",
 "zhCN": "高达F90用 任务背包 C 型＆T 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2596333006"
+"twUrl": "https://p-bandai.com/tw/item/A2596333006",
+"page": "mg-item-1000223366"
 },
 {
 "id": "mg-053",
@@ -1035,7 +1088,8 @@
 "zhHK": "高達F90用 任務背包專用掛架 2 入",
 "zhCN": "高达F90用 任务背包专用挂架 2 入",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2596331003"
+"twUrl": "https://p-bandai.com/tw/item/A2596331003",
+"page": "mg-item-1000224957"
 },
 {
 "id": "mg-054",
@@ -1054,7 +1108,8 @@
 ],
 "zhHK": "主天使高達［透明配色］",
 "zhCN": "主天使高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4422"
 },
 {
 "id": "mg-055",
@@ -1075,7 +1130,8 @@
 "zhHK": "高達AGE-1 全刃式［設計師配色 Ver.］",
 "zhCN": "高达AGE-1 全刃式［设计师配色 Ver.］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2611131002"
+"twUrl": "https://p-bandai.com/tw/item/A2611131002",
+"page": "mg-item-1000181354"
 },
 {
 "id": "mg-056",
@@ -1095,7 +1151,8 @@
 "zhHK": "高達AGE-1 全刃式用 擴充零件",
 "zhCN": "高达AGE-1 全刃式用 扩充零件",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2628638004"
+"twUrl": "https://p-bandai.com/tw/item/A2628638004",
+"page": "mg-item-1000181355"
 },
 {
 "id": "mg-057",
@@ -1114,7 +1171,8 @@
 ],
 "zhHK": "星蝕高達 雷神裝備",
 "zhCN": "天蚀高达 雷神装备",
-"twUrl": "https://p-bandai.com/tw/item/A2620394005"
+"twUrl": "https://p-bandai.com/tw/item/A2620394005",
+"page": "mg-item-1000180862"
 },
 {
 "id": "mg-058",
@@ -1133,7 +1191,8 @@
 ],
 "zhHK": "星蝕高達用 雷神背包",
 "zhCN": "天蚀高达用 雷神背包",
-"twUrl": "https://p-bandai.com/tw/item/A2620395002"
+"twUrl": "https://p-bandai.com/tw/item/A2620395002",
+"page": "mg-item-1000180861"
 },
 {
 "id": "mg-059",
@@ -1153,7 +1212,8 @@
 "zhHK": "高達F90用 任務背包 H 型",
 "zhCN": "高达F90用 任务背包 H 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2563791003"
+"twUrl": "https://p-bandai.com/tw/item/A2563791003",
+"page": "mg-item-1000224956"
 },
 {
 "id": "mg-060",
@@ -1172,7 +1232,8 @@
 ],
 "zhHK": "獨角獸高達（光之結晶體）",
 "zhCN": "独角兽高达（光之结晶体）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4271"
 },
 {
 "id": "mg-061",
@@ -1190,7 +1251,8 @@
 1
 ],
 "zhHK": "完美突擊高達 大滿貫裝備型",
-"zhCN": "完美强袭高达 大满贯装备型"
+"zhCN": "完美强袭高达 大满贯装备型",
+"page": "mg-01_4272"
 },
 {
 "id": "mg-062",
@@ -1210,7 +1272,8 @@
 "zhHK": "Ex 脈衝高達",
 "zhCN": "Ex 脉冲高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2607736003"
+"twUrl": "https://p-bandai.com/tw/item/A2607736003",
+"page": "mg-item-1000174413"
 },
 {
 "id": "mg-063",
@@ -1229,7 +1292,8 @@
 ],
 "zhHK": "巴巴托斯高達［再生循環配色／霓虹藍］",
 "zhCN": "巴巴托斯高达［再生循环配色／霓虹蓝］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4255"
 },
 {
 "id": "mg-064",
@@ -1246,7 +1310,8 @@
 1,
 4
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2595697004"
+"twUrl": "https://p-bandai.com/tw/item/A2595697004",
+"page": "mg-item-1000172109"
 },
 {
 "id": "mg-065",
@@ -1265,7 +1330,8 @@
 ],
 "zhHK": "巴巴托斯高達用 擴充零件組［透明配色］",
 "zhCN": "巴巴托斯高达用 扩充零件组［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4214"
 },
 {
 "id": "mg-066",
@@ -1284,7 +1350,8 @@
 ],
 "zhHK": "高達F90［透明配色］",
 "zhCN": "高达F90［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4213"
 },
 {
 "id": "mg-067",
@@ -1303,7 +1370,8 @@
 ],
 "zhHK": "能天使高達［再生循環配色／霓虹紫］",
 "zhCN": "能天使高达［再生循环配色／霓虹紫］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4242"
 },
 {
 "id": "mg-068",
@@ -1322,7 +1390,8 @@
 ],
 "zhHK": "高達AGE-1 換裝系統組［透明配色］",
 "zhCN": "高达AGE-1 换装系统组［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4196"
 },
 {
 "id": "mg-069",
@@ -1340,7 +1409,8 @@
 9
 ],
 "zhHK": "星蝕高達［透明配色］",
-"zhCN": "天蚀高达［透明配色］"
+"zhCN": "天蚀高达［透明配色］",
+"page": "mg-01_4195"
 },
 {
 "id": "mg-070",
@@ -1360,7 +1430,8 @@
 "zhHK": "高達F90（火星獨立吉翁軍規格）",
 "zhCN": "高达F90（火星独立吉翁军规格）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2563790005"
+"twUrl": "https://p-bandai.com/tw/item/A2563790005",
+"page": "mg-item-1000223365"
 },
 {
 "id": "mg-071",
@@ -1380,7 +1451,8 @@
 "zhHK": "正義女神高達 F 型（全武裝組）",
 "zhCN": "正义女神高达 F 型（全武装组）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2553525002"
+"twUrl": "https://p-bandai.com/tw/item/A2553525002",
+"page": "mg-item-1000167358"
 },
 {
 "id": "mg-072",
@@ -1400,7 +1472,8 @@
 "zhHK": "正義女神高達 F 型用 雪崩 Dash 套件",
 "zhCN": "正义女神高达 F 型用 雪崩 Dash 套件",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2553526002"
+"twUrl": "https://p-bandai.com/tw/item/A2553526002",
+"page": "mg-item-1000167359"
 },
 {
 "id": "mg-073",
@@ -1419,7 +1492,8 @@
 ],
 "zhHK": "里克・大魔",
 "zhCN": "里克・大魔",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3772"
 },
 {
 "id": "mg-074",
@@ -1437,7 +1511,8 @@
 14
 ],
 "zhHK": "迷惘高達 紅色機 飛行背包 電鍍骨架／彩色透明",
-"zhCN": "异端高达 红色机 飞行背包 电镀骨架／彩色透明"
+"zhCN": "异端高达 红色机 飞行背包 电镀骨架／彩色透明",
+"page": "mg-01_4127"
 },
 {
 "id": "mg-075",
@@ -1456,7 +1531,8 @@
 ],
 "zhHK": "大魔",
 "zhCN": "大魔",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3754"
 },
 {
 "id": "mg-076",
@@ -1473,7 +1549,8 @@
 1,
 16
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2569532004"
+"twUrl": "https://p-bandai.com/tw/item/A2569532004",
+"page": "mg-item-1000163466"
 },
 {
 "id": "mg-077",
@@ -1491,7 +1568,8 @@
 17
 ],
 "zhHK": "翔翼型突擊高達 Ver.RM［再生循環配色／霓虹粉］",
-"zhCN": "翔翼型强袭高达 Ver.RM［再生循环配色／霓虹粉］"
+"zhCN": "翔翼型强袭高达 Ver.RM［再生循环配色／霓虹粉］",
+"page": "mg-01_4067"
 },
 {
 "id": "mg-078",
@@ -1510,7 +1588,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.3.0［再生循環配色／霓虹綠］",
 "zhCN": "RX-78-2 高达 Ver.3.0［再生循环配色／霓虹绿］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4066"
 },
 {
 "id": "mg-079",
@@ -1533,7 +1612,8 @@
 ],
 "zhHK": "德天使高達",
 "zhCN": "德天使高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3656"
 },
 {
 "id": "mg-080",
@@ -1552,7 +1632,8 @@
 ],
 "zhHK": "巴巴托斯高達［鐵血鍍膜］",
 "zhCN": "巴巴托斯高达［铁血镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3842"
 },
 {
 "id": "mg-081",
@@ -1571,7 +1652,8 @@
 ],
 "zhHK": "星蝕高達用 機動背包",
 "zhCN": "天蚀高达用 机动背包",
-"twUrl": "https://p-bandai.com/tw/item/A2583175004"
+"twUrl": "https://p-bandai.com/tw/item/A2583175004",
+"page": "mg-item-1000161413"
 },
 {
 "id": "mg-082",
@@ -1588,7 +1670,8 @@
 1,
 22
 ],
-"zhHK": "多爾基斯羽翼型 EW"
+"zhHK": "多爾基斯羽翼型 EW",
+"page": "mg-01_3694"
 },
 {
 "id": "mg-083",
@@ -1608,7 +1691,8 @@
 "zhHK": "高達F90用 任務背包 W 型",
 "zhCN": "高达F90用 任务背包 W 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2563769004"
+"twUrl": "https://p-bandai.com/tw/item/A2563769004",
+"page": "mg-item-1000158721"
 },
 {
 "id": "mg-084",
@@ -1626,7 +1710,8 @@
 24
 ],
 "zhHK": "砲擊型渣古戰士（露娜瑪莉亞專用機）［透明配色］",
-"zhCN": "炮击型扎古战士（露娜玛莉亚专用机）［透明配色］"
+"zhCN": "炮击型扎古战士（露娜玛莉亚专用机）［透明配色］",
+"page": "mg-01_3712"
 },
 {
 "id": "mg-085",
@@ -1644,7 +1729,8 @@
 25
 ],
 "zhHK": "星蝕高達",
-"zhCN": "天蚀高达"
+"zhCN": "天蚀高达",
+"page": "mg-01_3523"
 },
 {
 "id": "mg-086",
@@ -1663,7 +1749,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.3.0［鈦金屬配色］",
 "zhCN": "RX-78-2 高达 Ver.3.0［钛金属配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3709"
 },
 {
 "id": "mg-087",
@@ -1682,7 +1769,8 @@
 ],
 "zhHK": "閃電突擊高達 Ver.RM",
 "zhCN": "闪电强袭高达 Ver.RM",
-"twUrl": "https://p-bandai.com/tw/item/A2572769002"
+"twUrl": "https://p-bandai.com/tw/item/A2572769002",
+"page": "mg-item-1000155997"
 },
 {
 "id": "mg-088",
@@ -1701,7 +1789,8 @@
 ],
 "zhHK": "翔翼型突擊高達 Ver.RM 用 閃電背包",
 "zhCN": "翔翼型强袭高达 Ver.RM 用 闪电背包",
-"twUrl": "https://p-bandai.com/tw/item/A2572820003"
+"twUrl": "https://p-bandai.com/tw/item/A2572820003",
+"page": "mg-item-1000155998"
 },
 {
 "id": "mg-089",
@@ -1720,7 +1809,8 @@
 ],
 "zhHK": "高達F91 Ver.2.0［鈦金屬配色］",
 "zhCN": "高达F91 Ver.2.0［钛金属配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3485"
 },
 {
 "id": "mg-090",
@@ -1740,7 +1830,8 @@
 "zhHK": "高達F90用 任務背包 R 型＆V 型",
 "zhCN": "高达F90用 任务背包 R 型＆V 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2563768003"
+"twUrl": "https://p-bandai.com/tw/item/A2563768003",
+"page": "mg-item-1000155898"
 },
 {
 "id": "mg-091",
@@ -1759,7 +1850,8 @@
 ],
 "zhHK": "瞬發型渣古幽靈（雷伊專用機）",
 "zhCN": "瞬发型扎古幽灵（雷伊专用机）",
-"twUrl": "https://p-bandai.com/tw/item/A2563435003"
+"twUrl": "https://p-bandai.com/tw/item/A2563435003",
+"page": "mg-item-1000155441"
 },
 {
 "id": "mg-092",
@@ -1779,7 +1871,8 @@
 "zhHK": "能天使高達 修補版III",
 "zhCN": "能天使高达 修补版III",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2553524005"
+"twUrl": "https://p-bandai.com/tw/item/A2553524005",
+"page": "mg-item-1000155442"
 },
 {
 "id": "mg-093",
@@ -1795,7 +1888,8 @@
 "sprite": [
 1,
 33
-]
+],
+"page": "mg-01_3461"
 },
 {
 "id": "mg-094",
@@ -1815,7 +1909,8 @@
 "zhHK": "高達W EW 系列用 擴充零件組（敗者們的榮光規格）",
 "zhCN": "高达W EW 系列用 扩充零件组（败者们的荣光规格）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2552263007"
+"twUrl": "https://p-bandai.com/tw/item/A2552263007",
+"page": "mg-item-1000154822"
 },
 {
 "id": "mg-095",
@@ -1833,7 +1928,8 @@
 "sprite": [
 1,
 35
-]
+],
+"page": "mg-01_3389"
 },
 {
 "id": "mg-096",
@@ -1852,7 +1948,8 @@
 ],
 "zhHK": "自由高達 Ver.2.0［銀色鍍膜］",
 "zhCN": "自由高达 Ver.2.0［银色镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3488"
 },
 {
 "id": "mg-097",
@@ -1871,7 +1968,8 @@
 ],
 "zhHK": "高達Mk-V",
 "zhCN": "高达Mk-V",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3408"
 },
 {
 "id": "mg-098",
@@ -1889,7 +1987,8 @@
 38
 ],
 "zhHK": "渣古戰士（演唱會 Ver.）",
-"zhCN": "扎古战士（演唱会 Ver.）"
+"zhCN": "扎古战士（演唱会 Ver.）",
+"page": "mg-01_3454"
 },
 {
 "id": "mg-099",
@@ -1908,7 +2007,8 @@
 ],
 "zhHK": "巴巴托斯高達［鈦金屬配色］",
 "zhCN": "巴巴托斯高达［钛金属配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3458"
 },
 {
 "id": "mg-100",
@@ -1928,7 +2028,8 @@
 "zhHK": "高達F90用 任務背包 I 型（木星決戰規格）",
 "zhCN": "高达F90用 任务背包 I 型（木星决战规格）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2542752002"
+"twUrl": "https://p-bandai.com/tw/item/A2542752002",
+"page": "mg-item-1000152314"
 },
 {
 "id": "mg-101",
@@ -1948,7 +2049,8 @@
 "zhHK": "高達F90 2號機",
 "zhCN": "高达F90 2号机",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2518434003"
+"twUrl": "https://p-bandai.com/tw/item/A2518434003",
+"page": "mg-item-1000223364"
 },
 {
 "id": "mg-102",
@@ -1965,7 +2067,8 @@
 1,
 42
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2537895005"
+"twUrl": "https://p-bandai.com/tw/item/A2537895005",
+"page": "mg-item-1000150723"
 },
 {
 "id": "mg-103",
@@ -1984,7 +2087,8 @@
 ],
 "zhHK": "地獄死神高達 EW［特殊鍍膜］",
 "zhCN": "地狱死神高达 EW［特殊镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3410"
 },
 {
 "id": "mg-104",
@@ -2003,7 +2107,8 @@
 ],
 "zhHK": "次代高達 EW［特殊鍍膜］",
 "zhCN": "次代高达 EW［特殊镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-item-1000171722"
 },
 {
 "id": "mg-105",
@@ -2022,7 +2127,8 @@
 ],
 "zhHK": "RX-78-2 高達（完美高達 Ver.）［動畫配色］",
 "zhCN": "RX-78-2 高达（完美高达 Ver.）［动画配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3365"
 },
 {
 "id": "mg-106",
@@ -2042,7 +2148,8 @@
 "zhHK": "高達F90用 任務背包 D 型＆G 型",
 "zhCN": "高达F90用 任务背包 D 型＆G 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2518433006"
+"twUrl": "https://p-bandai.com/tw/item/A2518433006",
+"page": "mg-item-1000149236"
 },
 {
 "id": "mg-107",
@@ -2059,7 +2166,8 @@
 1,
 47
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2536552005"
+"twUrl": "https://p-bandai.com/tw/item/A2536552005",
+"page": "mg-item-1000148959"
 },
 {
 "id": "mg-108",
@@ -2079,7 +2187,8 @@
 "zhHK": "高達TR-1［海茲爾・奧斯拉］",
 "zhCN": "高达TR-1［海兹尔・奥斯拉］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2536553003"
+"twUrl": "https://p-bandai.com/tw/item/A2536553003",
+"page": "mg-item-1000148952"
 },
 {
 "id": "mg-109",
@@ -2097,7 +2206,8 @@
 49
 ],
 "zhHK": "瞬發型渣古幽靈／瞬發型渣古戰士",
-"zhCN": "瞬发型扎古幽灵／瞬发型扎古战士"
+"zhCN": "瞬发型扎古幽灵／瞬发型扎古战士",
+"page": "mg-01_3287"
 },
 {
 "id": "mg-110",
@@ -2116,7 +2226,8 @@
 ],
 "zhHK": "興風高達 F.A.／亂流吉姆",
 "zhCN": "兴风高达 F.A.／乱流吉姆",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3078"
 },
 {
 "id": "mg-111",
@@ -2136,7 +2247,8 @@
 "zhHK": "聖約高達",
 "zhCN": "圣约高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2509136006"
+"twUrl": "https://p-bandai.com/tw/item/A2509136006",
+"page": "mg-item-1000146847"
 },
 {
 "id": "mg-112",
@@ -2155,7 +2267,8 @@
 ],
 "zhHK": "翔翼型突擊高達 Ver.RM 用 巨砲／巨劍背包",
 "zhCN": "翔翼型强袭高达 Ver.RM 用 巨炮／巨剑背包",
-"twUrl": "https://p-bandai.com/tw/item/A2211440009"
+"twUrl": "https://p-bandai.com/tw/item/A2211440009",
+"page": "mg-item-1000146930"
 },
 {
 "id": "mg-113",
@@ -2175,7 +2288,8 @@
 "zhHK": "沙漠高達 EW（犰狳裝備）",
 "zhCN": "沙漠高达 EW（犰狳装备）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2516451006"
+"twUrl": "https://p-bandai.com/tw/item/A2516451006",
+"page": "mg-item-1000147489"
 },
 {
 "id": "mg-114",
@@ -2194,7 +2308,8 @@
 ],
 "zhHK": "巴巴托斯高達用 擴充零件組",
 "zhCN": "巴巴托斯高达用 扩充零件组",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3002"
 },
 {
 "id": "mg-115",
@@ -2214,7 +2329,8 @@
 "zhHK": "高達F90用 任務背包 O 型＆U 型",
 "zhCN": "高达F90用 任务背包 O 型＆U 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2518432004"
+"twUrl": "https://p-bandai.com/tw/item/A2518432004",
+"page": "mg-item-1000224952"
 },
 {
 "id": "mg-116",
@@ -2231,7 +2347,8 @@
 1,
 56
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2520987001"
+"twUrl": "https://p-bandai.com/tw/item/A2520987001",
+"page": "mg-item-1000145352"
 },
 {
 "id": "mg-117",
@@ -2251,7 +2368,8 @@
 "zhHK": "卡碧尼 Embellir",
 "zhCN": "卡碧尼 Embellir",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2519695004"
+"twUrl": "https://p-bandai.com/tw/item/A2519695004",
+"page": "mg-item-1000145835"
 },
 {
 "id": "mg-118",
@@ -2270,7 +2388,8 @@
 ],
 "zhHK": "迷惘高達 紅色機用 飛行背包擴充組",
 "zhCN": "异端高达 红色机用 飞行背包扩充组",
-"twUrl": "https://p-bandai.com/tw/item/A2518982002"
+"twUrl": "https://p-bandai.com/tw/item/A2518982002",
+"page": "mg-item-1000145097"
 },
 {
 "id": "mg-119",
@@ -2289,7 +2408,8 @@
 ],
 "zhHK": "迷惘高達 紅色機 飛行背包",
 "zhCN": "异端高达 红色机 飞行背包",
-"twUrl": "https://p-bandai.com/tw/item/A2518981003"
+"twUrl": "https://p-bandai.com/tw/item/A2518981003",
+"page": "mg-item-1000145096"
 },
 {
 "id": "mg-120",
@@ -2309,7 +2429,8 @@
 "zhHK": "高達F90II I 型",
 "zhCN": "高达F90II I 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2518431003"
+"twUrl": "https://p-bandai.com/tw/item/A2518431003",
+"page": "mg-item-1000223363"
 },
 {
 "id": "mg-121",
@@ -2325,7 +2446,8 @@
 "sprite": [
 2,
 1
-]
+],
+"page": "mg-01_2991"
 },
 {
 "id": "mg-122",
@@ -2344,7 +2466,8 @@
 ],
 "zhHK": "巴巴托斯高達［透明配色］",
 "zhCN": "巴巴托斯高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2990"
 },
 {
 "id": "mg-123",
@@ -2361,7 +2484,8 @@
 2,
 3
 ],
-"zhHK": "積根 D 型（先行配備機）"
+"zhHK": "積根 D 型（先行配備機）",
+"page": "mg-01_2798"
 },
 {
 "id": "mg-124",
@@ -2380,7 +2504,8 @@
 ],
 "zhHK": "V2 突擊爆破高達 Ver.Ka［鈦金屬配色］",
 "zhCN": "V2 突击爆破高达 Ver.Ka［钛金属配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2835"
 },
 {
 "id": "mg-125",
@@ -2399,7 +2524,8 @@
 ],
 "zhHK": "主天使高達",
 "zhCN": "主天使高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2785"
 },
 {
 "id": "mg-126",
@@ -2419,7 +2545,8 @@
 "zhHK": "死神高達 EW（Roussette 裝備）",
 "zhCN": "死神高达 EW（Roussette 装备）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2505894007"
+"twUrl": "https://p-bandai.com/tw/item/A2505894007",
+"page": "mg-item-1000164559"
 },
 {
 "id": "mg-127",
@@ -2437,7 +2564,8 @@
 7
 ],
 "zhHK": "斬擊型渣古幽靈（伊撒古專用機）",
-"zhCN": "斩击型扎古幽灵（伊撒古专用机）"
+"zhCN": "斩击型扎古幽灵（伊撒古专用机）",
+"page": "mg-01_4060"
 },
 {
 "id": "mg-129",
@@ -2457,7 +2585,8 @@
 "zhHK": "高達F90用 任務背包 B 型＆K 型",
 "zhCN": "高达F90用 任务背包 B 型＆K 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2510310008"
+"twUrl": "https://p-bandai.com/tw/item/A2510310008",
+"page": "mg-item-1000223362"
 },
 {
 "id": "mg-130",
@@ -2474,7 +2603,8 @@
 2,
 9
 ],
-"zhHK": "多爾基斯III［特殊鍍膜］"
+"zhHK": "多爾基斯III［特殊鍍膜］",
+"page": "mg-01_2703"
 },
 {
 "id": "mg-131",
@@ -2494,7 +2624,8 @@
 "zhHK": "轟擊型脈衝高達",
 "zhCN": "轰击型脉冲高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2500761009"
+"twUrl": "https://p-bandai.com/tw/item/A2500761009",
+"page": "mg-item-1000144878"
 },
 {
 "id": "mg-132",
@@ -2520,7 +2651,8 @@
 ],
 "zhHK": "巴巴托斯高達",
 "zhCN": "巴巴托斯高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2492"
 },
 {
 "id": "mg-133",
@@ -2536,7 +2668,8 @@
 "sprite": [
 2,
 12
-]
+],
+"page": "mg-01_2670"
 },
 {
 "id": "mg-134",
@@ -2552,7 +2685,8 @@
 "sprite": [
 2,
 13
-]
+],
+"page": "mg-01_2541"
 },
 {
 "id": "mg-135",
@@ -2571,7 +2705,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.3.0［高達基地配色］",
 "zhCN": "RX-78-2 高达 Ver.3.0［高达基地配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2649"
 },
 {
 "id": "mg-136",
@@ -2591,7 +2726,8 @@
 "zhHK": "高達F90用 任務背包 F 型＆M 型",
 "zhCN": "高达F90用 任务背包 F 型＆M 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2478697008"
+"twUrl": "https://p-bandai.com/tw/item/A2478697008",
+"page": "mg-item-1000223384"
 },
 {
 "id": "mg-137",
@@ -2611,7 +2747,8 @@
 "zhHK": "重武裝高達 EW（Igel 裝備）",
 "zhCN": "重武装高达 EW（Igel 装备）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2469603006"
+"twUrl": "https://p-bandai.com/tw/item/A2469603006",
+"page": "mg-item-1000137303"
 },
 {
 "id": "mg-138",
@@ -2628,7 +2765,8 @@
 2,
 17
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2464724004"
+"twUrl": "https://p-bandai.com/tw/item/A2464724004",
+"page": "mg-item-1000137712"
 },
 {
 "id": "mg-139",
@@ -2647,7 +2785,8 @@
 ],
 "zhHK": "力天使高達（TRANS-AM 模式）［金屬光澤射出成形］",
 "zhCN": "力天使高达（TRANS-AM 模式）［金属光泽射出成形］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2476"
 },
 {
 "id": "mg-140",
@@ -2667,7 +2806,8 @@
 "zhHK": "高達F91 Ver.2.0（哈里森・馬丁專用機）",
 "zhCN": "高达F91 Ver.2.0（哈里森・马丁专用机）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2482395003"
+"twUrl": "https://p-bandai.com/tw/item/A2482395003",
+"page": "mg-item-1000136952"
 },
 {
 "id": "mg-141",
@@ -2684,7 +2824,8 @@
 2,
 20
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2475303005"
+"twUrl": "https://p-bandai.com/tw/item/A2475303005",
+"page": "mg-item-1000136483"
 },
 {
 "id": "mg-142",
@@ -2706,7 +2847,8 @@
 21
 ],
 "zhHK": "砲擊型渣古戰士（露娜瑪莉亞專用機）",
-"zhCN": "炮击型扎古战士（露娜玛莉亚专用机）"
+"zhCN": "炮击型扎古战士（露娜玛莉亚专用机）",
+"page": "mg-01_2402"
 },
 {
 "id": "mg-143",
@@ -2723,7 +2865,8 @@
 2,
 22
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2469604002"
+"twUrl": "https://p-bandai.com/tw/item/A2469604002",
+"page": "mg-item-1000136461"
 },
 {
 "id": "mg-144",
@@ -2742,7 +2885,8 @@
 ],
 "zhHK": "高達NT-1 Ver.2.0［透明配色］",
 "zhCN": "高达NT-1 Ver.2.0［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2461"
 },
 {
 "id": "mg-145",
@@ -2762,7 +2906,8 @@
 "zhHK": "高達F90",
 "zhCN": "高达F90",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2464719011"
+"twUrl": "https://p-bandai.com/tw/item/A2464719011",
+"page": "mg-item-1000223358"
 },
 {
 "id": "mg-146",
@@ -2782,7 +2927,8 @@
 "zhHK": "高達F90用 任務背包 E 型＆S 型",
 "zhCN": "高达F90用 任务背包 E 型＆S 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2478696006"
+"twUrl": "https://p-bandai.com/tw/item/A2478696006",
+"page": "mg-item-1000223383"
 },
 {
 "id": "mg-147",
@@ -2801,7 +2947,8 @@
 ],
 "zhHK": "∀高達／Turn X［奈米皮膚意象］",
 "zhCN": "∀高达／Turn X［奈米皮肤意象］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2419"
 },
 {
 "id": "mg-148",
@@ -2820,7 +2967,8 @@
 ],
 "zhHK": "完美型獨角獸高達",
 "zhCN": "完美型独角兽高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2437"
 },
 {
 "id": "mg-149",
@@ -2837,7 +2985,8 @@
 2,
 28
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2478106004"
+"twUrl": "https://p-bandai.com/tw/item/A2478106004",
+"page": "mg-item-1000134688"
 },
 {
 "id": "mg-150",
@@ -2854,7 +3003,8 @@
 2,
 29
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2463103003"
+"twUrl": "https://p-bandai.com/tw/item/A2463103003",
+"page": "mg-item-1000130813"
 },
 {
 "id": "mg-151",
@@ -2877,7 +3027,8 @@
 ],
 "zhHK": "高達NT-1 Ver.2.0",
 "zhCN": "高达NT-1 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2254"
 },
 {
 "id": "mg-152",
@@ -2894,7 +3045,8 @@
 2,
 31
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2469596005"
+"twUrl": "https://p-bandai.com/tw/item/A2469596005",
+"page": "mg-item-1000134463"
 },
 {
 "id": "mg-153",
@@ -2910,7 +3062,8 @@
 "sprite": [
 2,
 32
-]
+],
+"page": "mg-01_2282"
 },
 {
 "id": "mg-154",
@@ -2930,7 +3083,8 @@
 "zhHK": "神龍高達 EW（Tau-ya 裝備）",
 "zhCN": "神龙高达 EW（Tau-ya 装备）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2469597010"
+"twUrl": "https://p-bandai.com/tw/item/A2469597010",
+"page": "mg-item-1000133713"
 },
 {
 "id": "mg-155",
@@ -2954,7 +3108,8 @@
 ],
 "zhHK": "Ex-S 高達／S 高達",
 "zhCN": "Ex-S 高达／S 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2176"
 },
 {
 "id": "mg-156",
@@ -2970,7 +3125,8 @@
 "sprite": [
 2,
 35
-]
+],
+"page": "mg-01_2306"
 },
 {
 "id": "mg-157",
@@ -2986,7 +3142,8 @@
 "sprite": [
 2,
 36
-]
+],
+"page": "mg-01_2231"
 },
 {
 "id": "mg-158",
@@ -3003,7 +3160,8 @@
 2,
 37
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2461360006"
+"twUrl": "https://p-bandai.com/tw/item/A2461360006",
+"page": "mg-item-1000132570"
 },
 {
 "id": "mg-159",
@@ -3021,7 +3179,8 @@
 38
 ],
 "zhHK": "積根 D 型",
-"twUrl": "https://p-bandai.com/tw/item/A2442918005"
+"twUrl": "https://p-bandai.com/tw/item/A2442918005",
+"page": "mg-item-1000131841"
 },
 {
 "id": "mg-160",
@@ -3044,7 +3203,8 @@
 ],
 "zhHK": "高達AGE-II Magnum",
 "zhCN": "高达AGE-II Magnum",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2125"
 },
 {
 "id": "mg-161",
@@ -3065,7 +3225,8 @@
 ],
 "zhHK": "力天使高達",
 "zhCN": "力天使高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2127"
 },
 {
 "id": "mg-162",
@@ -3082,7 +3243,8 @@
 2,
 41
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2435946006"
+"twUrl": "https://p-bandai.com/tw/item/A2435946006",
+"page": "mg-item-1000131596"
 },
 {
 "id": "mg-163",
@@ -3101,7 +3263,8 @@
 ],
 "zhHK": "迷惘高達 紅龍",
 "zhCN": "异端高达 红龙",
-"twUrl": "https://p-bandai.com/tw/item/A2434368009"
+"twUrl": "https://p-bandai.com/tw/item/A2434368009",
+"page": "mg-item-1000225604"
 },
 {
 "id": "mg-164",
@@ -3121,7 +3284,8 @@
 "zhHK": "高達F91 Ver.2.0（殘像意象配色）",
 "zhCN": "高达F91 Ver.2.0（残像意象配色）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2431532004"
+"twUrl": "https://p-bandai.com/tw/item/A2431532004",
+"page": "mg-item-1000130517"
 },
 {
 "id": "mg-165",
@@ -3140,7 +3304,8 @@
 ],
 "zhHK": "新安洲原石（敘事 Ver.）",
 "zhCN": "新安洲原石（叙事 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2082"
 },
 {
 "id": "mg-166",
@@ -3156,7 +3321,8 @@
 "sprite": [
 2,
 45
-]
+],
+"page": "mg-01_2111"
 },
 {
 "id": "mg-167",
@@ -3173,7 +3339,8 @@
 2,
 46
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2457563004"
+"twUrl": "https://p-bandai.com/tw/item/A2457563004",
+"page": "mg-item-1000129741"
 },
 {
 "id": "mg-168",
@@ -3190,7 +3357,8 @@
 2,
 47
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2434366002"
+"twUrl": "https://p-bandai.com/tw/item/A2434366002",
+"page": "mg-item-1000128880"
 },
 {
 "id": "mg-169",
@@ -3210,7 +3378,8 @@
 "zhHK": "高達F91 Ver.2.0 背部加農型＆雙 VSBR 型",
 "zhCN": "高达F91 Ver.2.0 背部加农型＆双 VSBR 型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2435745004"
+"twUrl": "https://p-bandai.com/tw/item/A2435745004",
+"page": "mg-item-1000225725"
 },
 {
 "id": "mg-170",
@@ -3229,7 +3398,8 @@
 ],
 "zhHK": "卡碧尼 Damned",
 "zhCN": "卡碧尼 Damned",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2043"
 },
 {
 "id": "mg-171",
@@ -3248,7 +3418,8 @@
 ],
 "zhHK": "獨角獸高達3號機 鳳凰（敘事 Ver.）",
 "zhCN": "独角兽高达3号机 凤凰（叙事 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2015"
 },
 {
 "id": "mg-172",
@@ -3267,7 +3438,8 @@
 ],
 "zhHK": "渣古II F2 型（金伯利基地規格）",
 "zhCN": "扎古II F2 型（金伯利基地规格）",
-"twUrl": "https://p-bandai.com/tw/item/A2436427003"
+"twUrl": "https://p-bandai.com/tw/item/A2436427003",
+"page": "mg-item-1000127908"
 },
 {
 "id": "mg-173",
@@ -3286,7 +3458,8 @@
 ],
 "zhHK": "渣古II F2 型（諾因・比達機）",
 "zhCN": "扎古II F2 型（诺因・比达机）",
-"twUrl": "https://p-bandai.com/tw/item/A2436426002"
+"twUrl": "https://p-bandai.com/tw/item/A2436426002",
+"page": "mg-item-1000127907"
 },
 {
 "id": "mg-174",
@@ -3307,7 +3480,8 @@
 "sprite": [
 2,
 53
-]
+],
+"page": "mg-01_1883"
 },
 {
 "id": "mg-175",
@@ -3327,7 +3501,8 @@
 ],
 "zhHK": "AAPE RX-78-2 高達 綠迷彩",
 "zhCN": "AAPE RX-78-2 高达 绿迷彩",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2033"
 },
 {
 "id": "mg-176",
@@ -3347,7 +3522,8 @@
 "zhHK": "興風高達",
 "zhCN": "兴风高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2438712005"
+"twUrl": "https://p-bandai.com/tw/item/A2438712005",
+"page": "mg-item-1000126937"
 },
 {
 "id": "mg-177",
@@ -3364,7 +3540,8 @@
 2,
 56
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2423968001"
+"twUrl": "https://p-bandai.com/tw/item/A2423968001",
+"page": "mg-item-1000126528"
 },
 {
 "id": "mg-178",
@@ -3381,7 +3558,8 @@
 2,
 57
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2439478004"
+"twUrl": "https://p-bandai.com/tw/item/A2439478004",
+"page": "mg-item-1000126529"
 },
 {
 "id": "mg-179",
@@ -3397,7 +3575,8 @@
 "sprite": [
 2,
 58
-]
+],
+"page": "mg-01_1817"
 },
 {
 "id": "mg-180",
@@ -3415,7 +3594,8 @@
 59
 ],
 "zhHK": "阿納貝爾・嘉托專用高格 Ver.2.0",
-"zhCN": "阿纳贝尔・嘉托专用勇士 Ver.2.0"
+"zhCN": "阿纳贝尔・嘉托专用勇士 Ver.2.0",
+"page": "mg-01_1804"
 },
 {
 "id": "mg-181",
@@ -3434,7 +3614,8 @@
 ],
 "zhHK": "雪崩能天使高達 Dash",
 "zhCN": "雪崩能天使高达 Dash",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-item-1000125385"
 },
 {
 "id": "mg-182",
@@ -3456,7 +3637,8 @@
 3,
 1
 ],
-"zhHK": "積根"
+"zhHK": "積根",
+"page": "mg-01_1394"
 },
 {
 "id": "mg-183",
@@ -3472,7 +3654,8 @@
 "zhHK": "高達TR-1［海茲爾改］用 盾牌推進器擴充組",
 "zhCN": "高达TR-1［海兹尔改］用 盾牌推进器扩充组",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2423967005"
+"twUrl": "https://p-bandai.com/tw/item/A2423967005",
+"page": "mg-item-1000124946"
 },
 {
 "id": "mg-184",
@@ -3489,7 +3672,8 @@
 3,
 2
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2419370005"
+"twUrl": "https://p-bandai.com/tw/item/A2419370005",
+"page": "mg-item-1000124948"
 },
 {
 "id": "mg-185",
@@ -3506,7 +3690,8 @@
 3,
 3
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2419359005"
+"twUrl": "https://p-bandai.com/tw/item/A2419359005",
+"page": "mg-item-1000124947"
 },
 {
 "id": "mg-186",
@@ -3525,7 +3710,8 @@
 ],
 "zhHK": "渣古加農（伊恩・格雷登專用機）",
 "zhCN": "扎古加农（伊恩・格雷登专用机）",
-"twUrl": "https://p-bandai.com/tw/item/A2428535004"
+"twUrl": "https://p-bandai.com/tw/item/A2428535004",
+"page": "mg-item-1000124941"
 },
 {
 "id": "mg-187",
@@ -3545,7 +3731,8 @@
 "nextReprint": "2027-05",
 "zhHK": "高達X3號機",
 "zhCN": "高达X3号机",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1387"
 },
 {
 "id": "mg-188",
@@ -3562,7 +3749,8 @@
 3,
 6
 ],
-"zhHK": "多爾基斯II［特殊鍍膜］"
+"zhHK": "多爾基斯II［特殊鍍膜］",
+"page": "mg-01_2000"
 },
 {
 "id": "mg-189",
@@ -3579,7 +3767,8 @@
 3,
 7
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2417489006"
+"twUrl": "https://p-bandai.com/tw/item/A2417489006",
+"page": "mg-item-1000124351"
 },
 {
 "id": "mg-190",
@@ -3605,7 +3794,8 @@
 ],
 "zhHK": "高達F91 Ver.2.0",
 "zhCN": "高达F91 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1349"
 },
 {
 "id": "mg-191",
@@ -3621,7 +3811,8 @@
 "sprite": [
 3,
 9
-]
+],
+"page": "mg-01_1955"
 },
 {
 "id": "mg-192",
@@ -3638,7 +3829,8 @@
 3,
 10
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2418253003"
+"twUrl": "https://p-bandai.com/tw/item/A2418253003",
+"page": "mg-item-1000123688"
 },
 {
 "id": "mg-193",
@@ -3658,7 +3850,8 @@
 "zhHK": "高達TR-1［先進海茲爾］",
 "zhCN": "高达TR-1［先进海兹尔］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2417173004"
+"twUrl": "https://p-bandai.com/tw/item/A2417173004",
+"page": "mg-item-1000123686"
 },
 {
 "id": "mg-194",
@@ -3677,7 +3870,8 @@
 ],
 "zhHK": "海盜高達X-1 全覆式［Extra Finish］",
 "zhCN": "海盗高达X-1 全覆式［Extra Finish］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1941"
 },
 {
 "id": "mg-195",
@@ -3693,7 +3887,8 @@
 "sprite": [
 3,
 13
-]
+],
+"page": "mg-item-1000122564"
 },
 {
 "id": "mg-196",
@@ -3712,7 +3907,8 @@
 ],
 "zhHK": "00 高達 七劍/G（TRANS-AM 模式）［特殊鍍膜］",
 "zhCN": "00 高达 七剑/G（TRANS-AM 模式）［特殊镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-item-1000122570"
 },
 {
 "id": "mg-197",
@@ -3734,7 +3930,8 @@
 15
 ],
 "zhHK": "PLAN303E 深度突擊者",
-"zhCN": "PLAN303E 深度强袭者"
+"zhCN": "PLAN303E 深度强袭者",
+"page": "mg-01_1291"
 },
 {
 "id": "mg-198",
@@ -3754,7 +3951,8 @@
 "zhHK": "高達TR-1［海茲爾改］（實戰配備配色）",
 "zhCN": "高达TR-1［海兹尔改］（实战配备配色）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2390742007"
+"twUrl": "https://p-bandai.com/tw/item/A2390742007",
+"page": "mg-item-1000120796"
 },
 {
 "id": "mg-199",
@@ -3772,7 +3970,8 @@
 17
 ],
 "zhHK": "迷惘高達 迴紅",
-"zhCN": "异端高达 回红"
+"zhCN": "异端高达 回红",
+"page": "mg-item-1000120577"
 },
 {
 "id": "mg-200",
@@ -3789,7 +3988,8 @@
 3,
 18
 ],
-"twUrl": "https://p-bandai.com/tw/item/AZ001194011"
+"twUrl": "https://p-bandai.com/tw/item/AZ001194011",
+"page": "mg-item-1000120255"
 },
 {
 "id": "mg-201",
@@ -3808,7 +4008,8 @@
 ],
 "zhHK": "天意高達［特殊鍍膜］",
 "zhCN": "天意高达［特殊镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1254"
 },
 {
 "id": "mg-202",
@@ -3828,7 +4029,8 @@
 "zhHK": "飛翼高達零式 EW＆Drei Zwerg［特殊鍍膜］",
 "zhCN": "飞翼高达零式 EW＆Drei Zwerg［特殊镀膜］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2389330001"
+"twUrl": "https://p-bandai.com/tw/item/A2389330001",
+"page": "mg-item-1000119284"
 },
 {
 "id": "mg-203",
@@ -3846,7 +4048,8 @@
 21
 ],
 "zhHK": "悠瑪・萊特因專用高機動型高格",
-"zhCN": "悠玛・莱特因专用高机动型勇士"
+"zhCN": "悠玛・莱特因专用高机动型勇士",
+"page": "mg-01_1232"
 },
 {
 "id": "mg-204",
@@ -3867,7 +4070,8 @@
 "sprite": [
 3,
 22
-]
+],
+"page": "mg-01_1248"
 },
 {
 "id": "mg-205",
@@ -3883,7 +4087,8 @@
 "sprite": [
 3,
 23
-]
+],
+"page": "mg-01_1157"
 },
 {
 "id": "mg-206",
@@ -3899,7 +4104,8 @@
 "sprite": [
 3,
 24
-]
+],
+"page": "mg-01_4270"
 },
 {
 "id": "mg-207",
@@ -3918,7 +4124,8 @@
 ],
 "zhHK": "00 高達 七劍/G［透明配色］",
 "zhCN": "00 高达 七剑/G［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1952"
 },
 {
 "id": "mg-208",
@@ -3937,7 +4144,8 @@
 ],
 "zhHK": "正義高達［透明配色］",
 "zhCN": "正义高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1951"
 },
 {
 "id": "mg-209",
@@ -3956,7 +4164,8 @@
 ],
 "zhHK": "新安洲［機械內構透明］",
 "zhCN": "新安洲［机械内构透明］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1931"
 },
 {
 "id": "mg-210",
@@ -3973,7 +4182,8 @@
 3,
 28
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2385244008"
+"twUrl": "https://p-bandai.com/tw/item/A2385244008",
+"page": "mg-item-1000117964"
 },
 {
 "id": "mg-211",
@@ -3993,7 +4203,8 @@
 "zhHK": "正義高達［特殊鍍膜］",
 "zhCN": "正义高达［特殊镀膜］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2388842002"
+"twUrl": "https://p-bandai.com/tw/item/A2388842002",
+"page": "mg-item-1000115863"
 },
 {
 "id": "mg-212",
@@ -4009,7 +4220,8 @@
 "sprite": [
 3,
 30
-]
+],
+"page": "mg-01_1151"
 },
 {
 "id": "mg-213",
@@ -4027,7 +4239,8 @@
 31
 ],
 "zhHK": "迷惘高達 金色機［特殊鍍膜］",
-"zhCN": "异端高达 金色机［特殊镀膜］"
+"zhCN": "异端高达 金色机［特殊镀膜］",
+"page": "mg-01_1948"
 },
 {
 "id": "mg-214",
@@ -4047,7 +4260,8 @@
 "zhHK": "沙漠高達改 EW",
 "zhCN": "沙漠高达改 EW",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2389331009"
+"twUrl": "https://p-bandai.com/tw/item/A2389331009",
+"page": "mg-item-1000116955"
 },
 {
 "id": "mg-215",
@@ -4066,7 +4280,8 @@
 ],
 "zhHK": "布雷尼夫・奧格斯專用渣古II",
 "zhCN": "布雷尼夫・奥格斯专用扎古II",
-"twUrl": "https://p-bandai.com/tw/item/A2388667003"
+"twUrl": "https://p-bandai.com/tw/item/A2388667003",
+"page": "mg-item-1000115815"
 },
 {
 "id": "mg-216",
@@ -4085,7 +4300,8 @@
 ],
 "zhHK": "獨角獸高達［金屬光澤射出成形］",
 "zhCN": "独角兽高达［金属光泽射出成形］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4763"
 },
 {
 "id": "mg-217",
@@ -4102,7 +4318,8 @@
 3,
 35
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2387306003"
+"twUrl": "https://p-bandai.com/tw/item/A2387306003",
+"page": "mg-item-1000115199"
 },
 {
 "id": "mg-218",
@@ -4122,7 +4339,8 @@
 "zhHK": "高達TR-1［海茲爾改］",
 "zhCN": "高达TR-1［海兹尔改］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2375616007"
+"twUrl": "https://p-bandai.com/tw/item/A2375616007",
+"page": "mg-item-1000115790"
 },
 {
 "id": "mg-219",
@@ -4140,7 +4358,8 @@
 37
 ],
 "zhHK": "高機動型渣古「精神感應渣古」（雷霆宙域 Ver.）最終章 Ver.",
-"zhCN": "高机动型扎古「精神感应扎古」（雷霆宙域 Ver.）最终章 Ver."
+"zhCN": "高机动型扎古「精神感应扎古」（雷霆宙域 Ver.）最终章 Ver.",
+"page": "mg-01_1111"
 },
 {
 "id": "mg-220",
@@ -4159,7 +4378,8 @@
 ],
 "zhHK": "重生鳳凰高達［透明配色］",
 "zhCN": "重生凤凰高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4760"
 },
 {
 "id": "mg-221",
@@ -4178,7 +4398,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.3.0［透明配色］",
 "zhCN": "RX-78-2 高达 Ver.3.0［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1921"
 },
 {
 "id": "mg-222",
@@ -4195,7 +4416,8 @@
 3,
 40
 ],
-"zhHK": "多爾基斯 EW［特殊鍍膜］"
+"zhHK": "多爾基斯 EW［特殊鍍膜］",
+"page": "mg-01_1917"
 },
 {
 "id": "mg-223",
@@ -4214,7 +4436,8 @@
 ],
 "zhHK": "自由高達 Ver.2.0［透明配色］",
 "zhCN": "自由高达 Ver.2.0［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1911"
 },
 {
 "id": "mg-224",
@@ -4233,7 +4456,8 @@
 ],
 "zhHK": "全裝甲高達（雷霆宙域版）最終章 Ver.",
 "zhCN": "全装甲高达（雷霆宙域版）最终章 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1112"
 },
 {
 "id": "mg-225",
@@ -4251,7 +4475,8 @@
 43
 ],
 "zhHK": "翔翼型突擊高達 Ver.RM［透明配色］",
-"zhCN": "翔翼型强袭高达 Ver.RM［透明配色］"
+"zhCN": "翔翼型强袭高达 Ver.RM［透明配色］",
+"page": "mg-01_1078"
 },
 {
 "id": "mg-226",
@@ -4270,7 +4495,8 @@
 ],
 "zhHK": "中川雅也專用渣古II",
 "zhCN": "中川雅也专用扎古II",
-"twUrl": "https://p-bandai.com/tw/item/A2388666002"
+"twUrl": "https://p-bandai.com/tw/item/A2388666002",
+"page": "mg-item-1000115034"
 },
 {
 "id": "mg-227",
@@ -4290,7 +4516,8 @@
 "zhHK": "卡斯巴爾專用高達 Ver.3.0",
 "zhCN": "卡斯巴尔专用高达 Ver.3.0",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2387305004"
+"twUrl": "https://p-bandai.com/tw/item/A2387305004",
+"page": "mg-item-1000114962"
 },
 {
 "id": "mg-228",
@@ -4306,7 +4533,8 @@
 "sprite": [
 3,
 46
-]
+],
+"page": "mg-item-1000141524"
 },
 {
 "id": "mg-229",
@@ -4323,7 +4551,8 @@
 3,
 47
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2385245006"
+"twUrl": "https://p-bandai.com/tw/item/A2385245006",
+"page": "mg-item-1000114409"
 },
 {
 "id": "mg-230",
@@ -4341,7 +4570,8 @@
 48
 ],
 "zhHK": "真・松永專用渣古II（特裝型）",
-"zhCN": "真・松永专用扎古II（特装型）"
+"zhCN": "真・松永专用扎古II（特装型）",
+"page": "mg-01_1036"
 },
 {
 "id": "mg-231",
@@ -4365,7 +4595,8 @@
 ],
 "zhHK": "正義高達",
 "zhCN": "正义高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1019"
 },
 {
 "id": "mg-232",
@@ -4385,7 +4616,8 @@
 "zhHK": "天意高達用 龍騎兵展示特效",
 "zhCN": "天意高达用 龙骑兵展示特效",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2375612001"
+"twUrl": "https://p-bandai.com/tw/item/A2375612001",
+"page": "mg-item-1000113716"
 },
 {
 "id": "mg-233",
@@ -4402,7 +4634,8 @@
 3,
 51
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2378347003"
+"twUrl": "https://p-bandai.com/tw/item/A2378347003",
+"page": "mg-item-1000112530"
 },
 {
 "id": "mg-234",
@@ -4421,7 +4654,8 @@
 ],
 "zhHK": "RX-78-02 高達（THE ORIGIN 版）特別 Ver.",
 "zhCN": "RX-78-02 高达（THE ORIGIN 版）特别 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_837"
 },
 {
 "id": "mg-235",
@@ -4440,7 +4674,8 @@
 ],
 "zhHK": "天意高達 G.U.N.D.A.M. 豪華版",
 "zhCN": "天意高达 G.U.N.D.A.M. 豪华版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_838"
 },
 {
 "id": "mg-236",
@@ -4464,7 +4699,8 @@
 ],
 "zhHK": "天意高達",
 "zhCN": "天意高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_829"
 },
 {
 "id": "mg-237",
@@ -4480,7 +4716,8 @@
 "sprite": [
 3,
 55
-]
+],
+"page": "mg-01_839"
 },
 {
 "id": "mg-238",
@@ -4500,7 +4737,8 @@
 ],
 "zhHK": "戲劇性組合 自由高達 Ver.2.0＆煌・大和",
 "zhCN": "戏剧性组合 自由高达 Ver.2.0＆煌・大和",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_813"
 },
 {
 "id": "mg-239",
@@ -4517,7 +4755,8 @@
 "sprite": [
 3,
 57
-]
+],
+"page": "mg-01_783"
 },
 {
 "id": "mg-240",
@@ -4537,7 +4776,8 @@
 "zhHK": "原型老虎",
 "zhCN": "原型老虎",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2358373008"
+"twUrl": "https://p-bandai.com/tw/item/A2358373008",
+"page": "mg-item-1000111152"
 },
 {
 "id": "mg-241",
@@ -4554,7 +4794,8 @@
 3,
 59
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2353221001"
+"twUrl": "https://p-bandai.com/tw/item/A2353221001",
+"page": "mg-item-1000112091"
 },
 {
 "id": "mg-242",
@@ -4573,7 +4814,8 @@
 ],
 "zhHK": "獨角獸高達（紅／綠雙骨架版）鈦金屬配色",
 "zhCN": "独角兽高达（红／绿双骨架版）钛金属配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_776"
 },
 {
 "id": "mg-243",
@@ -4592,7 +4834,8 @@
 ],
 "zhHK": "V2 高達 Ver.Ka 機械內構透明／金色電鍍 Ver.",
 "zhCN": "V2 高达 Ver.Ka 机械内构透明／金色电镀 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4821"
 },
 {
 "id": "mg-244",
@@ -4611,7 +4854,8 @@
 ],
 "zhHK": "羅伯特・吉利安專用渣古II",
 "zhCN": "罗伯特・吉利安专用扎古II",
-"twUrl": "https://p-bandai.com/tw/item/A2362316004"
+"twUrl": "https://p-bandai.com/tw/item/A2362316004",
+"page": "mg-item-1000118902"
 },
 {
 "id": "mg-245",
@@ -4630,7 +4874,8 @@
 ],
 "zhHK": "完美突擊高達 特殊鍍膜 Ver.",
 "zhCN": "完美强袭高达 特殊镀膜 Ver.",
-"twUrl": "https://p-bandai.com/tw/item/A2358374004"
+"twUrl": "https://p-bandai.com/tw/item/A2358374004",
+"page": "mg-item-1000134783"
 },
 {
 "id": "mg-246",
@@ -4649,7 +4894,8 @@
 ],
 "zhHK": "重武裝高達改 EW",
 "zhCN": "重武装高达改 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4037"
 },
 {
 "id": "mg-247",
@@ -4668,7 +4914,8 @@
 ],
 "zhHK": "脈衝高達 Blanche",
 "zhCN": "脉冲高达 Blanche",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4036"
 },
 {
 "id": "mg-248",
@@ -4684,7 +4931,8 @@
 "sprite": [
 4,
 6
-]
+],
+"page": "mg-01_4023"
 },
 {
 "id": "mg-249",
@@ -4701,7 +4949,8 @@
 4,
 7
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2346193006"
+"twUrl": "https://p-bandai.com/tw/item/A2346193006",
+"page": "mg-item-1000105596"
 },
 {
 "id": "mg-250",
@@ -4717,7 +4966,8 @@
 "sprite": [
 4,
 8
-]
+],
+"page": "mg-01_4017"
 },
 {
 "id": "mg-251",
@@ -4733,7 +4983,8 @@
 "sprite": [
 4,
 9
-]
+],
+"page": "mg-01_4016"
 },
 {
 "id": "mg-252",
@@ -4752,7 +5003,8 @@
 ],
 "zhHK": "艾瑞克・曼斯菲爾德專用渣古II",
 "zhCN": "艾瑞克・曼斯菲尔德专用扎古II",
-"twUrl": "https://p-bandai.com/tw/item/A2304805004"
+"twUrl": "https://p-bandai.com/tw/item/A2304805004",
+"page": "mg-item-1000118895"
 },
 {
 "id": "mg-253",
@@ -4771,7 +5023,8 @@
 ],
 "zhHK": "自由高達 Ver.2.0 全砲火展開模式 特殊鍍膜 Ver.",
 "zhCN": "自由高达 Ver.2.0 全炮火展开模式 特殊镀膜 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4010"
 },
 {
 "id": "mg-254",
@@ -4791,7 +5044,8 @@
 "zhHK": "自由高達 Ver.2.0 用 擴充特效組",
 "zhCN": "自由高达 Ver.2.0 用 扩充特效组",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2340856005"
+"twUrl": "https://p-bandai.com/tw/item/A2340856005",
+"page": "mg-item-1000104287"
 },
 {
 "id": "mg-255",
@@ -4817,7 +5071,8 @@
 ],
 "zhHK": "自由高達 Ver.2.0",
 "zhCN": "自由高达 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_542"
 },
 {
 "id": "mg-256",
@@ -4836,7 +5091,8 @@
 ],
 "zhHK": "星製作突擊高達（RG 系統 Ver.）",
 "zhCN": "星制作强袭高达（RG 系统 Ver.）",
-"twUrl": "https://p-bandai.com/tw/item/A2342142004"
+"twUrl": "https://p-bandai.com/tw/item/A2342142004",
+"page": "mg-item-1000106283"
 },
 {
 "id": "mg-257",
@@ -4856,7 +5112,8 @@
 "zhHK": "驚異能天使高達",
 "zhCN": "惊异能天使高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2313217006"
+"twUrl": "https://p-bandai.com/tw/item/A2313217006",
+"page": "mg-item-1000106282"
 },
 {
 "id": "mg-258",
@@ -4872,7 +5129,8 @@
 "sprite": [
 4,
 16
-]
+],
+"page": "mg-01_3991"
 },
 {
 "id": "mg-259",
@@ -4891,7 +5149,8 @@
 ],
 "zhHK": "RX-78-02 高達（THE ORIGIN 版）",
 "zhCN": "RX-78-02 高达（THE ORIGIN 版）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_435"
 },
 {
 "id": "mg-260",
@@ -4907,7 +5166,8 @@
 "sprite": [
 4,
 18
-]
+],
+"page": "mg-01_3990"
 },
 {
 "id": "mg-261",
@@ -4927,7 +5187,8 @@
 "zhHK": "重生鳳凰高達 Alba",
 "zhCN": "重生凤凰高达 Alba",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2313216004"
+"twUrl": "https://p-bandai.com/tw/item/A2313216004",
+"page": "mg-item-1000098218"
 },
 {
 "id": "mg-262",
@@ -4946,7 +5207,8 @@
 ],
 "zhHK": "雙頭龍高達 EW",
 "zhCN": "双头龙高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3984"
 },
 {
 "id": "mg-263",
@@ -4965,7 +5227,8 @@
 ],
 "zhHK": "重型高達",
 "zhCN": "重型高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3982"
 },
 {
 "id": "mg-264",
@@ -4985,7 +5248,8 @@
 ],
 "zhHK": "驚異紅武士高達",
 "zhCN": "惊异红武士高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_395"
 },
 {
 "id": "mg-265",
@@ -5002,7 +5266,8 @@
 4,
 23
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2301237008"
+"twUrl": "https://p-bandai.com/tw/item/A2301237008",
+"page": "mg-item-1000097997"
 },
 {
 "id": "mg-266",
@@ -5020,7 +5285,8 @@
 24
 ],
 "zhHK": "迷惘高達 紅色機 電鍍骨架／彩色透明",
-"zhCN": "异端高达 红色机 电镀骨架／彩色透明"
+"zhCN": "异端高达 红色机 电镀骨架／彩色透明",
+"page": "mg-01_4968"
 },
 {
 "id": "mg-267",
@@ -5037,7 +5303,8 @@
 4,
 25
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2301236006"
+"twUrl": "https://p-bandai.com/tw/item/A2301236006",
+"page": "mg-item-1000143071"
 },
 {
 "id": "mg-268",
@@ -5056,7 +5323,8 @@
 ],
 "zhHK": "∀高達用 擴充特效組件「月光蝶」",
 "zhCN": "∀高达用 扩充特效组件「月光蝶」",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3973"
 },
 {
 "id": "mg-269",
@@ -5076,7 +5344,8 @@
 "zhHK": "∀高達（月光蝶 Ver.）",
 "zhCN": "∀高达（月光蝶 Ver.）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2302840006"
+"twUrl": "https://p-bandai.com/tw/item/A2302840006",
+"page": "mg-item-1000099631"
 },
 {
 "id": "mg-270",
@@ -5094,7 +5363,8 @@
 28
 ],
 "zhHK": "沙煞比 Ver.Ka＆RE/100 夜鶯用 擴充感應砲特效組",
-"zhCN": "沙扎比 Ver.Ka＆RE/100 夜莺用 扩充感应炮特效组"
+"zhCN": "沙扎比 Ver.Ka＆RE/100 夜莺用 扩充感应炮特效组",
+"page": "mg-01_3971"
 },
 {
 "id": "mg-271",
@@ -5111,7 +5381,8 @@
 4,
 29
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2297451010"
+"twUrl": "https://p-bandai.com/tw/item/A2297451010",
+"page": "mg-item-1000112040"
 },
 {
 "id": "mg-272",
@@ -5130,7 +5401,8 @@
 ],
 "zhHK": "重生鳳凰高達",
 "zhCN": "重生凤凰高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_356"
 },
 {
 "id": "mg-273",
@@ -5149,7 +5421,8 @@
 ],
 "zhHK": "蓋比・哈薩德專用渣古II",
 "zhCN": "盖比・哈萨德专用扎古II",
-"twUrl": "https://p-bandai.com/tw/item/A2301234005"
+"twUrl": "https://p-bandai.com/tw/item/A2301234005",
+"page": "mg-item-1000118901"
 },
 {
 "id": "mg-274",
@@ -5168,7 +5441,8 @@
 ],
 "zhHK": "Z高達3號機 P2 型 紅色Z",
 "zhCN": "Z高达3号机 P2 型 红色Z",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3960"
 },
 {
 "id": "mg-275",
@@ -5188,7 +5462,8 @@
 "sprite": [
 4,
 33
-]
+],
+"page": "mg-01_338"
 },
 {
 "id": "mg-276",
@@ -5205,7 +5480,8 @@
 4,
 34
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2283890007"
+"twUrl": "https://p-bandai.com/tw/item/A2283890007",
+"page": "mg-item-1000107059"
 },
 {
 "id": "mg-277",
@@ -5228,7 +5504,8 @@
 ],
 "zhHK": "高達DX",
 "zhCN": "高达DX",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_298"
 },
 {
 "id": "mg-278",
@@ -5248,7 +5525,8 @@
 "zhHK": "德茲爾・薩比專用里克・大魔",
 "zhCN": "德兹尔・萨比专用里克・大魔",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2280035005"
+"twUrl": "https://p-bandai.com/tw/item/A2280035005",
+"page": "mg-item-1000146547"
 },
 {
 "id": "mg-279",
@@ -5267,7 +5545,8 @@
 ],
 "zhHK": "能天使高達 暗物質",
 "zhCN": "能天使高达 暗物质",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_276"
 },
 {
 "id": "mg-280",
@@ -5286,7 +5565,8 @@
 ],
 "zhHK": "Z高達3號機 B 型 灰色Z",
 "zhCN": "Z高达3号机 B 型 灰色Z",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2914"
 },
 {
 "id": "mg-281",
@@ -5304,7 +5584,8 @@
 39
 ],
 "zhHK": "多爾基斯III",
-"twUrl": "https://p-bandai.com/tw/item/A2277365011"
+"twUrl": "https://p-bandai.com/tw/item/A2277365011",
+"page": "mg-item-1000148245"
 },
 {
 "id": "mg-282",
@@ -5323,7 +5604,8 @@
 ],
 "nextReprint": "2027-05",
 "zhHK": "卡爾馬・薩比專用渣古II",
-"zhCN": "卡尔马・萨比专用扎古II"
+"zhCN": "卡尔马・萨比专用扎古II",
+"page": "mg-01_2918"
 },
 {
 "id": "mg-283",
@@ -5342,7 +5624,8 @@
 41
 ],
 "zhHK": "迷惘高達 藍色機D",
-"zhCN": "异端高达 蓝色机D"
+"zhCN": "异端高达 蓝色机D",
+"page": "mg-01_226"
 },
 {
 "id": "mg-284",
@@ -5361,7 +5644,8 @@
 ],
 "zhHK": "迷惘高達 藍色機D 用 龍騎兵展示底座",
 "zhCN": "异端高达 蓝色机D 用 龙骑兵展示底座",
-"twUrl": "https://p-bandai.com/tw/item/A2279792003"
+"twUrl": "https://p-bandai.com/tw/item/A2279792003",
+"page": "mg-item-1000110058"
 },
 {
 "id": "mg-285",
@@ -5381,7 +5665,8 @@
 "zhHK": "Hi-ν高達 Ver.Ka 用 HWS 擴充組",
 "zhCN": "Hi-ν高达 Ver.Ka 用 HWS 扩充组",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2267183011"
+"twUrl": "https://p-bandai.com/tw/item/A2267183011",
+"page": "mg-item-1000131570"
 },
 {
 "id": "mg-286",
@@ -5401,7 +5686,8 @@
 "zhHK": "00 高達 七劍/G Inspection",
 "zhCN": "00 高达 七剑/G Inspection",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2272560001"
+"twUrl": "https://p-bandai.com/tw/item/A2272560001",
+"page": "mg-item-1000090185"
 },
 {
 "id": "mg-287",
@@ -5421,7 +5707,8 @@
 "nextReprint": "2027-04",
 "zhHK": "馬・貝克專用老虎",
 "zhCN": "马・贝克专用老虎",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2917"
 },
 {
 "id": "mg-288",
@@ -5440,7 +5727,8 @@
 ],
 "zhHK": "S 高達 推進器裝備型",
 "zhCN": "S 高达 推进器装备型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3934"
 },
 {
 "id": "mg-289",
@@ -5459,7 +5747,8 @@
 ],
 "zhHK": "全裝甲型獨角獸高達（紅色 Ver.）",
 "zhCN": "全装甲型独角兽高达（红色 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3933"
 },
 {
 "id": "mg-290",
@@ -5477,7 +5766,8 @@
 48
 ],
 "zhHK": "馬沙專用渣古 Ver.2.0 機械內構透明",
-"zhCN": "夏亚专用扎古 Ver.2.0 机械内构透明"
+"zhCN": "夏亚专用扎古 Ver.2.0 机械内构透明",
+"page": "mg-01_4962"
 },
 {
 "id": "mg-291",
@@ -5496,7 +5786,8 @@
 ],
 "zhHK": "高達 Ver.3.0 機械內構透明",
 "zhCN": "高达 Ver.3.0 机械内构透明",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4960"
 },
 {
 "id": "mg-292",
@@ -5514,7 +5805,8 @@
 50
 ],
 "zhHK": "高格加農（MSV 配色）",
-"zhCN": "勇士加农（MSV 配色）"
+"zhCN": "勇士加农（MSV 配色）",
+"page": "mg-01_3928"
 },
 {
 "id": "mg-293",
@@ -5534,7 +5826,8 @@
 "sprite": [
 4,
 51
-]
+],
+"page": "mg-01_120"
 },
 {
 "id": "mg-294",
@@ -5553,7 +5846,8 @@
 ],
 "zhHK": "德茲爾・薩比專用渣古II",
 "zhCN": "德兹尔・萨比专用扎古II",
-"twUrl": "https://p-bandai.com/tw/item/A2248990007"
+"twUrl": "https://p-bandai.com/tw/item/A2248990007",
+"page": "mg-item-1000144308"
 },
 {
 "id": "mg-295",
@@ -5573,7 +5867,8 @@
 "zhHK": "獨角獸高達2號機 報喪女妖 命運女神型",
 "zhCN": "独角兽高达2号机 报丧女妖 命运女神型",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2250299007"
+"twUrl": "https://p-bandai.com/tw/item/A2250299007",
+"page": "mg-item-1000119301"
 },
 {
 "id": "mg-296",
@@ -5593,7 +5888,8 @@
 "zhHK": "全裝甲高達（藍色 Ver.）",
 "zhCN": "全装甲高达（蓝色 Ver.）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2255541004"
+"twUrl": "https://p-bandai.com/tw/item/A2255541004",
+"page": "mg-item-1000139216"
 },
 {
 "id": "mg-297",
@@ -5613,7 +5909,8 @@
 "zhHK": "原型高達",
 "zhCN": "原型高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2248992005"
+"twUrl": "https://p-bandai.com/tw/item/A2248992005",
+"page": "mg-item-1000114755"
 },
 {
 "id": "mg-298",
@@ -5629,7 +5926,8 @@
 "sprite": [
 4,
 56
-]
+],
+"page": "mg-01_68"
 },
 {
 "id": "mg-299",
@@ -5648,7 +5946,8 @@
 ],
 "zhHK": "製作高達Mk-II",
 "zhCN": "制作高达Mk-II",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_65"
 },
 {
 "id": "mg-300",
@@ -5664,7 +5963,8 @@
 "sprite": [
 4,
 58
-]
+],
+"page": "mg-01_55"
 },
 {
 "id": "mg-301",
@@ -5683,7 +5983,8 @@
 ],
 "zhHK": "獨角獸高達3號機 鳳凰",
 "zhCN": "独角兽高达3号机 凤凰",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_50"
 },
 {
 "id": "mg-302",
@@ -5703,7 +6004,8 @@
 "zhHK": "能天使高達 修補版II",
 "zhCN": "能天使高达 修补版II",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2242280007"
+"twUrl": "https://p-bandai.com/tw/item/A2242280007",
+"page": "mg-item-1000120861"
 },
 {
 "id": "mg-303",
@@ -5722,7 +6024,8 @@
 ],
 "zhHK": "命運型脈衝高達R（再生）",
 "zhCN": "命运型脉冲高达R（再生）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3907"
 },
 {
 "id": "mg-304",
@@ -5740,7 +6043,8 @@
 2
 ],
 "zhHK": "製作突擊高達 全配備",
-"zhCN": "制作强袭高达 全配备"
+"zhCN": "制作强袭高达 全配备",
+"page": "mg-01_44"
 },
 {
 "id": "mg-305",
@@ -5763,7 +6067,8 @@
 ],
 "zhHK": "高達X",
 "zhCN": "高达X",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_33"
 },
 {
 "id": "mg-306",
@@ -5782,7 +6087,8 @@
 ],
 "zhHK": "迷惘高達 紅色機",
 "zhCN": "异端高达 红色机",
-"twUrl": "https://p-bandai.com/tw/item/A2242118012"
+"twUrl": "https://p-bandai.com/tw/item/A2242118012",
+"page": "mg-item-1000122615"
 },
 {
 "id": "mg-307",
@@ -5800,7 +6106,8 @@
 5
 ],
 "zhHK": "迷惘高達 漆黑",
-"zhCN": "异端高达 漆黑"
+"zhCN": "异端高达 漆黑",
+"page": "mg-01_3898"
 },
 {
 "id": "mg-308",
@@ -5819,7 +6126,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.3.0 GFT 規格",
 "zhCN": "RX-78-2 高达 Ver.3.0 GFT 规格",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4778"
 },
 {
 "id": "mg-309",
@@ -5838,7 +6146,8 @@
 ],
 "zhHK": "全裝甲型獨角獸高達 機械內構透明 Ver.",
 "zhCN": "全装甲型独角兽高达 机械内构透明 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4811"
 },
 {
 "id": "mg-310",
@@ -5857,7 +6166,8 @@
 ],
 "zhHK": "魔蟹（UC 配色 Ver.）",
 "zhCN": "魔蟹（UC 配色 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3895"
 },
 {
 "id": "mg-311",
@@ -5875,7 +6185,8 @@
 9
 ],
 "zhHK": "渣古加農（UC 配色 Ver.）",
-"zhCN": "扎古加农（UC 配色 Ver.）"
+"zhCN": "扎古加农（UC 配色 Ver.）",
+"page": "mg-01_3894"
 },
 {
 "id": "mg-312",
@@ -5895,7 +6206,8 @@
 ],
 "zhHK": "飛翼高達 原型零式 EW",
 "zhCN": "飞翼高达 原型零式 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5882"
 },
 {
 "id": "mg-313",
@@ -5911,7 +6223,8 @@
 "sprite": [
 5,
 11
-]
+],
+"page": "mg-01_3886"
 },
 {
 "id": "mg-314",
@@ -5931,7 +6244,8 @@
 12
 ],
 "zhHK": "嫣紅突擊高達 大鷲裝備 Ver.RM",
-"zhCN": "嫣红强袭高达 大鹫装备 Ver.RM"
+"zhCN": "嫣红强袭高达 大鹫装备 Ver.RM",
+"page": "mg-01_5869"
 },
 {
 "id": "mg-315",
@@ -5950,7 +6264,8 @@
 ],
 "zhHK": "高達AGE-1 2號機",
 "zhCN": "高达AGE-1 2号机",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3881"
 },
 {
 "id": "mg-316",
@@ -5969,7 +6284,8 @@
 ],
 "zhHK": "高達AGE-2 普通型 特務隊規格",
 "zhCN": "高达AGE-2 普通型 特务队规格",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3879"
 },
 {
 "id": "mg-317",
@@ -5989,7 +6305,8 @@
 "zhHK": "RX-78-2 高達 Ver.3.0 用 擴充組",
 "zhCN": "RX-78-2 高达 Ver.3.0 用 扩充组",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2228614007"
+"twUrl": "https://p-bandai.com/tw/item/A2228614007",
+"page": "mg-item-1000083537"
 },
 {
 "id": "mg-318",
@@ -6007,7 +6324,8 @@
 16
 ],
 "zhHK": "阿納貝爾・嘉托專用渣古II Ver.2.0",
-"zhCN": "阿纳贝尔・嘉托专用扎古II Ver.2.0"
+"zhCN": "阿纳贝尔・嘉托专用扎古II Ver.2.0",
+"page": "mg-01_3876"
 },
 {
 "id": "mg-319",
@@ -6029,7 +6347,8 @@
 "sprite": [
 5,
 17
-]
+],
+"page": "mg-01_5837"
 },
 {
 "id": "mg-320",
@@ -6045,7 +6364,8 @@
 "sprite": [
 5,
 18
-]
+],
+"page": "mg-01_3875"
 },
 {
 "id": "mg-321",
@@ -6064,7 +6384,8 @@
 ],
 "zhHK": "高達AGE-2 雙管型",
 "zhCN": "高达AGE-2 双管型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5821"
 },
 {
 "id": "mg-322",
@@ -6082,7 +6403,8 @@
 20
 ],
 "zhHK": "強尼・萊汀專用渣古II（MS-06S）",
-"zhCN": "强尼・莱汀专用扎古II（MS-06S）"
+"zhCN": "强尼・莱汀专用扎古II（MS-06S）",
+"page": "mg-01_3869"
 },
 {
 "id": "mg-323",
@@ -6098,7 +6420,8 @@
 "sprite": [
 5,
 21
-]
+],
+"page": "mg-01_5797"
 },
 {
 "id": "mg-324",
@@ -6116,7 +6439,8 @@
 22
 ],
 "zhHK": "悠瑪・萊特因專用渣古II",
-"zhCN": "悠玛・莱特因专用扎古II"
+"zhCN": "悠玛・莱特因专用扎古II",
+"page": "mg-01_3868"
 },
 {
 "id": "mg-325",
@@ -6137,7 +6461,8 @@
 "sprite": [
 5,
 23
-]
+],
+"page": "mg-01_5786"
 },
 {
 "id": "mg-326",
@@ -6156,7 +6481,8 @@
 ],
 "zhHK": "高達 Ver.2.0 寫實配色 大河原展 Ver.",
 "zhCN": "高达 Ver.2.0 写实配色 大河原展 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4953"
 },
 {
 "id": "mg-327",
@@ -6174,7 +6500,8 @@
 25
 ],
 "zhHK": "多爾基斯II",
-"twUrl": "https://p-bandai.com/tw/item/A2193537017"
+"twUrl": "https://p-bandai.com/tw/item/A2193537017",
+"page": "mg-item-1000161109"
 },
 {
 "id": "mg-328",
@@ -6196,7 +6523,8 @@
 5,
 26
 ],
-"zhHK": "多爾基斯 EW"
+"zhHK": "多爾基斯 EW",
+"page": "mg-01_5774"
 },
 {
 "id": "mg-329",
@@ -6213,7 +6541,8 @@
 5,
 27
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2203074009"
+"twUrl": "https://p-bandai.com/tw/item/A2203074009",
+"page": "mg-item-1000128399"
 },
 {
 "id": "mg-330",
@@ -6232,7 +6561,8 @@
 ],
 "zhHK": "獨角獸高達2號機 報喪女妖 鈦金屬配色 Ver.",
 "zhCN": "独角兽高达2号机 报丧女妖 钛金属配色 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1799"
 },
 {
 "id": "mg-331",
@@ -6257,7 +6587,8 @@
 "nextReprintNote": "另公布 2027 年 7 月再版",
 "zhHK": "高達AGE-2 黑獵犬型",
 "zhCN": "高达AGE-2 黑猎犬型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1797"
 },
 {
 "id": "mg-332",
@@ -6277,7 +6608,8 @@
 ],
 "zhHK": "神盾高達",
 "zhCN": "神盾高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1796"
 },
 {
 "id": "mg-333",
@@ -6296,7 +6628,8 @@
 ],
 "zhHK": "暴風高達",
 "zhCN": "暴风高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1794"
 },
 {
 "id": "mg-334",
@@ -6315,7 +6648,8 @@
 ],
 "zhHK": "黑色三連星渣古 Ver.2.0（MS-06S）",
 "zhCN": "黑色三连星扎古 Ver.2.0（MS-06S）",
-"twUrl": "https://p-bandai.com/tw/item/A2189992006"
+"twUrl": "https://p-bandai.com/tw/item/A2189992006",
+"page": "mg-item-1000094634"
 },
 {
 "id": "mg-335",
@@ -6334,7 +6668,8 @@
 ],
 "zhHK": "迅雷高達 幻象粒子（透明 Ver.）",
 "zhCN": "迅雷高达 幻象粒子（透明 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4890"
 },
 {
 "id": "mg-336",
@@ -6358,7 +6693,8 @@
 "nextReprint": "2027-07",
 "zhHK": "高達AGE-2 普通型",
 "zhCN": "高达AGE-2 普通型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2280"
 },
 {
 "id": "mg-337",
@@ -6377,7 +6713,8 @@
 ],
 "zhHK": "迅雷高達",
 "zhCN": "迅雷高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1792"
 },
 {
 "id": "mg-338",
@@ -6394,7 +6731,8 @@
 5,
 36
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2179030009"
+"twUrl": "https://p-bandai.com/tw/item/A2179030009",
+"page": "mg-item-1000112019"
 },
 {
 "id": "mg-339",
@@ -6412,7 +6750,8 @@
 37
 ],
 "zhHK": "馬沙專用渣古II Ver.2.0 寫實配色",
-"zhCN": "夏亚专用扎古II Ver.2.0 写实配色"
+"zhCN": "夏亚专用扎古II Ver.2.0 写实配色",
+"page": "mg-item-1000015615"
 },
 {
 "id": "mg-340",
@@ -6431,7 +6770,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.2.0 寫實配色",
 "zhCN": "RX-78-2 高达 Ver.2.0 写实配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-item-1000015614"
 },
 {
 "id": "mg-341",
@@ -6451,7 +6791,8 @@
 "sprite": [
 5,
 39
-]
+],
+"page": "mg-01_1791"
 },
 {
 "id": "mg-342",
@@ -6471,7 +6812,8 @@
 "nextReprint": "2027-07",
 "zhHK": "高達AGE-1 麻雀型",
 "zhCN": "高达AGE-1 麻雀型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3596"
 },
 {
 "id": "mg-343",
@@ -6487,7 +6829,8 @@
 "sprite": [
 5,
 41
-]
+],
+"page": "mg-01_3824"
 },
 {
 "id": "mg-344",
@@ -6512,7 +6855,8 @@
 ],
 "zhHK": "獨角獸高達2號機 報喪女妖",
 "zhCN": "独角兽高达2号机 报丧女妖",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5746"
 },
 {
 "id": "mg-345",
@@ -6536,7 +6880,8 @@
 "nextReprint": "2027-07",
 "zhHK": "高達AGE-1 泰坦型",
 "zhCN": "高达AGE-1 泰坦型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3592"
 },
 {
 "id": "mg-346",
@@ -6559,7 +6904,8 @@
 ],
 "zhHK": "高達AGE-1 普通型",
 "zhCN": "高达AGE-1 普通型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3591"
 },
 {
 "id": "mg-347",
@@ -6582,7 +6928,8 @@
 ],
 "zhHK": "決鬥高達 突擊護甲",
 "zhCN": "决斗高达 突击护甲",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1789"
 },
 {
 "id": "mg-348",
@@ -6606,7 +6953,8 @@
 ],
 "zhHK": "重武裝高達 EW",
 "zhCN": "重武装高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1788"
 },
 {
 "id": "mg-349",
@@ -6626,7 +6974,8 @@
 "zhHK": "武者高達Mk-II 德川家康 Ver.",
 "zhCN": "武者高达Mk-II 德川家康 Ver.",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2114436005"
+"twUrl": "https://p-bandai.com/tw/item/A2114436005",
+"page": "mg-item-1000006380"
 },
 {
 "id": "mg-350",
@@ -6650,7 +6999,8 @@
 ],
 "zhHK": "沙漠高達 EW",
 "zhCN": "沙漠高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1786"
 },
 {
 "id": "mg-351",
@@ -6666,7 +7016,8 @@
 "sprite": [
 5,
 49
-]
+],
+"page": "mg-01_4409"
 },
 {
 "id": "mg-352",
@@ -6687,7 +7038,8 @@
 "sprite": [
 5,
 50
-]
+],
+"page": "mg-01_5713"
 },
 {
 "id": "mg-353",
@@ -6713,7 +7065,8 @@
 ],
 "zhHK": "次代高達 EW",
 "zhCN": "次代高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1779"
 },
 {
 "id": "mg-354",
@@ -6733,7 +7086,8 @@
 "sprite": [
 5,
 52
-]
+],
+"page": "mg-item-1000141550"
 },
 {
 "id": "mg-355",
@@ -6753,7 +7107,8 @@
 ],
 "zhHK": "地獄死神高達 EW",
 "zhCN": "地狱死神高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1775"
 },
 {
 "id": "mg-356",
@@ -6775,7 +7130,8 @@
 "sprite": [
 5,
 54
-]
+],
+"page": "mg-01_5687"
 },
 {
 "id": "mg-357",
@@ -6796,7 +7152,8 @@
 "sprite": [
 5,
 55
-]
+],
+"page": "mg-01_985"
 },
 {
 "id": "mg-358",
@@ -6816,7 +7173,8 @@
 "sprite": [
 5,
 56
-]
+],
+"page": "mg-01_5677"
 },
 {
 "id": "mg-359",
@@ -6844,7 +7202,8 @@
 ],
 "zhHK": "死神高達 EW",
 "zhCN": "死神高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1765"
 },
 {
 "id": "mg-360",
@@ -6863,7 +7222,8 @@
 ],
 "zhHK": "Z高達 Ver.2.0 Extra Finish Ver.",
 "zhCN": "Z高达 Ver.2.0 Extra Finish Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4884"
 },
 {
 "id": "mg-361",
@@ -6881,7 +7241,8 @@
 59
 ],
 "zhHK": "馬沙專用渣古 Ver.2.0 透明配色",
-"zhCN": "夏亚专用扎古 Ver.2.0 透明配色"
+"zhCN": "夏亚专用扎古 Ver.2.0 透明配色",
+"page": "mg-01_4807"
 },
 {
 "id": "mg-362",
@@ -6900,7 +7261,8 @@
 ],
 "zhHK": "海涅專用命運高達",
 "zhCN": "海涅专用命运高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4806"
 },
 {
 "id": "mg-363",
@@ -6921,7 +7283,8 @@
 "sprite": [
 6,
 1
-]
+],
+"page": "mg-01_1463"
 },
 {
 "id": "mg-364",
@@ -6940,7 +7303,8 @@
 ],
 "zhHK": "能天使高達 點火模式",
 "zhCN": "能天使高达 点火模式",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2679"
 },
 {
 "id": "mg-365",
@@ -6959,7 +7323,8 @@
 ],
 "zhHK": "全裝甲高達",
 "zhCN": "全装甲高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1761"
 },
 {
 "id": "mg-366",
@@ -6982,7 +7347,8 @@
 ],
 "zhHK": "武者高達Mk-II",
 "zhCN": "武者高达Mk-II",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1753"
 },
 {
 "id": "mg-367",
@@ -7006,7 +7372,8 @@
 ],
 "zhHK": "獨角獸高達",
 "zhCN": "独角兽高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5671"
 },
 {
 "id": "mg-368",
@@ -7025,7 +7392,8 @@
 ],
 "zhHK": "獨角獸高達 HD 配色＋MS CAGE",
 "zhCN": "独角兽高达 HD 配色＋MS CAGE",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5670"
 },
 {
 "id": "mg-369",
@@ -7049,7 +7417,8 @@
 7
 ],
 "zhHK": "迷惘高達 紅色機改",
-"zhCN": "异端高达 红色机改"
+"zhCN": "异端高达 红色机改",
+"page": "mg-01_1744"
 },
 {
 "id": "mg-370",
@@ -7068,7 +7437,8 @@
 ],
 "zhHK": "能天使高達（TRANS-AM 模式）亮面成型 Ver.",
 "zhCN": "能天使高达（TRANS-AM 模式）亮面成型 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_984"
 },
 {
 "id": "mg-371",
@@ -7088,7 +7458,8 @@
 "sprite": [
 6,
 9
-]
+],
+"page": "mg-01_983"
 },
 {
 "id": "mg-372",
@@ -7102,7 +7473,8 @@
 "kind": "variant",
 "url": "https://bandai-hobby.net/item/01_4949/",
 "zhHK": "渣古II Ver.2.0 阿・巴瓦・庫防衛部隊機",
-"zhCN": "扎古II Ver.2.0 阿・巴瓦・库防卫部队机"
+"zhCN": "扎古II Ver.2.0 阿・巴瓦・库防卫部队机",
+"page": "mg-01_4949"
 },
 {
 "id": "mg-373",
@@ -7121,7 +7493,8 @@
 ],
 "zhHK": "G-3 高達 Ver.2.0",
 "zhCN": "G-3 高达 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1735"
 },
 {
 "id": "mg-374",
@@ -7140,7 +7513,8 @@
 ],
 "zhHK": "卡碧尼Mk-II（愛普・普露專用機）",
 "zhCN": "卡碧尼Mk-II（爱普・普露专用机）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1723"
 },
 {
 "id": "mg-375",
@@ -7158,7 +7532,8 @@
 12
 ],
 "zhHK": "迷惘高達 藍色機 第二型改",
-"zhCN": "异端高达 蓝色机 第二型改"
+"zhCN": "异端高达 蓝色机 第二型改",
+"page": "mg-01_1720"
 },
 {
 "id": "mg-376",
@@ -7174,7 +7549,8 @@
 "sprite": [
 6,
 13
-]
+],
+"page": "mg-01_1718"
 },
 {
 "id": "mg-377",
@@ -7193,7 +7569,8 @@
 ],
 "zhHK": "脈衝高達（全彩電鍍版）",
 "zhCN": "脉冲高达（全彩电镀版）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4882"
 },
 {
 "id": "mg-378",
@@ -7211,7 +7588,8 @@
 15
 ],
 "zhHK": "C3 量產型渣古 Ver.2.0（Extra Finish 版）",
-"zhCN": "C3 量产型扎古 Ver.2.0（Extra Finish 版）"
+"zhCN": "C3 量产型扎古 Ver.2.0（Extra Finish 版）",
+"page": "mg-01_4878"
 },
 {
 "id": "mg-379",
@@ -7229,7 +7607,8 @@
 16
 ],
 "zhHK": "馬沙專用渣古 Ver.2.0 Extra Finish 版",
-"zhCN": "夏亚专用扎古 Ver.2.0 Extra Finish 版"
+"zhCN": "夏亚专用扎古 Ver.2.0 Extra Finish 版",
+"page": "mg-01_4802"
 },
 {
 "id": "mg-380",
@@ -7248,7 +7627,8 @@
 ],
 "zhHK": "渣古II（重力戰線意象配色 Ver.）",
 "zhCN": "扎古II（重力战线意象配色 Ver.）",
-"twUrl": "https://p-bandai.com/tw/item/A2072273001"
+"twUrl": "https://p-bandai.com/tw/item/A2072273001",
+"page": "mg-item-1000114335"
 },
 {
 "id": "mg-381",
@@ -7268,7 +7648,8 @@
 "zhHK": "大魔（重力戰線意象配色 Ver.）",
 "zhCN": "大魔（重力战线意象配色 Ver.）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2072272001"
+"twUrl": "https://p-bandai.com/tw/item/A2072272001",
+"page": "mg-item-1000116243"
 },
 {
 "id": "mg-382",
@@ -7288,7 +7669,8 @@
 "zhHK": "老虎特裝型（重力戰線意象配色 Ver.）",
 "zhCN": "老虎特装型（重力战线意象配色 Ver.）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2072271001"
+"twUrl": "https://p-bandai.com/tw/item/A2072271001",
+"page": "mg-item-1000114334"
 },
 {
 "id": "mg-383",
@@ -7313,7 +7695,8 @@
 ],
 "zhHK": "能天使高達",
 "zhCN": "能天使高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_981"
 },
 {
 "id": "mg-384",
@@ -7331,7 +7714,8 @@
 21
 ],
 "zhHK": "渣古 Ver.2.0「白色食人魔」",
-"zhCN": "扎古 Ver.2.0「白色食人魔」"
+"zhCN": "扎古 Ver.2.0「白色食人魔」",
+"page": "mg-01_1706"
 },
 {
 "id": "mg-385",
@@ -7347,7 +7731,8 @@
 "sprite": [
 6,
 22
-]
+],
+"page": "mg-01_1705"
 },
 {
 "id": "mg-386",
@@ -7374,7 +7759,8 @@
 ],
 "zhHK": "老虎 Ver.2.0",
 "zhCN": "老虎 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1701"
 },
 {
 "id": "mg-387",
@@ -7398,7 +7784,8 @@
 ],
 "zhHK": "巨劍型脈衝高達",
 "zhCN": "巨剑型脉冲高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1698"
 },
 {
 "id": "mg-388",
@@ -7417,7 +7804,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.2.0 透明配色",
 "zhCN": "RX-78-2 高达 Ver.2.0 透明配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4863"
 },
 {
 "id": "mg-389",
@@ -7436,7 +7824,8 @@
 ],
 "zhHK": "命運高達 透明配色",
 "zhCN": "命运高达 透明配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4862"
 },
 {
 "id": "mg-390",
@@ -7452,7 +7841,8 @@
 "sprite": [
 6,
 27
-]
+],
+"page": "mg-01_1695"
 },
 {
 "id": "mg-391",
@@ -7469,7 +7859,8 @@
 "sprite": [
 6,
 28
-]
+],
+"page": "mg-01_1694"
 },
 {
 "id": "mg-392",
@@ -7488,7 +7879,8 @@
 ],
 "zhHK": "G 戰機（高達 Ver.2.0 用 V 作戰模型）",
 "zhCN": "G 战机（高达 Ver.2.0 用 V 作战模型）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1692"
 },
 {
 "id": "mg-393",
@@ -7506,7 +7898,8 @@
 30
 ],
 "zhHK": "真・松永專用渣古 Ver.2.0",
-"zhCN": "真・松永专用扎古 Ver.2.0"
+"zhCN": "真・松永专用扎古 Ver.2.0",
+"page": "mg-01_1456"
 },
 {
 "id": "mg-394",
@@ -7531,7 +7924,8 @@
 ],
 "zhHK": "無限正義高達",
 "zhCN": "无限正义高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1688"
 },
 {
 "id": "mg-395",
@@ -7549,7 +7943,8 @@
 32
 ],
 "zhHK": "強尼・萊汀專用渣古 Ver.2.0",
-"zhCN": "强尼・莱汀专用扎古 Ver.2.0"
+"zhCN": "强尼・莱汀专用扎古 Ver.2.0",
+"page": "mg-01_1455"
 },
 {
 "id": "mg-396",
@@ -7567,7 +7962,8 @@
 33
 ],
 "zhHK": "突擊自由高達 Extra Finish Ver.",
-"zhCN": "强袭自由高达 Extra Finish Ver."
+"zhCN": "强袭自由高达 Extra Finish Ver.",
+"page": "mg-01_1687"
 },
 {
 "id": "mg-397",
@@ -7586,7 +7982,8 @@
 ],
 "zhHK": "G-3 高達 Ver.OYW 0079",
 "zhCN": "G-3 高达 Ver.OYW 0079",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4856"
 },
 {
 "id": "mg-398",
@@ -7604,7 +8001,8 @@
 35
 ],
 "zhHK": "渣古加農",
-"zhCN": "扎古加农"
+"zhCN": "扎古加农",
+"page": "mg-01_1685"
 },
 {
 "id": "mg-399",
@@ -7623,7 +8021,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.2.0",
 "zhCN": "RX-78-2 高达 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1453"
 },
 {
 "id": "mg-400",
@@ -7640,7 +8039,8 @@
 "sprite": [
 6,
 37
-]
+],
+"page": "mg-01_1682"
 },
 {
 "id": "mg-401",
@@ -7663,7 +8063,8 @@
 ],
 "zhHK": "威力型脈衝高達",
 "zhCN": "威力型脉冲高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1681"
 },
 {
 "id": "mg-402",
@@ -7681,7 +8082,8 @@
 39
 ],
 "zhHK": "量產型渣古 Ver.2.0 寫實配色規格",
-"zhCN": "量产型扎古 Ver.2.0 写实配色规格"
+"zhCN": "量产型扎古 Ver.2.0 写实配色规格",
+"page": "mg-01_4852"
 },
 {
 "id": "mg-403",
@@ -7703,7 +8105,8 @@
 40
 ],
 "zhHK": "巨砲／巨劍突擊高達",
-"zhCN": "巨炮／巨剑强袭高达"
+"zhCN": "巨炮／巨剑强袭高达",
+"page": "mg-01_1678"
 },
 {
 "id": "mg-404",
@@ -7722,7 +8125,8 @@
 41
 ],
 "zhHK": "量產型高格 Ver.2.0",
-"zhCN": "量产型勇士 Ver.2.0"
+"zhCN": "量产型勇士 Ver.2.0",
+"page": "mg-01_1677"
 },
 {
 "id": "mg-405",
@@ -7740,7 +8144,8 @@
 42
 ],
 "zhHK": "渣古 Ver.2.0（MS-06F）",
-"zhCN": "扎古 Ver.2.0（MS-06F）"
+"zhCN": "扎古 Ver.2.0（MS-06F）",
+"page": "mg-01_1676"
 },
 {
 "id": "mg-406",
@@ -7758,7 +8163,8 @@
 43
 ],
 "zhHK": "渣古 布雷型",
-"zhCN": "扎古 布雷型"
+"zhCN": "扎古 布雷型",
+"page": "mg-01_1674"
 },
 {
 "id": "mg-407",
@@ -7776,7 +8182,8 @@
 44
 ],
 "zhHK": "突擊高達E＋I.W.S.P.（盧卡斯・歐唐納專用機）",
-"zhCN": "强袭高达E＋I.W.S.P.（卢卡斯・欧唐纳专用机）"
+"zhCN": "强袭高达E＋I.W.S.P.（卢卡斯・欧唐纳专用机）",
+"page": "mg-01_1452"
 },
 {
 "id": "mg-408",
@@ -7795,7 +8202,8 @@
 ],
 "zhHK": "ν高達 金屬塗裝 Ver.",
 "zhCN": "ν高达 金属涂装 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1673"
 },
 {
 "id": "mg-409",
@@ -7814,7 +8222,8 @@
 46
 ],
 "zhHK": "黑色三連星渣古 Ver.2.0",
-"zhCN": "黑色三连星扎古 Ver.2.0"
+"zhCN": "黑色三连星扎古 Ver.2.0",
+"page": "mg-01_4511"
 },
 {
 "id": "mg-410",
@@ -7832,7 +8241,8 @@
 47
 ],
 "zhHK": "沙煞比 金屬塗裝版",
-"zhCN": "沙扎比 金属涂装版"
+"zhCN": "沙扎比 金属涂装版",
+"page": "mg-01_1451"
 },
 {
 "id": "mg-411",
@@ -7852,7 +8262,8 @@
 ],
 "zhHK": "命運高達 極限衝擊模式",
 "zhCN": "命运高达 极限冲击模式",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1668"
 },
 {
 "id": "mg-412",
@@ -7871,7 +8282,8 @@
 ],
 "zhHK": "高達 Ver.OYW 0079 動畫配色",
 "zhCN": "高达 Ver.OYW 0079 动画配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1660"
 },
 {
 "id": "mg-413",
@@ -7896,7 +8308,8 @@
 50
 ],
 "zhHK": "馬沙專用高格 Ver.2.0",
-"zhCN": "夏亚专用勇士 Ver.2.0"
+"zhCN": "夏亚专用勇士 Ver.2.0",
+"page": "mg-01_1659"
 },
 {
 "id": "mg-414",
@@ -7923,7 +8336,8 @@
 51
 ],
 "zhHK": "馬沙專用渣古 Ver.2.0",
-"zhCN": "夏亚专用扎古 Ver.2.0"
+"zhCN": "夏亚专用扎古 Ver.2.0",
+"page": "mg-01_1651"
 },
 {
 "id": "mg-415",
@@ -7941,7 +8355,8 @@
 52
 ],
 "zhHK": "突擊自由高達 透明配色",
-"zhCN": "强袭自由高达 透明配色"
+"zhCN": "强袭自由高达 透明配色",
+"page": "mg-01_4841"
 },
 {
 "id": "mg-416",
@@ -7963,7 +8378,8 @@
 53
 ],
 "zhHK": "量產型渣古 Ver.2.0",
-"zhCN": "量产型扎古 Ver.2.0"
+"zhCN": "量产型扎古 Ver.2.0",
+"page": "mg-01_1646"
 },
 {
 "id": "mg-417",
@@ -7982,7 +8398,8 @@
 54
 ],
 "zhHK": "漆黑突擊高達",
-"zhCN": "漆黑强袭高达"
+"zhCN": "漆黑强袭高达",
+"page": "mg-01_1645"
 },
 {
 "id": "mg-418",
@@ -8001,7 +8418,8 @@
 ],
 "zhHK": "Hi-ν高達",
 "zhCN": "Hi-ν高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1642"
 },
 {
 "id": "mg-419",
@@ -8025,7 +8443,8 @@
 ],
 "zhHK": "海盜高達X-1 全覆式",
 "zhCN": "海盗高达X-1 全覆式",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5649"
 },
 {
 "id": "mg-420",
@@ -8051,7 +8470,8 @@
 57
 ],
 "zhHK": "突擊自由高達",
-"zhCN": "强袭自由高达"
+"zhCN": "强袭自由高达",
+"page": "mg-01_5643"
 },
 {
 "id": "mg-421",
@@ -8069,7 +8489,8 @@
 58
 ],
 "zhHK": "突擊自由高達 全砲火展開模式",
-"zhCN": "强袭自由高达 全炮火展开模式"
+"zhCN": "强袭自由高达 全炮火展开模式",
+"page": "mg-01_5642"
 },
 {
 "id": "mg-422",
@@ -8086,7 +8507,8 @@
 "sprite": [
 6,
 59
-]
+],
+"page": "mg-01_5635"
 },
 {
 "id": "mg-423",
@@ -8105,7 +8527,8 @@
 ],
 "zhHK": "高達F91（哈里森・馬丁專用機）",
 "zhCN": "高达F91（哈里森・马丁专用机）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5629"
 },
 {
 "id": "mg-424",
@@ -8124,7 +8547,8 @@
 1
 ],
 "zhHK": "突擊高達＋I.W.S.P.",
-"zhCN": "强袭高达＋I.W.S.P."
+"zhCN": "强袭高达＋I.W.S.P.",
+"page": "mg-01_5627"
 },
 {
 "id": "mg-425",
@@ -8143,7 +8567,8 @@
 ],
 "zhHK": "自由高達 透明配色",
 "zhCN": "自由高达 透明配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4835"
 },
 {
 "id": "mg-426",
@@ -8162,7 +8587,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.OYW 0079 Extra Finish 版",
 "zhCN": "RX-78-2 高达 Ver.OYW 0079 Extra Finish 版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4834"
 },
 {
 "id": "mg-427",
@@ -8178,7 +8604,8 @@
 "sprite": [
 7,
 4
-]
+],
+"page": "mg-01_4829"
 },
 {
 "id": "mg-428",
@@ -8194,7 +8621,8 @@
 "sprite": [
 7,
 5
-]
+],
+"page": "mg-01_5611"
 },
 {
 "id": "mg-429",
@@ -8213,7 +8641,8 @@
 ],
 "zhHK": "高達F91",
 "zhCN": "高达F91",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5608"
 },
 {
 "id": "mg-430",
@@ -8235,7 +8664,8 @@
 "sprite": [
 7,
 7
-]
+],
+"page": "mg-01_5597"
 },
 {
 "id": "mg-431",
@@ -8259,7 +8689,8 @@
 ],
 "zhHK": "高達Mk-II Ver.2.0（迪坦斯）",
 "zhCN": "高达Mk-II Ver.2.0（迪坦斯）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5466"
 },
 {
 "id": "mg-432",
@@ -8278,7 +8709,8 @@
 ],
 "zhHK": "Z高達 Ver.2.0",
 "zhCN": "Z高达 Ver.2.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5257"
 },
 {
 "id": "mg-433",
@@ -8299,7 +8731,8 @@
 "sprite": [
 7,
 10
-]
+],
+"page": "mg-01_4990"
 },
 {
 "id": "mg-434",
@@ -8318,7 +8751,8 @@
 ],
 "zhHK": "自由高達 Extra Finish",
 "zhCN": "自由高达 Extra Finish",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1638"
 },
 {
 "id": "mg-435",
@@ -8337,7 +8771,8 @@
 ],
 "zhHK": "飛翼高達零式 EW 珍珠鏡面塗裝版",
 "zhCN": "飞翼高达零式 EW 珍珠镜面涂装版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4871"
 },
 {
 "id": "mg-436",
@@ -8361,7 +8796,8 @@
 "sprite": [
 7,
 13
-]
+],
+"page": "mg-01_4827"
 },
 {
 "id": "mg-437",
@@ -8382,7 +8818,8 @@
 "sprite": [
 7,
 14
-]
+],
+"page": "mg-01_4602"
 },
 {
 "id": "mg-438",
@@ -8401,7 +8838,8 @@
 15
 ],
 "zhHK": "馬沙專用高格 OYW 0079 設定配色 Ver.",
-"zhCN": "夏亚专用勇士 OYW 0079 设定配色 Ver."
+"zhCN": "夏亚专用勇士 OYW 0079 设定配色 Ver.",
+"page": "mg-01_4539"
 },
 {
 "id": "mg-439",
@@ -8421,7 +8859,8 @@
 ],
 "zhHK": "大魔 OYW 0079 設定配色 Ver.",
 "zhCN": "大魔 OYW 0079 设定配色 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4529"
 },
 {
 "id": "mg-440",
@@ -8440,7 +8879,8 @@
 ],
 "zhHK": "老虎 OYW 0079 設定配色 Ver.",
 "zhCN": "老虎 OYW 0079 设定配色 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4518"
 },
 {
 "id": "mg-441",
@@ -8459,7 +8899,8 @@
 18
 ],
 "zhHK": "渣古II OYW 0079 設定配色 Ver.",
-"zhCN": "扎古II OYW 0079 设定配色 Ver."
+"zhCN": "扎古II OYW 0079 设定配色 Ver.",
+"page": "mg-01_4507"
 },
 {
 "id": "mg-442",
@@ -8479,7 +8920,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.OYW 0079",
 "zhCN": "RX-78-2 高达 Ver.OYW 0079",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4454"
 },
 {
 "id": "mg-443",
@@ -8502,7 +8944,8 @@
 "sprite": [
 7,
 20
-]
+],
+"page": "mg-01_4177"
 },
 {
 "id": "mg-444",
@@ -8528,7 +8971,8 @@
 ],
 "zhHK": "飛翼高達零式 EW",
 "zhCN": "飞翼高达零式 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3920"
 },
 {
 "id": "mg-445",
@@ -8546,7 +8990,8 @@
 22
 ],
 "zhHK": "翔翼型突擊高達 解除相轉移模式",
-"zhCN": "翔翼型强袭高达 解除相转移模式"
+"zhCN": "翔翼型强袭高达 解除相转移模式",
+"page": "mg-01_4944"
 },
 {
 "id": "mg-446",
@@ -8568,7 +9013,8 @@
 23
 ],
 "zhHK": "高性能渣古",
-"zhCN": "高性能扎古"
+"zhCN": "高性能扎古",
+"page": "mg-01_3790"
 },
 {
 "id": "mg-447",
@@ -8587,7 +9033,8 @@
 ],
 "zhHK": "自由高達",
 "zhCN": "自由高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3706"
 },
 {
 "id": "mg-448",
@@ -8610,7 +9057,8 @@
 ],
 "zhHK": "完美吉翁號",
 "zhCN": "完美吉翁号",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3615"
 },
 {
 "id": "mg-449",
@@ -8633,7 +9081,8 @@
 ],
 "zhHK": "卡碧尼Mk-II（普露兩號專用機）",
 "zhCN": "卡碧尼Mk-II（普露两号专用机）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3147"
 },
 {
 "id": "mg-450",
@@ -8657,7 +9106,8 @@
 ],
 "zhHK": "完美高達",
 "zhCN": "完美高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2976"
 },
 {
 "id": "mg-451",
@@ -8675,7 +9125,8 @@
 28
 ],
 "zhHK": "翔翼型突擊高達",
-"zhCN": "翔翼型强袭高达"
+"zhCN": "翔翼型强袭高达",
+"page": "mg-01_2813"
 },
 {
 "id": "mg-452",
@@ -8696,7 +9147,8 @@
 "nextReprintNote": "另公布 2027 年 6 月再版",
 "zhHK": "高達5號機",
 "zhCN": "高达5号机",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2717"
 },
 {
 "id": "mg-453",
@@ -8721,7 +9173,8 @@
 "nextReprintNote": "另公布 2027 年 5 月再版",
 "zhHK": "高達4號機",
 "zhCN": "高达4号机",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1636"
 },
 {
 "id": "mg-454",
@@ -8744,7 +9197,8 @@
 "sprite": [
 7,
 31
-]
+],
+"page": "mg-01_2667"
 },
 {
 "id": "mg-455",
@@ -8768,7 +9222,8 @@
 ],
 "zhHK": "量產型魔蟹",
 "zhCN": "量产型魔蟹",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2597"
 },
 {
 "id": "mg-456",
@@ -8787,7 +9242,8 @@
 ],
 "zhHK": "尊者高達 超級模式",
 "zhCN": "尊者高达 超级模式",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2493"
 },
 {
 "id": "mg-457",
@@ -8806,7 +9262,8 @@
 ],
 "zhHK": "神高達 超級模式",
 "zhCN": "神高达 超级模式",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2482"
 },
 {
 "id": "mg-458",
@@ -8825,7 +9282,8 @@
 ],
 "zhHK": "Ex-S 高達",
 "zhCN": "Ex-S 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2451"
 },
 {
 "id": "mg-459",
@@ -8843,7 +9301,8 @@
 36
 ],
 "zhHK": "高格（阿納貝爾・嘉托專用機）",
-"zhCN": "勇士（阿纳贝尔・嘉托专用机）"
+"zhCN": "勇士（阿纳贝尔・嘉托专用机）",
+"page": "mg-01_2311"
 },
 {
 "id": "mg-460",
@@ -8862,7 +9321,8 @@
 37
 ],
 "zhHK": "馬沙專用里克・大魔",
-"zhCN": "夏亚专用里克・大魔"
+"zhCN": "夏亚专用里克・大魔",
+"page": "mg-01_2255"
 },
 {
 "id": "mg-461",
@@ -8878,7 +9338,8 @@
 "sprite": [
 7,
 38
-]
+],
+"page": "mg-01_2137"
 },
 {
 "id": "mg-462",
@@ -8897,7 +9358,8 @@
 ],
 "zhHK": "S 高達",
 "zhCN": "S 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2027"
 },
 {
 "id": "mg-463",
@@ -8915,7 +9377,8 @@
 40
 ],
 "zhHK": "渣古II F2 型（聯邦軍規格）",
-"zhCN": "扎古II F2 型（联邦军规格）"
+"zhCN": "扎古II F2 型（联邦军规格）",
+"page": "mg-01_2002"
 },
 {
 "id": "mg-464",
@@ -8935,7 +9398,8 @@
 ],
 "zhHK": "卡斯巴爾專用高達",
 "zhCN": "卡斯巴尔专用高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1968"
 },
 {
 "id": "mg-465",
@@ -8954,7 +9418,8 @@
 ],
 "zhHK": "鏡之高達",
 "zhCN": "镜之高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1896"
 },
 {
 "id": "mg-466",
@@ -8970,7 +9435,8 @@
 "sprite": [
 7,
 43
-]
+],
+"page": "mg-01_1812"
 },
 {
 "id": "mg-467",
@@ -8989,7 +9455,8 @@
 ],
 "zhHK": "閃光高達",
 "zhCN": "闪光高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1746"
 },
 {
 "id": "mg-468",
@@ -9008,7 +9475,8 @@
 45
 ],
 "zhHK": "渣古II F2 型",
-"zhCN": "扎古II F2 型"
+"zhCN": "扎古II F2 型",
+"page": "mg-01_1710"
 },
 {
 "id": "mg-469",
@@ -9033,7 +9501,8 @@
 ],
 "zhHK": "尊者高達",
 "zhCN": "尊者高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1629"
 },
 {
 "id": "mg-470",
@@ -9050,7 +9519,8 @@
 "sprite": [
 7,
 47
-]
+],
+"page": "mg-01_1585"
 },
 {
 "id": "mg-471",
@@ -9070,7 +9540,8 @@
 "sprite": [
 7,
 48
-]
+],
+"page": "mg-01_1446"
 },
 {
 "id": "mg-472",
@@ -9089,7 +9560,8 @@
 ],
 "zhHK": "神高達",
 "zhCN": "神高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1385"
 },
 {
 "id": "mg-473",
@@ -9105,7 +9577,8 @@
 "sprite": [
 7,
 50
-]
+],
+"page": "mg-01_1352"
 },
 {
 "id": "mg-474",
@@ -9121,7 +9594,8 @@
 "sprite": [
 7,
 51
-]
+],
+"page": "mg-01_1279"
 },
 {
 "id": "mg-475",
@@ -9144,7 +9618,8 @@
 ],
 "zhHK": "卡碧尼",
 "zhCN": "卡碧尼",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1201"
 },
 {
 "id": "mg-476",
@@ -9165,7 +9640,8 @@
 "sprite": [
 7,
 53
-]
+],
+"page": "mg-01_1159"
 },
 {
 "id": "mg-477",
@@ -9181,7 +9657,8 @@
 "sprite": [
 7,
 54
-]
+],
+"page": "mg-01_1099"
 },
 {
 "id": "mg-478",
@@ -9204,7 +9681,8 @@
 ],
 "zhHK": "高達試作3號機 雄蕊",
 "zhCN": "高达试作3号机 雄蕊",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1025"
 },
 {
 "id": "mg-479",
@@ -9220,7 +9698,8 @@
 "sprite": [
 7,
 56
-]
+],
+"page": "mg-01_972"
 },
 {
 "id": "mg-480",
@@ -9246,7 +9725,8 @@
 ],
 "zhHK": "老虎特裝型",
 "zhCN": "老虎特装型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_982"
 },
 {
 "id": "mg-481",
@@ -9267,7 +9747,8 @@
 "sprite": [
 7,
 58
-]
+],
+"page": "mg-01_919"
 },
 {
 "id": "mg-482",
@@ -9286,7 +9767,8 @@
 ],
 "zhHK": "ν高達",
 "zhCN": "ν高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_887"
 },
 {
 "id": "mg-483",
@@ -9305,7 +9787,8 @@
 ],
 "zhHK": "老虎",
 "zhCN": "老虎",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_739"
 },
 {
 "id": "mg-484",
@@ -9323,7 +9806,8 @@
 1
 ],
 "zhHK": "渣古I（蘭巴・拉爾專用機）",
-"zhCN": "扎古I（兰巴・拉尔专用机）"
+"zhCN": "扎古I（兰巴・拉尔专用机）",
+"page": "mg-01_698"
 },
 {
 "id": "mg-485",
@@ -9342,7 +9826,8 @@
 ],
 "zhHK": "高達NT-1（金屬透明版）",
 "zhCN": "高达NT-1（金属透明版）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4941"
 },
 {
 "id": "mg-486",
@@ -9360,7 +9845,8 @@
 3
 ],
 "zhHK": "馬沙專用里克・大魔（塗裝版）",
-"zhCN": "夏亚专用里克・大魔（涂装版）"
+"zhCN": "夏亚专用里克・大魔（涂装版）",
+"page": "mg-01_4940"
 },
 {
 "id": "mg-487",
@@ -9379,7 +9865,8 @@
 ],
 "zhHK": "全裝甲型 ZZ 高達",
 "zhCN": "全装甲型 ZZ 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_613"
 },
 {
 "id": "mg-488",
@@ -9398,7 +9885,8 @@
 ],
 "zhHK": "里克・大魔 透明電鍍版",
 "zhCN": "里克・大魔 透明电镀版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4939"
 },
 {
 "id": "mg-489",
@@ -9416,7 +9904,8 @@
 6
 ],
 "zhHK": "沙煞比",
-"zhCN": "沙扎比"
+"zhCN": "沙扎比",
+"page": "mg-01_603"
 },
 {
 "id": "mg-490",
@@ -9435,7 +9924,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.1.5",
 "zhCN": "RX-78-2 高达 Ver.1.5",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_527"
 },
 {
 "id": "mg-491",
@@ -9453,7 +9943,8 @@
 8
 ],
 "zhHK": "渣古II 塗裝版",
-"zhCN": "扎古II 涂装版"
+"zhCN": "扎古II 涂装版",
+"page": "mg-01_1449"
 },
 {
 "id": "mg-492",
@@ -9470,7 +9961,8 @@
 "sprite": [
 8,
 9
-]
+],
+"page": "mg-01_3317"
 },
 {
 "id": "mg-493",
@@ -9489,7 +9981,8 @@
 ],
 "zhHK": "高達試作2號機 塗裝版",
 "zhCN": "高达试作2号机 涂装版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1627"
 },
 {
 "id": "mg-494",
@@ -9505,7 +9998,8 @@
 "sprite": [
 8,
 11
-]
+],
+"page": "mg-01_1626"
 },
 {
 "id": "mg-495",
@@ -9524,7 +10018,8 @@
 ],
 "zhHK": "ZZ 高達",
 "zhCN": "ZZ 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1625"
 },
 {
 "id": "mg-496",
@@ -9542,7 +10037,8 @@
 13
 ],
 "zhHK": "嘉托專用高格 塗裝版",
-"zhCN": "嘉托专用勇士 涂装版"
+"zhCN": "嘉托专用勇士 涂装版",
+"page": "mg-01_4938"
 },
 {
 "id": "mg-497",
@@ -9561,7 +10057,8 @@
 ],
 "zhHK": "卡斯巴爾專用高達 金屬塗裝版",
 "zhCN": "卡斯巴尔专用高达 金属涂装版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4937"
 },
 {
 "id": "mg-498",
@@ -9580,7 +10077,8 @@
 ],
 "zhHK": "里克・大魔",
 "zhCN": "里克・大魔",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1622"
 },
 {
 "id": "mg-499",
@@ -9599,7 +10097,8 @@
 ],
 "zhHK": "高達NT-1",
 "zhCN": "高达NT-1",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1619"
 },
 {
 "id": "mg-500",
@@ -9617,7 +10116,8 @@
 17
 ],
 "zhHK": "馬沙專用渣古II 塗裝版",
-"zhCN": "夏亚专用扎古II 涂装版"
+"zhCN": "夏亚专用扎古II 涂装版",
+"page": "mg-01_1614"
 },
 {
 "id": "mg-501",
@@ -9636,7 +10136,8 @@
 ],
 "zhHK": "高達試作1號機 全方位推進型 塗裝版",
 "zhCN": "高达试作1号机 全方位推进型 涂装版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1613"
 },
 {
 "id": "mg-502",
@@ -9655,7 +10156,8 @@
 ],
 "zhHK": "大魔",
 "zhCN": "大魔",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1610"
 },
 {
 "id": "mg-503",
@@ -9673,7 +10175,8 @@
 20
 ],
 "zhHK": "渣古II（黑色三連星）",
-"zhCN": "扎古II（黑色三连星）"
+"zhCN": "扎古II（黑色三连星）",
+"page": "mg-01_1609"
 },
 {
 "id": "mg-504",
@@ -9691,7 +10194,8 @@
 21
 ],
 "zhHK": "舊型渣古（黑色三連星）",
-"zhCN": "旧型扎古（黑色三连星）"
+"zhCN": "旧型扎古（黑色三连星）",
+"page": "mg-01_4459"
 },
 {
 "id": "mg-505",
@@ -9709,7 +10213,8 @@
 22
 ],
 "zhHK": "渣古I",
-"zhCN": "扎古I"
+"zhCN": "扎古I",
+"page": "mg-01_1608"
 },
 {
 "id": "mg-506",
@@ -9725,7 +10230,8 @@
 "sprite": [
 8,
 23
-]
+],
+"page": "mg-01_1603"
 },
 {
 "id": "mg-507",
@@ -9748,7 +10254,8 @@
 ],
 "zhHK": "超級高達",
 "zhCN": "超级高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1601"
 },
 {
 "id": "mg-508",
@@ -9767,7 +10274,8 @@
 ],
 "zhHK": "Z高達 塗裝版",
 "zhCN": "Z高达 涂装版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1593"
 },
 {
 "id": "mg-509",
@@ -9786,7 +10294,8 @@
 ],
 "zhHK": "高達Mk-II 迪坦斯（黑）",
 "zhCN": "高达Mk-II 迪坦斯（黑）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1592"
 },
 {
 "id": "mg-510",
@@ -9805,7 +10314,8 @@
 ],
 "zhHK": "高達Mk-II（幽谷）",
 "zhCN": "高达Mk-II（幽谷）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1591"
 },
 {
 "id": "mg-511",
@@ -9824,7 +10334,8 @@
 ],
 "zhHK": "RX-78-2 高達 塗裝版",
 "zhCN": "RX-78-2 高达 涂装版",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1589"
 },
 {
 "id": "mg-512",
@@ -9847,7 +10358,8 @@
 ],
 "zhHK": "高達試作2號機",
 "zhCN": "高达试作2号机",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1588"
 },
 {
 "id": "mg-513",
@@ -9870,7 +10382,8 @@
 ],
 "zhHK": "高達試作1號機 全方位推進型",
 "zhCN": "高达试作1号机 全方位推进型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1569"
 },
 {
 "id": "mg-514",
@@ -9888,7 +10401,8 @@
 31
 ],
 "zhHK": "量產型高格",
-"zhCN": "量产型勇士"
+"zhCN": "量产型勇士",
+"page": "mg-01_1566"
 },
 {
 "id": "mg-515",
@@ -9911,7 +10425,8 @@
 ],
 "zhHK": "高達試作1號機 玉蘭",
 "zhCN": "高达试作1号机 玉兰",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1448"
 },
 {
 "id": "mg-516",
@@ -9935,7 +10450,8 @@
 33
 ],
 "zhHK": "高格加農",
-"zhCN": "勇士加农"
+"zhCN": "勇士加农",
+"page": "mg-01_1564"
 },
 {
 "id": "mg-517",
@@ -9953,7 +10469,8 @@
 34
 ],
 "zhHK": "馬沙專用高格",
-"zhCN": "夏亚专用勇士"
+"zhCN": "夏亚专用勇士",
+"page": "mg-01_1563"
 },
 {
 "id": "mg-518",
@@ -9971,7 +10488,8 @@
 35
 ],
 "zhHK": "強尼・萊汀專用渣古II",
-"zhCN": "强尼・莱汀专用扎古II"
+"zhCN": "强尼・莱汀专用扎古II",
+"page": "mg-01_1558"
 },
 {
 "id": "mg-519",
@@ -9989,7 +10507,8 @@
 36
 ],
 "zhHK": "真・松永專用渣古II",
-"zhCN": "真・松永专用扎古II"
+"zhCN": "真・松永专用扎古II",
+"page": "mg-01_1557"
 },
 {
 "id": "mg-520",
@@ -10008,7 +10527,8 @@
 ],
 "zhHK": "G-3 高達",
 "zhCN": "G-3 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1554"
 },
 {
 "id": "mg-521",
@@ -10027,7 +10547,8 @@
 ],
 "zhHK": "Z高達",
 "zhCN": "Z高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1553"
 },
 {
 "id": "mg-522",
@@ -10049,7 +10570,8 @@
 39
 ],
 "zhHK": "渣古II",
-"zhCN": "扎古II"
+"zhCN": "扎古II",
+"page": "mg-01_1549"
 },
 {
 "id": "mg-523",
@@ -10071,7 +10593,8 @@
 40
 ],
 "zhHK": "馬沙專用渣古II",
-"zhCN": "夏亚专用扎古II"
+"zhCN": "夏亚专用扎古II",
+"page": "mg-01_1548"
 },
 {
 "id": "mg-524",
@@ -10090,7 +10613,8 @@
 ],
 "zhHK": "RX-78-2 高達",
 "zhCN": "RX-78-2 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1546"
 },
 {
 "id": "mg-k0",
@@ -10114,7 +10638,8 @@
 ],
 "zhHK": "全裝甲型 ZZ 高達 Ver.Ka",
 "zhCN": "全装甲型 ZZ 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6875"
 },
 {
 "id": "mg-k1",
@@ -10132,7 +10657,8 @@
 43
 ],
 "zhHK": "沙煞比 Ver.Ka［機械內構透明］",
-"zhCN": "沙扎比 Ver.Ka［机械内构透明］"
+"zhCN": "沙扎比 Ver.Ka［机械内构透明］",
+"page": "mg-01_6730"
 },
 {
 "id": "mg-k2",
@@ -10151,7 +10677,8 @@
 ],
 "zhHK": "ν高達 Ver.Ka［機械內構透明］",
 "zhCN": "ν高达 Ver.Ka［机械内构透明］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_6729"
 },
 {
 "id": "mg-k3",
@@ -10170,7 +10697,8 @@
 ],
 "zhHK": "飛翼高達零式 EW Ver.Ka［再生循環配色／霓虹粉］",
 "zhCN": "飞翼高达零式 EW Ver.Ka［再生循环配色／霓虹粉］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5993"
 },
 {
 "id": "mg-k4",
@@ -10190,7 +10718,8 @@
 "zhHK": "敘事高達 B 裝備 Ver.Ka",
 "zhCN": "叙事高达 B 装备 Ver.Ka",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2715391004"
+"twUrl": "https://p-bandai.com/tw/item/A2715391004",
+"page": "mg-item-1000213251"
 },
 {
 "id": "mg-k5",
@@ -10210,7 +10739,8 @@
 "zhHK": "敘事高達 C 裝備 Ver.Ka 用 B 裝備擴充組",
 "zhCN": "叙事高达 C 装备 Ver.Ka 用 B 装备扩充组",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2654118002"
+"twUrl": "https://p-bandai.com/tw/item/A2654118002",
+"page": "mg-item-1000213253"
 },
 {
 "id": "mg-k6",
@@ -10229,7 +10759,8 @@
 ],
 "zhHK": "新安洲原石（敘事 Ver.）Ver.Ka",
 "zhCN": "新安洲原石（叙事 Ver.）Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5187"
 },
 {
 "id": "mg-k7",
@@ -10253,7 +10784,8 @@
 ],
 "zhHK": "敘事高達 C 裝備 Ver.Ka",
 "zhCN": "叙事高达 C 装备 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5164"
 },
 {
 "id": "mg-k8",
@@ -10279,7 +10811,8 @@
 ],
 "zhHK": "Z高達 Ver.Ka",
 "zhCN": "Z高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4311"
 },
 {
 "id": "mg-k9",
@@ -10298,7 +10831,8 @@
 ],
 "zhHK": "飛翼高達零式 EW Ver.Ka［鈦金屬配色］",
 "zhCN": "飞翼高达零式 EW Ver.Ka［钛金属配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4369"
 },
 {
 "id": "mg-k10",
@@ -10318,7 +10852,8 @@
 ],
 "zhHK": "ν高達 Ver.Ka（精神感應框體發動意象配色）",
 "zhCN": "ν高达 Ver.Ka（精神感应框体发动意象配色）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4275"
 },
 {
 "id": "mg-k11",
@@ -10337,7 +10872,8 @@
 ],
 "zhHK": "飛翼高達零式 EW Ver.Ka［透明配色］",
 "zhCN": "飞翼高达零式 EW Ver.Ka［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4005"
 },
 {
 "id": "mg-k12",
@@ -10353,7 +10889,8 @@
 "sprite": [
 8,
 54
-]
+],
+"page": "mg-01_3737"
 },
 {
 "id": "mg-k13",
@@ -10373,7 +10910,8 @@
 "zhHK": "海盜高達X1（拼裝）Ver.Ka",
 "zhCN": "海盗高达X1（拼装）Ver.Ka",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2561401002"
+"twUrl": "https://p-bandai.com/tw/item/A2561401002",
+"page": "mg-item-1000155133"
 },
 {
 "id": "mg-k14",
@@ -10400,7 +10938,8 @@
 ],
 "zhHK": "飛翼高達零式 EW Ver.Ka",
 "zhCN": "飞翼高达零式 EW Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2981"
 },
 {
 "id": "mg-k15",
@@ -10416,7 +10955,8 @@
 "sprite": [
 8,
 57
-]
+],
+"page": "mg-01_3062"
 },
 {
 "id": "mg-k16",
@@ -10440,7 +10980,8 @@
 "sprite": [
 8,
 58
-]
+],
+"page": "mg-01_2584"
 },
 {
 "id": "mg-k17",
@@ -10460,7 +11001,8 @@
 "zhHK": "海盜高達X0 Ver.Ka",
 "zhCN": "海盗高达X0 Ver.Ka",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2474719003"
+"twUrl": "https://p-bandai.com/tw/item/A2474719003",
+"page": "mg-item-1000135921"
 },
 {
 "id": "mg-k18",
@@ -10478,7 +11020,8 @@
 0
 ],
 "zhHK": "精神感應渣古 Ver.Ka（雷霆宙域版）［半機械內構透明］",
-"zhCN": "精神感应扎古 Ver.Ka（雷霆宙域版）［半机械内构透明］"
+"zhCN": "精神感应扎古 Ver.Ka（雷霆宙域版）［半机械内构透明］",
+"page": "mg-01_2307"
 },
 {
 "id": "mg-k19",
@@ -10498,7 +11041,8 @@
 "zhHK": "V2 高達 Ver.Ka 用 突擊爆破擴充零件",
 "zhCN": "V2 高达 Ver.Ka 用 突击爆破扩充零件",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2458858004"
+"twUrl": "https://p-bandai.com/tw/item/A2458858004",
+"page": "mg-item-1000130021"
 },
 {
 "id": "mg-k20",
@@ -10517,7 +11061,8 @@
 ],
 "zhHK": "V2 突擊爆破高達 Ver.Ka",
 "zhCN": "V2 突击爆破高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2102"
 },
 {
 "id": "mg-k21",
@@ -10536,7 +11081,8 @@
 ],
 "zhHK": "ZZ 高達 Ver.Ka［透明配色］",
 "zhCN": "ZZ 高达 Ver.Ka［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2133"
 },
 {
 "id": "mg-k22",
@@ -10554,7 +11100,8 @@
 4
 ],
 "zhHK": "沙煞比 Ver.Ka［特殊鍍膜］",
-"zhCN": "沙扎比 Ver.Ka［特殊镀膜］"
+"zhCN": "沙扎比 Ver.Ka［特殊镀膜］",
+"page": "mg-01_1997"
 },
 {
 "id": "mg-k23",
@@ -10578,7 +11125,8 @@
 ],
 "zhHK": "獨角獸高達2號機 報喪女妖 Ver.Ka",
 "zhCN": "独角兽高达2号机 报丧女妖 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1292"
 },
 {
 "id": "mg-k24",
@@ -10602,7 +11150,8 @@
 ],
 "zhHK": "ZZ 高達 Ver.Ka",
 "zhCN": "ZZ 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3704"
 },
 {
 "id": "mg-k25",
@@ -10622,7 +11171,8 @@
 "zhHK": "ZZ 高達 Ver.Ka 用 強化型擴充零件",
 "zhCN": "ZZ 高达 Ver.Ka 用 强化型扩充零件",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2381812004"
+"twUrl": "https://p-bandai.com/tw/item/A2381812004",
+"page": "mg-item-1000118343"
 },
 {
 "id": "mg-k26",
@@ -10641,7 +11191,8 @@
 ],
 "zhHK": "強化型 ZZ 高達 Ver.Ka",
 "zhCN": "强化型 ZZ 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1211"
 },
 {
 "id": "mg-k27",
@@ -10660,7 +11211,8 @@
 ],
 "zhHK": "全裝甲高達 Ver.Ka［半機械內構透明］",
 "zhCN": "全装甲高达 Ver.Ka［半机械内构透明］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1949"
 },
 {
 "id": "mg-k28",
@@ -10680,7 +11232,8 @@
 "zhHK": "海盜高達X2改 Ver.Ka",
 "zhCN": "海盗高达X2改 Ver.Ka",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2378348004"
+"twUrl": "https://p-bandai.com/tw/item/A2378348004",
+"page": "mg-item-1000113952"
 },
 {
 "id": "mg-k29",
@@ -10703,7 +11256,8 @@
 11
 ],
 "zhHK": "精神感應渣古 Ver.Ka（雷霆宙域版）",
-"zhCN": "精神感应扎古 Ver.Ka（雷霆宙域版）"
+"zhCN": "精神感应扎古 Ver.Ka（雷霆宙域版）",
+"page": "mg-01_767"
 },
 {
 "id": "mg-k30",
@@ -10723,7 +11277,8 @@
 "zhHK": "ν高達 Ver.Ka 用 HWS 擴充組",
 "zhCN": "ν高达 Ver.Ka 用 HWS 扩充组",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2346881004"
+"twUrl": "https://p-bandai.com/tw/item/A2346881004",
+"page": "mg-item-1000131573"
 },
 {
 "id": "mg-k31",
@@ -10743,7 +11298,8 @@
 "zhHK": "ν高達 HWS Ver.Ka",
 "zhCN": "ν高达 HWS Ver.Ka",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2346880006"
+"twUrl": "https://p-bandai.com/tw/item/A2346880006",
+"page": "mg-item-1000131571"
 },
 {
 "id": "mg-k32",
@@ -10763,7 +11319,8 @@
 "zhHK": "全裝甲高達 Ver.Ka 用 武器＆裝甲掛架（雷霆宙域版）",
 "zhCN": "全装甲高达 Ver.Ka 用 武器＆装甲挂架（雷霆宙域版）",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2346808007"
+"twUrl": "https://p-bandai.com/tw/item/A2346808007",
+"page": "mg-item-1000110056"
 },
 {
 "id": "mg-k33",
@@ -10782,7 +11339,8 @@
 ],
 "zhHK": "全裝甲高達 Ver.Ka（雷霆宙域版）",
 "zhCN": "全装甲高达 Ver.Ka（雷霆宙域版）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_608"
 },
 {
 "id": "mg-k34",
@@ -10802,7 +11360,8 @@
 "zhHK": "V2 高達 Ver.Ka 用 擴充特效組件「光之翼」",
 "zhCN": "V2 高达 Ver.Ka 用 扩充特效组件「光之翼」",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2304079009"
+"twUrl": "https://p-bandai.com/tw/item/A2304079009",
+"page": "mg-item-1000142041"
 },
 {
 "id": "mg-k35",
@@ -10826,7 +11385,8 @@
 ],
 "zhHK": "V2 高達 Ver.Ka",
 "zhCN": "V2 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_464"
 },
 {
 "id": "mg-k36",
@@ -10845,7 +11405,8 @@
 ],
 "zhHK": "Hi-ν高達 HWS Ver.Ka 機械內構透明",
 "zhCN": "Hi-ν高达 HWS Ver.Ka 机械内构透明",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_4818"
 },
 {
 "id": "mg-k37",
@@ -10868,7 +11429,8 @@
 ],
 "zhHK": "Hi-ν高達 Ver.Ka",
 "zhCN": "Hi-ν高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_183"
 },
 {
 "id": "mg-k38",
@@ -10893,7 +11455,8 @@
 20
 ],
 "zhHK": "沙煞比 Ver.Ka",
-"zhCN": "沙扎比 Ver.Ka"
+"zhCN": "沙扎比 Ver.Ka",
+"page": "mg-01_15"
 },
 {
 "id": "mg-k39",
@@ -10912,7 +11475,8 @@
 ],
 "zhHK": "海盜高達X3 Ver.Ka",
 "zhCN": "海盗高达X3 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3897"
 },
 {
 "id": "mg-k40",
@@ -10931,7 +11495,8 @@
 ],
 "zhHK": "ν高達 Ver.Ka 鈦金屬配色",
 "zhCN": "ν高达 Ver.Ka 钛金属配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5913"
 },
 {
 "id": "mg-k41",
@@ -10951,7 +11516,8 @@
 "zhHK": "海盜高達X2 Ver.Ka",
 "zhCN": "海盗高达X2 Ver.Ka",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2208641008"
+"twUrl": "https://p-bandai.com/tw/item/A2208641008",
+"page": "mg-item-1000163274"
 },
 {
 "id": "mg-k42",
@@ -10970,7 +11536,8 @@
 ],
 "zhHK": "新安洲原石 Ver.Ka",
 "zhCN": "新安洲原石 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5779"
 },
 {
 "id": "mg-k43",
@@ -10995,7 +11562,8 @@
 ],
 "zhHK": "ν高達 Ver.Ka",
 "zhCN": "ν高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1798"
 },
 {
 "id": "mg-k44",
@@ -11011,7 +11579,8 @@
 "sprite": [
 9,
 26
-]
+],
+"page": "mg-item-1000095303"
 },
 {
 "id": "mg-k45",
@@ -11035,7 +11604,8 @@
 ],
 "zhHK": "全裝甲型獨角獸高達 Ver.Ka",
 "zhCN": "全装甲型独角兽高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5726"
 },
 {
 "id": "mg-k46",
@@ -11052,7 +11622,8 @@
 "sprite": [
 9,
 28
-]
+],
+"page": "mg-01_1462"
 },
 {
 "id": "mg-k47",
@@ -11075,7 +11646,8 @@
 ],
 "zhHK": "V Dash 高達 Ver.Ka",
 "zhCN": "V Dash 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1762"
 },
 {
 "id": "mg-k48",
@@ -11094,7 +11666,8 @@
 ],
 "zhHK": "新安洲 Ver.Ka 鈦金屬配色",
 "zhCN": "新安洲 Ver.Ka 钛金属配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5668"
 },
 {
 "id": "mg-k49",
@@ -11114,7 +11687,8 @@
 ],
 "zhHK": "V 高達 Ver.Ka",
 "zhCN": "V 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1731"
 },
 {
 "id": "mg-k50",
@@ -11133,7 +11707,8 @@
 ],
 "zhHK": "獨角獸高達 Ver.Ka 鈦金屬配色",
 "zhCN": "独角兽高达 Ver.Ka 钛金属配色",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5658"
 },
 {
 "id": "mg-k51",
@@ -11153,7 +11728,8 @@
 ],
 "zhHK": "新安洲 Ver.Ka",
 "zhCN": "新安洲 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1690"
 },
 {
 "id": "mg-k52",
@@ -11173,7 +11749,8 @@
 ],
 "zhHK": "獨角獸高達 Ver.Ka",
 "zhCN": "独角兽高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5657"
 },
 {
 "id": "mg-k53",
@@ -11197,7 +11774,8 @@
 ],
 "zhHK": "海盜高達X-1 Ver.Ka",
 "zhCN": "海盗高达X-1 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5622"
 },
 {
 "id": "mg-k54",
@@ -11218,7 +11796,8 @@
 "sprite": [
 9,
 36
-]
+],
+"page": "mg-01_4166"
 },
 {
 "id": "mg-k55",
@@ -11242,7 +11821,8 @@
 ],
 "zhHK": "飛翼高達 Ver.Ka",
 "zhCN": "飞翼高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_3158"
 },
 {
 "id": "mg-k56",
@@ -11267,7 +11847,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.Ka",
 "zhCN": "RX-78-2 高达 Ver.Ka",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_2226"
 },
 {
 "id": "mg-d1",
@@ -11293,7 +11874,8 @@
 ],
 "zhHK": "吉翁號",
 "zhCN": "吉翁号",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1877"
 },
 {
 "id": "mg-d2",
@@ -11319,7 +11901,8 @@
 40
 ],
 "zhHK": "馬沙專用魔蟹",
-"zhCN": "夏亚专用魔蟹"
+"zhCN": "夏亚专用魔蟹",
+"page": "mg-01_2901"
 },
 {
 "id": "mg-d3",
@@ -11345,7 +11928,8 @@
 ],
 "zhHK": "RX-78-2 高達 Ver.3.0",
 "zhCN": "RX-78-2 高达 Ver.3.0",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5849"
 },
 {
 "id": "mg-d4",
@@ -11370,7 +11954,8 @@
 ],
 "zhHK": "高達Mk-II Ver.2.0（幽谷）",
 "zhCN": "高达Mk-II Ver.2.0（幽谷）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5064"
 },
 {
 "id": "mg-d5",
@@ -11390,7 +11975,8 @@
 "sprite": [
 9,
 43
-]
+],
+"page": "mg-01_3279"
 },
 {
 "id": "mg-d6",
@@ -11407,7 +11993,8 @@
 "sprite": [
 9,
 44
-]
+],
+"page": "mg-01_5318"
 },
 {
 "id": "mg-d7",
@@ -11431,7 +12018,8 @@
 ],
 "zhHK": "陸戰型高達",
 "zhCN": "陆战型高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_452"
 },
 {
 "id": "mg-d8",
@@ -11454,7 +12042,8 @@
 ],
 "zhHK": "高達 Ez-8",
 "zhCN": "高达 Ez-8",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_750"
 },
 {
 "id": "mg-d9",
@@ -11480,7 +12069,8 @@
 ],
 "zhHK": "∀高達",
 "zhCN": "∀高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1663"
 },
 {
 "id": "mg-d10",
@@ -11505,7 +12095,8 @@
 ],
 "zhHK": "神龍高達 EW",
 "zhCN": "神龙高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1776"
 },
 {
 "id": "mg-d11",
@@ -11532,7 +12123,8 @@
 ],
 "zhHK": "飛翼高達 EW",
 "zhCN": "飞翼高达 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1777"
 },
 {
 "id": "mg-d12",
@@ -11556,7 +12148,8 @@
 ],
 "zhHK": "飛翼高達",
 "zhCN": "飞翼高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1751"
 },
 {
 "id": "mg-d13",
@@ -11574,7 +12167,8 @@
 51
 ],
 "zhHK": "嫣紅突擊高達",
-"zhCN": "嫣红强袭高达"
+"zhCN": "嫣红强袭高达",
+"page": "mg-01_3811"
 },
 {
 "id": "mg-d14",
@@ -11599,7 +12193,8 @@
 ],
 "zhHK": "命運高達",
 "zhCN": "命运高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_1667"
 },
 {
 "id": "mg-d15",
@@ -11623,7 +12218,8 @@
 ],
 "zhHK": "00 高達 七劍/G",
 "zhCN": "00 高达 七剑/G",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_987"
 },
 {
 "id": "mg-d16",
@@ -11647,7 +12243,8 @@
 ],
 "zhHK": "新安洲",
 "zhCN": "新安洲",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mg-01_5788"
 },
 {
 "id": "mg-d17",
@@ -11669,7 +12266,8 @@
 55
 ],
 "zhHK": "翔翼型突擊高達 Ver.RM",
-"zhCN": "翔翼型强袭高达 Ver.RM"
+"zhCN": "翔翼型强袭高达 Ver.RM",
+"page": "mg-01_5808"
 }
 ],
 "sprite": {

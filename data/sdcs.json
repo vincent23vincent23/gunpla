@@ -20,7 +20,8 @@
 0
 ],
 "zhHK": "全能突擊自由高達",
-"zhCN": "非凡强袭自由高达"
+"zhCN": "非凡强袭自由高达",
+"page": "sdcs-01_5275"
 },
 {
 "id": "sdcs-001",
@@ -40,7 +41,8 @@
 ],
 "zhHK": "異靈高達",
 "zhCN": "异灵高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_5191"
 },
 {
 "id": "sdcs-002",
@@ -58,7 +60,8 @@
 "sprite": [
 0,
 2
-]
+],
+"page": "sdcs-01_5014"
 },
 {
 "id": "sdcs-003",
@@ -78,7 +81,8 @@
 ],
 "zhHK": "獨角獸高達2號機 報喪女妖（破壞模式）＆報喪女妖 命運女神型 零件套組",
 "zhCN": "独角兽高达2号机 报丧女妖（破坏模式）＆报丧女妖 命运女神型 零件套组",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_4893"
 },
 {
 "id": "sdcs-004",
@@ -98,7 +102,8 @@
 ],
 "zhHK": "龍捲風高達",
 "zhCN": "龙卷风高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_4377"
 },
 {
 "id": "sdcs-005",
@@ -119,7 +124,8 @@
 ],
 "zhHK": "RX-78-2 高達（CROSS SILHOUETTE 骨架 Ver.）［高達基地配色］",
 "zhCN": "RX-78-2 高达（CROSS SILHOUETTE 骨架 Ver.）［高达基地配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_4132"
 },
 {
 "id": "sdcs-006",
@@ -140,7 +146,8 @@
 ],
 "zhHK": "天狼王型巴巴托斯高達［透明配色］",
 "zhCN": "天狼王型巴巴托斯高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_3686"
 },
 {
 "id": "sdcs-007",
@@ -159,7 +166,8 @@
 7
 ],
 "zhHK": "HELLO KITTY／渣古Ⅱ［透明配色］",
-"zhCN": "HELLO KITTY／扎古Ⅱ［透明配色］"
+"zhCN": "HELLO KITTY／扎古Ⅱ［透明配色］",
+"page": "sdcs-01_3495"
 },
 {
 "id": "sdcs-008",
@@ -179,7 +187,8 @@
 ],
 "zhHK": "海盜高達X1（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
 "zhCN": "海盗高达X1（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_3459"
 },
 {
 "id": "sdcs-009",
@@ -199,7 +208,8 @@
 ],
 "zhHK": "飛翼高達零式 EW（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
 "zhCN": "飞翼高达零式 EW（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_3371"
 },
 {
 "id": "sdcs-010",
@@ -219,7 +229,8 @@
 ],
 "zhHK": "RX-78F00 高達",
 "zhCN": "RX-78F00 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_3321"
 },
 {
 "id": "sdcs-011",
@@ -238,7 +249,8 @@
 11
 ],
 "zhHK": "HELLO KITTY／渣古Ⅱ",
-"zhCN": "HELLO KITTY／扎古Ⅱ"
+"zhCN": "HELLO KITTY／扎古Ⅱ",
+"page": "sdcs-01_3295"
 },
 {
 "id": "sdcs-012",
@@ -257,7 +269,8 @@
 12
 ],
 "zhHK": "HELLO KITTY／馬沙專用渣古Ⅱ",
-"zhCN": "HELLO KITTY／夏亚专用扎古Ⅱ"
+"zhCN": "HELLO KITTY／夏亚专用扎古Ⅱ",
+"page": "sdcs-01_3294"
 },
 {
 "id": "sdcs-013",
@@ -274,7 +287,8 @@
 "sprite": [
 0,
 13
-]
+],
+"page": "sdcs-01_2849"
 },
 {
 "id": "sdcs-014",
@@ -293,7 +307,8 @@
 14
 ],
 "zhHK": "RX-78-2 高達＆馬沙專用渣古Ⅱ",
-"zhCN": "RX-78-2 高达＆夏亚专用扎古Ⅱ"
+"zhCN": "RX-78-2 高达＆夏亚专用扎古Ⅱ",
+"page": "sdcs-01_2806"
 },
 {
 "id": "sdcs-015",
@@ -312,7 +327,8 @@
 15
 ],
 "zhHK": "馬沙專用渣古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
-"zhCN": "夏亚专用扎古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］"
+"zhCN": "夏亚专用扎古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"page": "sdcs-01_2831"
 },
 {
 "id": "sdcs-016",
@@ -332,7 +348,8 @@
 ],
 "zhHK": "鳳凰高達",
 "zhCN": "凤凰高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2752"
 },
 {
 "id": "sdcs-017",
@@ -352,7 +369,8 @@
 ],
 "zhHK": "天狼王型巴巴托斯高達",
 "zhCN": "天狼王型巴巴托斯高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2711"
 },
 {
 "id": "sdcs-018",
@@ -372,7 +390,8 @@
 ],
 "zhHK": "大地高達",
 "zhCN": "大地高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2590"
 },
 {
 "id": "sdcs-019",
@@ -389,7 +408,8 @@
 "sprite": [
 0,
 19
-]
+],
+"page": "sdcs-01_2570"
 },
 {
 "id": "sdcs-020",
@@ -406,7 +426,8 @@
 "sprite": [
 0,
 20
-]
+],
+"page": "sdcs-01_2569"
 },
 {
 "id": "sdcs-021",
@@ -423,7 +444,8 @@
 "sprite": [
 0,
 21
-]
+],
+"page": "sdcs-01_2568"
 },
 {
 "id": "sdcs-022",
@@ -440,7 +462,8 @@
 "sprite": [
 0,
 22
-]
+],
+"page": "sdcs-01_2567"
 },
 {
 "id": "sdcs-023",
@@ -459,7 +482,8 @@
 23
 ],
 "zhHK": "馬沙專用渣古Ⅱ",
-"zhCN": "夏亚专用扎古Ⅱ"
+"zhCN": "夏亚专用扎古Ⅱ",
+"page": "sdcs-01_2566"
 },
 {
 "id": "sdcs-024",
@@ -479,7 +503,8 @@
 ],
 "zhHK": "飛翼高達零式 EW",
 "zhCN": "飞翼高达零式 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2494"
 },
 {
 "id": "sdcs-025",
@@ -500,7 +525,8 @@
 ],
 "zhHK": "RX-78-3 G-3 高達（CROSS SILHOUETTE 骨架 Ver.）",
 "zhCN": "RX-78-3 G-3 高达（CROSS SILHOUETTE 骨架 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2460"
 },
 {
 "id": "sdcs-026",
@@ -517,7 +543,8 @@
 "sprite": [
 0,
 26
-]
+],
+"page": "sdcs-01_2376"
 },
 {
 "id": "sdcs-027",
@@ -537,7 +564,8 @@
 ],
 "zhHK": "獨角獸高達（破壞模式）",
 "zhCN": "独角兽高达（破坏模式）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2374"
 },
 {
 "id": "sdcs-028",
@@ -556,7 +584,8 @@
 28
 ],
 "zhHK": "渣古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
-"zhCN": "扎古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］"
+"zhCN": "扎古Ⅱ（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
+"page": "sdcs-01_2356"
 },
 {
 "id": "sdcs-029",
@@ -576,7 +605,8 @@
 ],
 "zhHK": "Z高達（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
 "zhCN": "Z高达（CROSS SILHOUETTE 骨架 Ver.）［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2324"
 },
 {
 "id": "sdcs-030",
@@ -594,7 +624,8 @@
 "sprite": [
 0,
 30
-]
+],
+"page": "sdcs-01_2321"
 },
 {
 "id": "sdcs-031",
@@ -611,7 +642,8 @@
 "sprite": [
 0,
 31
-]
+],
+"page": "sdcs-01_2250"
 },
 {
 "id": "sdcs-032",
@@ -631,7 +663,8 @@
 ],
 "zhHK": "陸戰型高達",
 "zhCN": "陆战型高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2249"
 },
 {
 "id": "sdcs-033",
@@ -648,7 +681,8 @@
 "sprite": [
 0,
 33
-]
+],
+"page": "sdcs-01_2179"
 },
 {
 "id": "sdcs-034",
@@ -665,7 +699,8 @@
 "sprite": [
 0,
 34
-]
+],
+"page": "sdcs-01_2178"
 },
 {
 "id": "sdcs-035",
@@ -685,7 +720,8 @@
 ],
 "zhHK": "自由高達",
 "zhCN": "自由高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2092"
 },
 {
 "id": "sdcs-036",
@@ -705,7 +741,8 @@
 ],
 "zhHK": "獨角獸高達3號機 鳳凰（破壞模式）（敘事 Ver.）",
 "zhCN": "独角兽高达3号机 凤凰（破坏模式）（叙事 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2026"
 },
 {
 "id": "sdcs-037",
@@ -726,7 +763,8 @@
 ],
 "zhHK": "RX-78-2 高達［透明配色］",
 "zhCN": "RX-78-2 高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_2042"
 },
 {
 "id": "sdcs-038",
@@ -746,7 +784,8 @@
 ],
 "zhHK": "王牌潛網型00高達",
 "zhCN": "王牌潜网型00高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_1989"
 },
 {
 "id": "sdcs-039",
@@ -766,7 +805,8 @@
 ],
 "zhHK": "Z高達",
 "zhCN": "Z高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_1416"
 },
 {
 "id": "sdcs-040",
@@ -783,7 +823,8 @@
 "sprite": [
 0,
 40
-]
+],
+"page": "sdcs-01_1402"
 },
 {
 "id": "sdcs-041",
@@ -802,7 +843,8 @@
 41
 ],
 "zhHK": "渣古Ⅱ",
-"zhCN": "扎古Ⅱ"
+"zhCN": "扎古Ⅱ",
+"page": "sdcs-01_1401"
 },
 {
 "id": "sdcs-042",
@@ -822,7 +864,8 @@
 ],
 "zhHK": "RX-78-2 高達＆CROSS SILHOUETTE 骨架套組",
 "zhCN": "RX-78-2 高达＆CROSS SILHOUETTE 骨架套组",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_1361"
 },
 {
 "id": "sdcs-043",
@@ -839,7 +882,8 @@
 "sprite": [
 0,
 43
-]
+],
+"page": "sdcs-01_1360"
 },
 {
 "id": "sdcs-044",
@@ -856,7 +900,8 @@
 "sprite": [
 0,
 44
-]
+],
+"page": "sdcs-01_1359"
 },
 {
 "id": "sdcs-045",
@@ -876,7 +921,8 @@
 ],
 "zhHK": "海盜高達X1",
 "zhCN": "海盗高达X1",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_1358"
 },
 {
 "id": "sdcs-046",
@@ -896,7 +942,8 @@
 ],
 "zhHK": "RX-78-2 高達",
 "zhCN": "RX-78-2 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdcs-01_1357"
 }
 ],
 "sprite": {

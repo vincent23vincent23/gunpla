@@ -19,7 +19,8 @@
 0,
 0
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2815194002"
+"twUrl": "https://p-bandai.com/tw/item/A2815194002",
+"page": "re100-item-1000250022"
 },
 {
 "id": "re100-01",
@@ -36,7 +37,8 @@
 "sprite": [
 0,
 1
-]
+],
+"page": "re100-item-1000236998"
 },
 {
 "id": "re100-02",
@@ -54,7 +56,8 @@
 "sprite": [
 0,
 2
-]
+],
+"page": "re100-01_4366"
 },
 {
 "id": "re100-03",
@@ -74,7 +77,8 @@
 ],
 "zhHK": "林德蟲高達",
 "zhCN": "林德虫高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "re100-01_3892"
 },
 {
 "id": "re100-04",
@@ -91,7 +95,8 @@
 "sprite": [
 0,
 4
-]
+],
+"page": "re100-01_3484"
 },
 {
 "id": "re100-05",
@@ -109,7 +114,8 @@
 0,
 5
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2555447001"
+"twUrl": "https://p-bandai.com/tw/item/A2555447001",
+"page": "re100-item-1000154150"
 },
 {
 "id": "re100-06",
@@ -127,7 +133,8 @@
 0,
 6
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2523639002"
+"twUrl": "https://p-bandai.com/tw/item/A2523639002",
+"page": "re100-item-1000144297"
 },
 {
 "id": "re100-07",
@@ -145,7 +152,8 @@
 0,
 7
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2505897002"
+"twUrl": "https://p-bandai.com/tw/item/A2505897002",
+"page": "re100-item-1000142101"
 },
 {
 "id": "re100-08",
@@ -163,7 +171,8 @@
 "sprite": [
 0,
 8
-]
+],
+"page": "re100-01_4058"
 },
 {
 "id": "re100-09",
@@ -181,7 +190,8 @@
 0,
 9
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2464723003"
+"twUrl": "https://p-bandai.com/tw/item/A2464723003",
+"page": "re100-item-1000138149"
 },
 {
 "id": "re100-10",
@@ -201,7 +211,8 @@
 10
 ],
 "zhHK": "渣古II改",
-"zhCN": "扎古II改"
+"zhCN": "扎古II改",
+"page": "re100-01_2260"
 },
 {
 "id": "re100-11",
@@ -218,7 +229,8 @@
 "sprite": [
 0,
 11
-]
+],
+"page": "re100-01_2308"
 },
 {
 "id": "re100-12",
@@ -236,7 +248,8 @@
 "sprite": [
 0,
 12
-]
+],
+"page": "re100-01_2252"
 },
 {
 "id": "re100-13",
@@ -254,7 +267,8 @@
 0,
 13
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2456840003"
+"twUrl": "https://p-bandai.com/tw/item/A2456840003",
+"page": "re100-item-1000131829"
 },
 {
 "id": "re100-14",
@@ -271,7 +285,8 @@
 "sprite": [
 0,
 14
-]
+],
+"page": "re100-01_2158"
 },
 {
 "id": "re100-15",
@@ -289,7 +304,8 @@
 0,
 15
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2443698006"
+"twUrl": "https://p-bandai.com/tw/item/A2443698006",
+"page": "re100-item-1000129742"
 },
 {
 "id": "re100-16",
@@ -307,7 +323,8 @@
 "sprite": [
 0,
 16
-]
+],
+"page": "re100-01_2029"
 },
 {
 "id": "re100-17",
@@ -325,7 +342,8 @@
 0,
 17
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2435743003"
+"twUrl": "https://p-bandai.com/tw/item/A2435743003",
+"page": "re100-item-1000127258"
 },
 {
 "id": "re100-18",
@@ -343,7 +361,8 @@
 0,
 18
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2440866002"
+"twUrl": "https://p-bandai.com/tw/item/A2440866002",
+"page": "re100-item-1000127034"
 },
 {
 "id": "re100-19",
@@ -363,7 +382,8 @@
 "sprite": [
 0,
 19
-]
+],
+"page": "re100-01_1882"
 },
 {
 "id": "re100-20",
@@ -381,7 +401,8 @@
 "sprite": [
 0,
 20
-]
+],
+"page": "re100-01_1354"
 },
 {
 "id": "re100-21",
@@ -401,7 +422,8 @@
 ],
 "zhHK": "高達Mk-III 8號機",
 "zhCN": "高达Mk-III 8号机",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "re100-01_1383"
 },
 {
 "id": "re100-22",
@@ -419,7 +441,8 @@
 0,
 22
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2414832003"
+"twUrl": "https://p-bandai.com/tw/item/A2414832003",
+"page": "re100-item-1000122956"
 },
 {
 "id": "re100-23",
@@ -437,7 +460,8 @@
 "sprite": [
 0,
 23
-]
+],
+"page": "re100-01_1251"
 },
 {
 "id": "re100-24",
@@ -455,7 +479,8 @@
 0,
 24
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2387405005"
+"twUrl": "https://p-bandai.com/tw/item/A2387405005",
+"page": "re100-item-1000115723"
 },
 {
 "id": "re100-25",
@@ -472,7 +497,8 @@
 "sprite": [
 0,
 25
-]
+],
+"page": "re100-01_1922"
 },
 {
 "id": "re100-26",
@@ -490,7 +516,8 @@
 "sprite": [
 0,
 26
-]
+],
+"page": "re100-01_1054"
 },
 {
 "id": "re100-27",
@@ -508,7 +535,8 @@
 0,
 27
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2346795001"
+"twUrl": "https://p-bandai.com/tw/item/A2346795001",
+"page": "re100-item-1000111478"
 },
 {
 "id": "re100-28",
@@ -527,7 +555,8 @@
 "sprite": [
 0,
 28
-]
+],
+"page": "re100-01_746"
 },
 {
 "id": "re100-29",
@@ -544,7 +573,8 @@
 "sprite": [
 0,
 29
-]
+],
+"page": "re100-01_4031"
 },
 {
 "id": "re100-30",
@@ -562,7 +592,8 @@
 "sprite": [
 0,
 30
-]
+],
+"page": "re100-01_540"
 },
 {
 "id": "re100-31",
@@ -582,7 +613,8 @@
 "sprite": [
 0,
 31
-]
+],
+"page": "re100-01_352"
 },
 {
 "id": "re100-32",
@@ -603,7 +635,8 @@
 ],
 "zhHK": "高達試作4號機 格貝拉",
 "zhCN": "高达试作4号机 格贝拉",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "re100-01_316"
 },
 {
 "id": "re100-33",
@@ -624,7 +657,8 @@
 ],
 "zhHK": "高達Mk-III",
 "zhCN": "高达Mk-III",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "re100-01_265"
 },
 {
 "id": "re100-34",
@@ -644,7 +678,8 @@
 "sprite": [
 0,
 34
-]
+],
+"page": "re100-01_187"
 }
 ],
 "sprite": {

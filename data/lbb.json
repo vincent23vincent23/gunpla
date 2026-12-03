@@ -19,7 +19,8 @@
 0,
 0
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2537400001"
+"twUrl": "https://p-bandai.com/tw/item/A2537400001",
+"page": "lbb-item-1000147614"
 },
 {
 "id": "lbb-001",
@@ -37,7 +38,8 @@
 "sprite": [
 0,
 1
-]
+],
+"page": "lbb-01_2724"
 },
 {
 "id": "lbb-002",
@@ -54,7 +56,8 @@
 "sprite": [
 0,
 2
-]
+],
+"page": "lbb-01_2464"
 },
 {
 "id": "lbb-003",
@@ -72,7 +75,8 @@
 0,
 3
 ],
-"nextReprint": "2027-02"
+"nextReprint": "2027-02",
+"page": "lbb-01_1973"
 },
 {
 "id": "lbb-004",
@@ -89,7 +93,8 @@
 "sprite": [
 0,
 4
-]
+],
+"page": "lbb-01_1229"
 },
 {
 "id": "lbb-005",
@@ -106,7 +111,8 @@
 "sprite": [
 0,
 5
-]
+],
+"page": "lbb-01_1155"
 },
 {
 "id": "lbb-006",
@@ -126,7 +132,8 @@
 ],
 "zhHK": "Versal 騎士高達［金屬］",
 "zhCN": "Versal 骑士高达［金属］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_1122"
 },
 {
 "id": "lbb-007",
@@ -144,7 +151,8 @@
 "sprite": [
 0,
 7
-]
+],
+"page": "lbb-01_1912"
 },
 {
 "id": "lbb-008",
@@ -162,7 +170,8 @@
 "sprite": [
 0,
 8
-]
+],
+"page": "lbb-01_1077"
 },
 {
 "id": "lbb-009",
@@ -180,7 +189,8 @@
 "sprite": [
 0,
 9
-]
+],
+"page": "lbb-01_999"
 },
 {
 "id": "lbb-010",
@@ -197,7 +207,8 @@
 "sprite": [
 0,
 10
-]
+],
+"page": "lbb-01_4048"
 },
 {
 "id": "lbb-011",
@@ -214,7 +225,8 @@
 "sprite": [
 0,
 11
-]
+],
+"page": "lbb-01_4823"
 },
 {
 "id": "lbb-012",
@@ -232,7 +244,8 @@
 "sprite": [
 0,
 12
-]
+],
+"page": "lbb-01_559"
 },
 {
 "id": "lbb-013",
@@ -249,7 +262,8 @@
 "sprite": [
 0,
 13
-]
+],
+"page": "lbb-01_3974"
 },
 {
 "id": "lbb-014",
@@ -270,7 +284,8 @@
 ],
 "zhHK": "Versal 騎士高達",
 "zhCN": "Versal 骑士高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_392"
 },
 {
 "id": "lbb-015",
@@ -290,7 +305,8 @@
 ],
 "zhHK": "全裝甲騎士高達（傳說的巨人篇 Ver.）",
 "zhCN": "全装甲骑士高达（传说的巨人篇 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_3959"
 },
 {
 "id": "lbb-016",
@@ -308,7 +324,8 @@
 "sprite": [
 0,
 16
-]
+],
+"page": "lbb-01_254"
 },
 {
 "id": "lbb-017",
@@ -326,7 +343,8 @@
 "sprite": [
 0,
 17
-]
+],
+"page": "lbb-01_198"
 },
 {
 "id": "lbb-018",
@@ -343,7 +361,8 @@
 "sprite": [
 0,
 18
-]
+],
+"page": "lbb-01_3940"
 },
 {
 "id": "lbb-019",
@@ -364,7 +383,8 @@
 ],
 "zhHK": "全裝甲騎士高達",
 "zhCN": "全装甲骑士高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_142"
 },
 {
 "id": "lbb-020",
@@ -384,7 +404,8 @@
 ],
 "zhHK": "騎士獨角獸高達（獸化模式 終極決戰 Ver.）",
 "zhCN": "骑士独角兽高达（兽化模式 终极决战 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_3921"
 },
 {
 "id": "lbb-021",
@@ -401,7 +422,8 @@
 "sprite": [
 0,
 21
-]
+],
+"page": "lbb-01_3903"
 },
 {
 "id": "lbb-022",
@@ -422,7 +444,8 @@
 ],
 "zhHK": "騎士獨角獸高達",
 "zhCN": "骑士独角兽高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_5897"
 },
 {
 "id": "lbb-023",
@@ -439,7 +462,8 @@
 "sprite": [
 0,
 23
-]
+],
+"page": "lbb-01_3874"
 },
 {
 "id": "lbb-024",
@@ -459,7 +483,8 @@
 24
 ],
 "zhHK": "突擊劉備高達",
-"zhCN": "强袭刘备高达"
+"zhCN": "强袭刘备高达",
+"page": "lbb-01_5820"
 },
 {
 "id": "lbb-025",
@@ -477,7 +502,8 @@
 "sprite": [
 0,
 25
-]
+],
+"page": "lbb-01_5790"
 },
 {
 "id": "lbb-026",
@@ -498,7 +524,8 @@
 ],
 "zhHK": "魔龍劍士零式高達",
 "zhCN": "魔龙剑士零式高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_1800"
 },
 {
 "id": "lbb-027",
@@ -516,7 +543,8 @@
 "sprite": [
 0,
 27
-]
+],
+"page": "lbb-01_3058"
 },
 {
 "id": "lbb-028",
@@ -537,7 +565,8 @@
 ],
 "zhHK": "Command 高達",
 "zhCN": "Command 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_1795"
 },
 {
 "id": "lbb-029",
@@ -555,7 +584,8 @@
 "sprite": [
 0,
 29
-]
+],
+"page": "lbb-01_1793"
 },
 {
 "id": "lbb-030",
@@ -576,7 +606,8 @@
 ],
 "zhHK": "騎士高達",
 "zhCN": "骑士高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "lbb-01_1790"
 }
 ],
 "sprite": {

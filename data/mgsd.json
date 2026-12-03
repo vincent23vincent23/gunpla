@@ -19,7 +19,8 @@
 "sprite": [
 0,
 0
-]
+],
+"page": "mgsd-01_7379"
 },
 {
 "id": "mgsd-01",
@@ -40,7 +41,8 @@
 "zhHK": "飛翼高達零式 EW［結構塗裝／黑色］",
 "zhCN": "飞翼高达零式 EW［结构涂装／黑色］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2845076001"
+"twUrl": "https://p-bandai.com/tw/item/A2845076001",
+"page": "mgsd-item-1000253283"
 },
 {
 "id": "mgsd-02",
@@ -63,7 +65,8 @@
 "sprite": [
 0,
 2
-]
+],
+"page": "mgsd-01_7135"
 },
 {
 "id": "mgsd-03",
@@ -83,7 +86,8 @@
 ],
 "zhHK": "飛翼高達零式 EW［透明配色］",
 "zhCN": "飞翼高达零式 EW［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_7308"
 },
 {
 "id": "mgsd-04",
@@ -111,7 +115,8 @@
 ],
 "zhHK": "命運高達",
 "zhCN": "命运高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_6881"
 },
 {
 "id": "mgsd-05",
@@ -136,7 +141,8 @@
 ],
 "zhHK": "風靈高達",
 "zhCN": "风灵高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_5962"
 },
 {
 "id": "mgsd-06",
@@ -156,7 +162,8 @@
 ],
 "zhHK": "巴巴托斯高達［鐵血鍍膜］",
 "zhCN": "巴巴托斯高达［铁血镀膜］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_6739"
 },
 {
 "id": "mgsd-07",
@@ -178,7 +185,8 @@
 ],
 "zhHK": "飛翼高達零式 EW",
 "zhCN": "飞翼高达零式 EW",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_5377"
 },
 {
 "id": "mgsd-08",
@@ -198,7 +206,8 @@
 ],
 "zhHK": "自由高達［透明配色］",
 "zhCN": "自由高达［透明配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_5332"
 },
 {
 "id": "mgsd-09",
@@ -224,7 +233,8 @@
 ],
 "zhHK": "巴巴托斯高達",
 "zhCN": "巴巴托斯高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_4994"
 },
 {
 "id": "mgsd-10",
@@ -251,7 +261,8 @@
 ],
 "zhHK": "自由高達",
 "zhCN": "自由高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "mgsd-01_4293"
 }
 ],
 "sprite": {

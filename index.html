@@ -197,6 +197,8 @@ dd .soon{color:var(--readout);font-weight:600}
 dd .na{color:var(--muted);opacity:.8}
 .note{font-size:11.5px;color:var(--muted);line-height:1.45}
 .card a{color:var(--link);font-size:12px}
+.card .name a.kitlink,td a.kitlink{color:inherit;font-size:inherit;text-decoration:none}
+.card .name a.kitlink:hover,td a.kitlink:hover{text-decoration:underline;text-decoration-color:var(--accent)}
 .card .buy{display:inline-flex;align-items:center;gap:6px;padding:5px 12px 5px 10px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;text-decoration:none;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%)}
 .card .buy small{font-weight:400;opacity:.85}
 .card .buy:hover{filter:brightness(1.1)}
@@ -401,28 +403,28 @@ footer a{color:var(--link)}
   const yen = p=> p? "¥"+p.toLocaleString("ja-JP") : "";
 
   const GRADES = {
-    pg:{label:"PG", file:"data/pg.json?v=20"},
-    rg:{label:"RG", file:"data/rg.json?v=12"},
-    mg:{label:"MG", file:"data/mg.json?v=23"},
-    mgex:{label:"MGEX", file:"data/mgex.json?v=10"},
-    hg:{label:"HG", file:"data/hg.json?v=37"},
-    mgsd:{label:"MGSD", file:"data/mgsd.json?v=6"},
-    mega:{label:"MEGA SIZE", file:"data/mega.json?v=1"},
-    fm:{label:"FM", file:"data/fm.json?v=7"},
-    re100:{label:"RE/100", file:"data/re100.json?v=8"},
-    eg:{label:"EG", file:"data/eg.json?v=6"},
-    ops:{label:"OPS", file:"data/ops.json?v=6"},
-    hirm:{label:"HiRM", file:"data/hirm.json?v=7"},
-    bb:{label:"BB戰士", file:"data/bb.json?v=10", num:"BB戰士 編號"},
-    lbb:{label:"LEGEND BB", file:"data/lbb.json?v=1", num:"BB戰士 編號"},
-    sdcs:{label:"SDCS", file:"data/sdcs.json?v=9"},
-    sdex:{label:"SDEX", file:"data/sdex.json?v=7", num:"SDEX 編號"},
-    sdw:{label:"SDW HEROES", file:"data/sdw.json?v=7"},
-    sangoku:{label:"三國創傑傳", file:"data/sangoku.json?v=7"},
-    sdgg:{label:"SD G世代", file:"data/sdgg.json?v=7", num:"G世代 編號"},
-    sdother:{label:"其他 SD", file:"data/sdother.json?v=7"},
-    decal:{label:"鋼彈水貼紙", file:"data/decal.json?v=4", num:"水貼紙 編號"},
-    reprint:{label:"再版情報", file:"data/reprint.json?v=8"}
+    pg:{label:"PG", file:"data/pg.json?v=21"},
+    rg:{label:"RG", file:"data/rg.json?v=13"},
+    mg:{label:"MG", file:"data/mg.json?v=24"},
+    mgex:{label:"MGEX", file:"data/mgex.json?v=11"},
+    hg:{label:"HG", file:"data/hg.json?v=38"},
+    mgsd:{label:"MGSD", file:"data/mgsd.json?v=7"},
+    mega:{label:"MEGA SIZE", file:"data/mega.json?v=2"},
+    fm:{label:"FM", file:"data/fm.json?v=8"},
+    re100:{label:"RE/100", file:"data/re100.json?v=9"},
+    eg:{label:"EG", file:"data/eg.json?v=7"},
+    ops:{label:"OPS", file:"data/ops.json?v=7"},
+    hirm:{label:"HiRM", file:"data/hirm.json?v=8"},
+    bb:{label:"BB戰士", file:"data/bb.json?v=11", num:"BB戰士 編號"},
+    lbb:{label:"LEGEND BB", file:"data/lbb.json?v=2", num:"BB戰士 編號"},
+    sdcs:{label:"SDCS", file:"data/sdcs.json?v=10"},
+    sdex:{label:"SDEX", file:"data/sdex.json?v=8", num:"SDEX 編號"},
+    sdw:{label:"SDW HEROES", file:"data/sdw.json?v=8"},
+    sangoku:{label:"三國創傑傳", file:"data/sangoku.json?v=8"},
+    sdgg:{label:"SD G世代", file:"data/sdgg.json?v=8", num:"G世代 編號"},
+    sdother:{label:"其他 SD", file:"data/sdother.json?v=8"},
+    decal:{label:"鋼彈水貼紙", file:"data/decal.json?v=5", num:"水貼紙 編號"},
+    reprint:{label:"再版情報", file:"data/reprint.json?v=9"}
   };
   // other regions' Chinese names, shown small after the Taiwan name
   function altNames(d){
@@ -551,6 +553,7 @@ footer a{color:var(--link)}
   }
 
   // Shopee affiliate links (data/shopee.json): cheapest in-stock listing from a vetted seller.
+  const KITBASE="https://vincent23vincent23.github.io/gunpla/kit/";   // one static page per kit (tools/build_static.py), for search engines and sharing
   let SHOPEE={}, VIDEOS={};
   // 阿蛋哥Z unboxing videos for this kit (data/shop/videos.json, keyed by kit URL or "ja:" + name); the videos carry YouTube Shopping tags
   function videoLinks(d){ const vs=VIDEOS[d.url||("ja:"+d.ja)]; if(!vs||!vs.length) return "";
@@ -574,7 +577,7 @@ footer a{color:var(--link)}
           <span class="b" style="--sw:var(--muted)">${KIND[d.kind]}</span>
           ${d.nextReprint?`<span class="b next">${fmtYM(d.nextReprint)} ${d.channel==="pb"?"出貨":"再版"}</span>`:""}
         </div>
-        <h3 class="name">${esc(d.zh)}${altNames(d)}</h3>
+        <h3 class="name">${d.page?`<a class="kitlink" href="${KITBASE}${esc(d.page)}.html">${esc(d.zh)}</a>`:esc(d.zh)}${altNames(d)}</h3>
         <div class="ja">${esc(d.ja)}</div>
         <div class="meta">${esc(d.series)}</div>
         <dl class="facts">
@@ -595,7 +598,7 @@ footer a{color:var(--link)}
       ${rows.map(d=>{const ch=CH[d.channel];const {last,next}=reprintCell(d);return `<tr>
         <td class="tn">${thumbImg(d,false)}</td>
         <td class="m">${esc(d.no||"")}</td>
-        <td><b>${esc(d.zh)}</b>${altNames(d)}<span class="ja">${esc(d.ja)}</span></td>
+        <td><b>${d.page?`<a class="kitlink" href="${KITBASE}${esc(d.page)}.html">${esc(d.zh)}</a>`:esc(d.zh)}</b>${altNames(d)}<span class="ja">${esc(d.ja)}</span></td>
         <td class="m">${esc(d.model||"")}</td>
         <td><span class="b fill" style="--sw:${ch.color};--swi:${ch.ink||"var(--paper)"}">${ch.short}</span></td>
         <td>${KIND[d.kind]}</td>

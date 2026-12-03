@@ -18,7 +18,8 @@
 "sprite": [
 0,
 0
-]
+],
+"page": "sdother-01_2747"
 },
 {
 "id": "sdother-001",
@@ -35,7 +36,8 @@
 "sprite": [
 0,
 1
-]
+],
+"page": "sdother-01_2589"
 },
 {
 "id": "sdother-002",
@@ -52,7 +54,8 @@
 "sprite": [
 0,
 2
-]
+],
+"page": "sdother-01_2481"
 },
 {
 "id": "sdother-003",
@@ -70,7 +73,8 @@
 "sprite": [
 0,
 3
-]
+],
+"page": "sdother-01_2294"
 },
 {
 "id": "sdother-004",
@@ -87,7 +91,8 @@
 "sprite": [
 0,
 4
-]
+],
+"page": "sdother-01_2085"
 },
 {
 "id": "sdother-005",
@@ -104,7 +109,8 @@
 "sprite": [
 0,
 5
-]
+],
+"page": "sdother-01_1411"
 },
 {
 "id": "sdother-006",
@@ -121,7 +127,8 @@
 "sprite": [
 0,
 6
-]
+],
+"page": "sdother-01_385"
 },
 {
 "id": "sdother-007",
@@ -141,7 +148,8 @@
 ],
 "zhHK": "S×D×G高達",
 "zhCN": "S×D×G高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_292"
 },
 {
 "id": "sdother-008",
@@ -161,7 +169,8 @@
 ],
 "zhHK": "星光勝利高達",
 "zhCN": "星光胜利高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_277"
 },
 {
 "id": "sdother-009",
@@ -181,7 +190,8 @@
 ],
 "zhHK": "勝利高達",
 "zhCN": "胜利高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_232"
 },
 {
 "id": "sdother-010",
@@ -201,7 +211,8 @@
 ],
 "zhHK": "Chibi 戰士 聖龍騎士零式高達 Jr.",
 "zhCN": "Chibi 战士 圣龙骑士零式高达 Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4149"
 },
 {
 "id": "sdother-011",
@@ -221,7 +232,8 @@
 ],
 "zhHK": "Chibi 戰士 水晶戰士 高達 Commanders",
 "zhCN": "Chibi 战士 水晶战士 高达 Commanders",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4148"
 },
 {
 "id": "sdother-012",
@@ -241,7 +253,8 @@
 ],
 "zhHK": "Chibi 戰士 水晶戰士 高達 Formulas",
 "zhCN": "Chibi 战士 水晶战士 高达 Formulas",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4147"
 },
 {
 "id": "sdother-013",
@@ -261,7 +274,8 @@
 ],
 "zhHK": "Chibi 戰士 水晶戰士 高達 Knights",
 "zhCN": "Chibi 战士 水晶战士 高达 Knights",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4146"
 },
 {
 "id": "sdother-014",
@@ -281,7 +295,8 @@
 ],
 "zhHK": "Chibi 戰士 殿樣高達EX Jr.",
 "zhCN": "Chibi 战士 殿样高达EX Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4145"
 },
 {
 "id": "sdother-015",
@@ -301,7 +316,8 @@
 ],
 "zhHK": "Chibi 戰士 隊長 Neo 高達 Jr.",
 "zhCN": "Chibi 战士 队长 Neo 高达 Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4143"
 },
 {
 "id": "sdother-016",
@@ -318,7 +334,8 @@
 "sprite": [
 0,
 16
-]
+],
+"page": "sdother-01_4142"
 },
 {
 "id": "sdother-017",
@@ -335,7 +352,8 @@
 "sprite": [
 0,
 17
-]
+],
+"page": "sdother-01_4141"
 },
 {
 "id": "sdother-018",
@@ -355,7 +373,8 @@
 ],
 "zhHK": "Chibi 戰士 騎士高達GP03 Jr.",
 "zhCN": "Chibi 战士 骑士高达GP03 Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4140"
 },
 {
 "id": "sdother-019",
@@ -375,7 +394,8 @@
 ],
 "zhHK": "Chibi 戰士 Star 高達GP01 Jr.",
 "zhCN": "Chibi 战士 Star 高达GP01 Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4139"
 },
 {
 "id": "sdother-020",
@@ -395,7 +415,8 @@
 ],
 "zhHK": "Chibi 戰士 騎士高達GP01 Jr.",
 "zhCN": "Chibi 战士 骑士高达GP01 Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4138"
 },
 {
 "id": "sdother-021",
@@ -415,7 +436,8 @@
 ],
 "zhHK": "Chibi 戰士 隊長高達FF Jr.",
 "zhCN": "Chibi 战士 队长高达FF Jr.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_4137"
 },
 {
 "id": "sdother-022",
@@ -432,7 +454,8 @@
 "sprite": [
 0,
 22
-]
+],
+"page": "sdother-01_4136"
 },
 {
 "id": "sdother-023",
@@ -449,7 +472,8 @@
 "sprite": [
 0,
 23
-]
+],
+"page": "sdother-01_4135"
 },
 {
 "id": "sdother-024",
@@ -466,7 +490,8 @@
 "sprite": [
 0,
 24
-]
+],
+"page": "sdother-01_3746"
 },
 {
 "id": "sdother-025",
@@ -483,7 +508,8 @@
 "sprite": [
 0,
 25
-]
+],
+"page": "sdother-01_3497"
 },
 {
 "id": "sdother-026",
@@ -503,7 +529,8 @@
 ],
 "zhHK": "Grappler 老虎",
 "zhCN": "Grappler 老虎",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_3285"
 },
 {
 "id": "sdother-027",
@@ -520,7 +547,8 @@
 "sprite": [
 0,
 27
-]
+],
+"page": "sdother-01_3224"
 },
 {
 "id": "sdother-028",
@@ -537,7 +565,8 @@
 "sprite": [
 0,
 28
-]
+],
+"page": "sdother-01_3202"
 },
 {
 "id": "sdother-029",
@@ -555,7 +584,8 @@
 0,
 29
 ],
-"zhHK": "嵐之騎士多爾基斯"
+"zhHK": "嵐之騎士多爾基斯",
+"page": "sdother-01_3191"
 },
 {
 "id": "sdother-030",
@@ -572,7 +602,8 @@
 "sprite": [
 0,
 30
-]
+],
+"page": "sdother-01_3114"
 },
 {
 "id": "sdother-031",
@@ -589,7 +620,8 @@
 "sprite": [
 0,
 31
-]
+],
+"page": "sdother-01_3061"
 },
 {
 "id": "sdother-032",
@@ -608,7 +640,8 @@
 32
 ],
 "zhHK": "Zapper 渣古",
-"zhCN": "Zapper 扎古"
+"zhCN": "Zapper 扎古",
+"page": "sdother-01_2998"
 },
 {
 "id": "sdother-033",
@@ -628,7 +661,8 @@
 ],
 "zhHK": "隊長高達",
 "zhCN": "队长高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdother-01_2987"
 },
 {
 "id": "sdother-034",
@@ -645,7 +679,8 @@
 "sprite": [
 0,
 34
-]
+],
+"page": "sdother-01_4456"
 },
 {
 "id": "sdother-035",
@@ -662,7 +697,8 @@
 "sprite": [
 0,
 35
-]
+],
+"page": "sdother-01_4455"
 }
 ],
 "sprite": {

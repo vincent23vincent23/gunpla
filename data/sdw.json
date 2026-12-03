@@ -19,7 +19,8 @@
 0,
 0
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2857425001"
+"twUrl": "https://p-bandai.com/tw/item/A2857425001",
+"page": "sdw-item-1000254424"
 },
 {
 "id": "sdw-001",
@@ -40,7 +41,8 @@
 ],
 "zhHK": "GF正義女神高達F型",
 "zhCN": "GF正义女神高达F型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_5472"
 },
 {
 "id": "sdw-002",
@@ -61,7 +63,8 @@
 ],
 "zhHK": "GF正義女神高達B型",
 "zhCN": "GF正义女神高达B型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_5471"
 },
 {
 "id": "sdw-003",
@@ -79,7 +82,8 @@
 "sprite": [
 0,
 3
-]
+],
+"page": "sdw-01_5470"
 },
 {
 "id": "sdw-004",
@@ -96,7 +100,8 @@
 "sprite": [
 0,
 4
-]
+],
+"page": "sdw-01_5347"
 },
 {
 "id": "sdw-005",
@@ -115,7 +120,8 @@
 "sprite": [
 0,
 5
-]
+],
+"page": "sdw-01_5087"
 },
 {
 "id": "sdw-006",
@@ -137,7 +143,8 @@
 "sprite": [
 0,
 6
-]
+],
+"page": "sdw-01_5077"
 },
 {
 "id": "sdw-007",
@@ -162,7 +169,8 @@
 ],
 "zhHK": "隱密風靈高達",
 "zhCN": "隐密风灵高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_5076"
 },
 {
 "id": "sdw-008",
@@ -183,7 +191,8 @@
 "sprite": [
 0,
 8
-]
+],
+"page": "sdw-01_5017"
 },
 {
 "id": "sdw-009",
@@ -206,7 +215,8 @@
 9
 ],
 "zhHK": "英雄再臨!復活的悟空脈衝高達＆三藏突擊自由高達套組",
-"zhCN": "英雄再临!复活的悟空脉冲高达＆三藏强袭自由高达套组"
+"zhCN": "英雄再临!复活的悟空脉冲高达＆三藏强袭自由高达套组",
+"page": "sdw-01_4995"
 },
 {
 "id": "sdw-010",
@@ -224,7 +234,8 @@
 0,
 10
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2628916003"
+"twUrl": "https://p-bandai.com/tw/item/A2628916003",
+"page": "sdw-item-1000193966"
 },
 {
 "id": "sdw-011",
@@ -245,7 +256,8 @@
 "sprite": [
 0,
 11
-]
+],
+"page": "sdw-01_4336"
 },
 {
 "id": "sdw-012",
@@ -262,7 +274,8 @@
 "sprite": [
 0,
 12
-]
+],
+"page": "sdw-01_4634"
 },
 {
 "id": "sdw-013",
@@ -283,7 +296,8 @@
 "sprite": [
 0,
 13
-]
+],
+"page": "sdw-01_4312"
 },
 {
 "id": "sdw-014",
@@ -304,7 +318,8 @@
 "sprite": [
 0,
 14
-]
+],
+"page": "sdw-01_4294"
 },
 {
 "id": "sdw-015",
@@ -323,7 +338,8 @@
 15
 ],
 "zhHK": "孫權迷惘高達 赫炎翔虎",
-"zhCN": "孙权异端高达 赫炎翔虎"
+"zhCN": "孙权异端高达 赫炎翔虎",
+"page": "sdw-01_4220"
 },
 {
 "id": "sdw-016",
@@ -340,7 +356,8 @@
 "sprite": [
 0,
 16
-]
+],
+"page": "sdw-01_4217"
 },
 {
 "id": "sdw-017",
@@ -364,7 +381,8 @@
 ],
 "zhHK": "趙雲00高達 指揮官外裝",
 "zhCN": "赵云00高达 指挥官外装",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_4180"
 },
 {
 "id": "sdw-018",
@@ -381,7 +399,8 @@
 "sprite": [
 0,
 18
-]
+],
+"page": "sdw-01_4279"
 },
 {
 "id": "sdw-019",
@@ -401,7 +420,8 @@
 ],
 "zhHK": "克麗奧佩托拉卡碧尼",
 "zhCN": "克丽奥佩托拉卡碧尼",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_4278"
 },
 {
 "id": "sdw-020",
@@ -422,7 +442,8 @@
 "sprite": [
 0,
 20
-]
+],
+"page": "sdw-01_4173"
 },
 {
 "id": "sdw-021",
@@ -444,7 +465,8 @@
 ],
 "zhHK": "萊夫高達GP04",
 "zhCN": "莱夫高达GP04",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_4172"
 },
 {
 "id": "sdw-022",
@@ -468,7 +490,8 @@
 ],
 "zhHK": "術士神盾高達",
 "zhCN": "术士神盾高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_4162"
 },
 {
 "id": "sdw-023",
@@ -489,7 +512,8 @@
 "sprite": [
 0,
 23
-]
+],
+"page": "sdw-01_3774"
 },
 {
 "id": "sdw-024",
@@ -509,7 +533,8 @@
 ],
 "zhHK": "才藏δχ高達",
 "zhCN": "才藏δχ高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3773"
 },
 {
 "id": "sdw-025",
@@ -529,7 +554,8 @@
 ],
 "zhHK": "悟空脈衝高達 DX 套組 暗黑 Ver.",
 "zhCN": "悟空脉冲高达 DX 套组 暗黑 Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_4208"
 },
 {
 "id": "sdw-026",
@@ -549,7 +575,8 @@
 26
 ],
 "zhHK": "騎士突擊高達",
-"zhCN": "骑士强袭高达"
+"zhCN": "骑士强袭高达",
+"page": "sdw-01_3756"
 },
 {
 "id": "sdw-027",
@@ -569,7 +596,8 @@
 ],
 "zhHK": "羅賓漢高達AGE-2",
 "zhCN": "罗宾汉高达AGE-2",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3755"
 },
 {
 "id": "sdw-028",
@@ -589,7 +617,8 @@
 ],
 "zhHK": "凱撒傳說高達",
 "zhCN": "凯撒传说高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3748"
 },
 {
 "id": "sdw-029",
@@ -609,7 +638,8 @@
 ],
 "zhHK": "亞瑟高達Mk-III",
 "zhCN": "亚瑟高达Mk-III",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3745"
 },
 {
 "id": "sdw-030",
@@ -629,7 +659,8 @@
 ],
 "zhHK": "龍尊劉備獨角獸高達",
 "zhCN": "龙尊刘备独角兽高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3787"
 },
 {
 "id": "sdw-031",
@@ -649,7 +680,8 @@
 ],
 "zhHK": "齊天大聖悟空脈衝高達 鬥戰勝佛",
 "zhCN": "齐天大圣悟空脉冲高达 斗战胜佛",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3786"
 },
 {
 "id": "sdw-032",
@@ -670,7 +702,8 @@
 32
 ],
 "zhHK": "窮奇突擊自由高達",
-"zhCN": "穷奇强袭自由高达"
+"zhCN": "穷奇强袭自由高达",
+"page": "sdw-01_3681"
 },
 {
 "id": "sdw-033",
@@ -694,7 +727,8 @@
 ],
 "zhHK": "克麗奧佩托拉卡碧尼 黑暗面具Ver.",
 "zhCN": "克丽奥佩托拉卡碧尼 黑暗面具Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3643"
 },
 {
 "id": "sdw-034",
@@ -711,7 +745,8 @@
 "sprite": [
 0,
 34
-]
+],
+"page": "sdw-01_3527"
 },
 {
 "id": "sdw-035",
@@ -731,7 +766,8 @@
 ],
 "zhHK": "警官翠綠暴風高達DX套組",
 "zhCN": "警官翠绿暴风高达DX套组",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3526"
 },
 {
 "id": "sdw-036",
@@ -755,7 +791,8 @@
 ],
 "zhHK": "信長次代高達 暗黑面具Ver.",
 "zhCN": "信长次代高达 暗黑面具Ver.",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3525"
 },
 {
 "id": "sdw-037",
@@ -777,7 +814,8 @@
 ],
 "zhHK": "亞森X高達",
 "zhCN": "亚森X高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3518"
 },
 {
 "id": "sdw-038",
@@ -799,7 +837,8 @@
 ],
 "zhHK": "悟空脈衝高達 DX套組",
 "zhCN": "悟空脉冲高达 DX套组",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3517"
 },
 {
 "id": "sdw-039",
@@ -816,7 +855,8 @@
 "sprite": [
 0,
 39
-]
+],
+"page": "sdw-01_3639"
 },
 {
 "id": "sdw-040",
@@ -838,7 +878,8 @@
 ],
 "zhHK": "曹操飛翼高達 倚聖之裝",
 "zhCN": "曹操飞翼高达 倚圣之装",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3507"
 },
 {
 "id": "sdw-041",
@@ -859,7 +900,8 @@
 ],
 "zhHK": "佐助δ高達",
 "zhCN": "佐助δ高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3402"
 },
 {
 "id": "sdw-042",
@@ -877,7 +919,8 @@
 "sprite": [
 0,
 42
-]
+],
+"page": "sdw-01_3401"
 },
 {
 "id": "sdw-043",
@@ -894,7 +937,8 @@
 "sprite": [
 0,
 43
-]
+],
+"page": "sdw-01_3404"
 },
 {
 "id": "sdw-044",
@@ -914,7 +958,8 @@
 ],
 "zhHK": "班傑明V2高達",
 "zhCN": "班杰明V2高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3403"
 },
 {
 "id": "sdw-045",
@@ -934,7 +979,8 @@
 ],
 "zhHK": "警官翠綠暴風高達",
 "zhCN": "警官翠绿暴风高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3407"
 },
 {
 "id": "sdw-046",
@@ -956,7 +1002,8 @@
 ],
 "zhHK": "信長次代高達",
 "zhCN": "信长次代高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3406"
 },
 {
 "id": "sdw-047",
@@ -981,7 +1028,8 @@
 ],
 "zhHK": "悟空脈衝高達",
 "zhCN": "悟空脉冲高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "sdw-01_3405"
 }
 ],
 "sprite": {

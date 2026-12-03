@@ -20,7 +20,8 @@
 0
 ],
 "zhHK": "超銀河製作突擊高達［帕拉夫斯基粒子透明］",
-"zhCN": "超银河制作强袭高达［帕拉夫斯基粒子透明］"
+"zhCN": "超银河制作强袭高达［帕拉夫斯基粒子透明］",
+"page": "eg-01_7516"
 },
 {
 "id": "eg-01",
@@ -40,7 +41,8 @@
 ],
 "zhHK": "ν高達［浮世繪外盒 Ver.］",
 "zhCN": "ν高达［浮世绘外盒 Ver.］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_7397"
 },
 {
 "id": "eg-02",
@@ -60,7 +62,8 @@
 ],
 "zhHK": "飛翼高達［浮世繪外盒 Ver.］",
 "zhCN": "飞翼高达［浮世绘外盒 Ver.］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_7105"
 },
 {
 "id": "eg-03",
@@ -79,7 +82,8 @@
 3
 ],
 "zhHK": "突擊高達［浮世繪外盒 Ver.］",
-"zhCN": "强袭高达［浮世绘外盒 Ver.］"
+"zhCN": "强袭高达［浮世绘外盒 Ver.］",
+"page": "eg-01_7104"
 },
 {
 "id": "eg-04",
@@ -99,7 +103,8 @@
 ],
 "zhHK": "RX-78-2 高達［浮世繪外盒 Ver.］",
 "zhCN": "RX-78-2 高达［浮世绘外盒 Ver.］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_7103"
 },
 {
 "id": "eg-05",
@@ -120,7 +125,8 @@
 "zhHK": "ν高達＆感應砲［再生循環配色／霓虹綠］無紙包裝",
 "zhCN": "ν高达＆感应炮［再生循环配色／霓虹绿］无纸包装",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2857396001"
+"twUrl": "https://p-bandai.com/tw/item/A2857396001",
+"page": "eg-item-1000247328"
 },
 {
 "id": "eg-06",
@@ -139,7 +145,8 @@
 6
 ],
 "zhHK": "超銀河製作突擊高達［自由上色模型］",
-"zhCN": "超银河制作强袭高达［自由上色模型］"
+"zhCN": "超银河制作强袭高达［自由上色模型］",
+"page": "eg-01_7054"
 },
 {
 "id": "eg-07",
@@ -164,7 +171,8 @@
 ],
 "zhHK": "飛翼高達",
 "zhCN": "飞翼高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_6753"
 },
 {
 "id": "eg-08",
@@ -185,7 +193,8 @@
 ],
 "zhHK": "ν高達（阿克西斯震撼形象配色）",
 "zhCN": "ν高达（阿克西斯震撼形象配色）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_6745"
 },
 {
 "id": "eg-09",
@@ -206,7 +215,8 @@
 ],
 "zhHK": "RX-78F00/E 高達用 配件套組（EX-001 玻璃羽翼裝備）",
 "zhCN": "RX-78F00/E 高达用 配件套组（EX-001 玻璃羽翼装备）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_5585"
 },
 {
 "id": "eg-10",
@@ -227,7 +237,8 @@
 ],
 "zhHK": "RX-78F00/E 高達",
 "zhCN": "RX-78F00/E 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_5584"
 },
 {
 "id": "eg-11",
@@ -247,7 +258,8 @@
 11
 ],
 "zhHK": "嫣紅突擊高達",
-"zhCN": "嫣红强袭高达"
+"zhCN": "嫣红强袭高达",
+"page": "eg-01_5440"
 },
 {
 "id": "eg-12",
@@ -267,7 +279,8 @@
 ],
 "zhHK": "RX-78-2 高達［復古配色］",
 "zhCN": "RX-78-2 高达［复古配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_5218"
 },
 {
 "id": "eg-13",
@@ -287,7 +300,8 @@
 ],
 "zhHK": "燦陽高達 試作壹型",
 "zhCN": "灿阳高达 试作壹型",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_5105"
 },
 {
 "id": "eg-14",
@@ -307,7 +321,8 @@
 14
 ],
 "zhHK": "超銀河製作突擊高達",
-"zhCN": "超银河制作强袭高达"
+"zhCN": "超银河制作强袭高达",
+"page": "eg-01_4993"
 },
 {
 "id": "eg-15",
@@ -327,7 +342,8 @@
 ],
 "zhHK": "燦陽高達",
 "zhCN": "灿阳高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_4992"
 },
 {
 "id": "eg-16",
@@ -347,7 +363,8 @@
 ],
 "zhHK": "RX-78-2 高達［再生循環配色／霓虹藍］",
 "zhCN": "RX-78-2 高达［再生循环配色／霓虹蓝］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_5045"
 },
 {
 "id": "eg-17",
@@ -367,7 +384,8 @@
 ],
 "zhHK": "ν高達［自由上色模型］",
 "zhCN": "ν高达［自由上色模型］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_4974"
 },
 {
 "id": "eg-18",
@@ -383,7 +401,8 @@
 "url": "https://www.toy-people.com/?p=75718",
 "channelNote": "日本 7-ELEVEN 限定",
 "zhHK": "突擊高達（7-ELEVEN 限定配色）",
-"zhCN": "强袭高达（7-ELEVEN 限定配色）"
+"zhCN": "强袭高达（7-ELEVEN 限定配色）",
+"page": "eg-x323a9988"
 },
 {
 "id": "eg-19",
@@ -404,7 +423,8 @@
 ],
 "zhHK": "RX-78-2 高達［經典配色］",
 "zhCN": "RX-78-2 高达［经典配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_4249"
 },
 {
 "id": "eg-20",
@@ -423,7 +443,8 @@
 19
 ],
 "zhHK": "突擊高達［自由上色模型］",
-"zhCN": "强袭高达［自由上色模型］"
+"zhCN": "强袭高达［自由上色模型］",
+"page": "eg-01_4211"
 },
 {
 "id": "eg-21",
@@ -443,7 +464,8 @@
 ],
 "zhHK": "RX-78-2 高達［高達基地配色］",
 "zhCN": "RX-78-2 高达［高达基地配色］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_4202"
 },
 {
 "id": "eg-22",
@@ -463,7 +485,8 @@
 ],
 "zhHK": "ν高達",
 "zhCN": "ν高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_4082"
 },
 {
 "id": "eg-23",
@@ -484,7 +507,8 @@
 ],
 "zhHK": "RX-93ff ν高達",
 "zhCN": "RX-93ff ν高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_4191"
 },
 {
 "id": "eg-24",
@@ -507,7 +531,8 @@
 23
 ],
 "zhHK": "突擊高達",
-"zhCN": "强袭高达"
+"zhCN": "强袭高达",
+"page": "eg-01_3744"
 },
 {
 "id": "eg-25",
@@ -526,7 +551,8 @@
 24
 ],
 "zhHK": "突擊高達（輕量袋裝 Ver.）",
-"zhCN": "强袭高达（轻量袋装 Ver.）"
+"zhCN": "强袭高达（轻量袋装 Ver.）",
+"page": "eg-01_3788"
 },
 {
 "id": "eg-26",
@@ -546,7 +572,8 @@
 ],
 "zhHK": "RX-78-2 高達（全武裝組）",
 "zhCN": "RX-78-2 高达（全武装组）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_3632"
 },
 {
 "id": "eg-27",
@@ -566,7 +593,8 @@
 ],
 "zhHK": "RX-78 高達［自由上色模型］",
 "zhCN": "RX-78 高达［自由上色模型］",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_3583"
 },
 {
 "id": "eg-28",
@@ -591,7 +619,8 @@
 ],
 "zhHK": "RX-78-2 高達",
 "zhCN": "RX-78-2 高达",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_2984"
 },
 {
 "id": "eg-29",
@@ -611,7 +640,8 @@
 ],
 "zhHK": "RX-78-2 高達（輕量袋裝 Ver.）",
 "zhCN": "RX-78-2 高达（轻量袋装 Ver.）",
-"zhHKCN": true
+"zhHKCN": true,
+"page": "eg-01_3290"
 }
 ],
 "sprite": {
