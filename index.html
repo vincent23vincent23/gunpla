@@ -405,7 +405,7 @@ footer a{color:var(--link)}
     rg:{label:"RG", file:"data/rg.json?v=12"},
     mg:{label:"MG", file:"data/mg.json?v=23"},
     mgex:{label:"MGEX", file:"data/mgex.json?v=10"},
-    hg:{label:"HG", file:"data/hg.json?v=36"},
+    hg:{label:"HG", file:"data/hg.json?v=37"},
     mgsd:{label:"MGSD", file:"data/mgsd.json?v=6"},
     mega:{label:"MEGA SIZE", file:"data/mega.json?v=1"},
     fm:{label:"FM", file:"data/fm.json?v=7"},
@@ -557,8 +557,8 @@ footer a{color:var(--link)}
     const full=vs.filter(v=>!v.s), sh=vs.filter(v=>v.s);
     const a=(v,cls,txt)=>`<a class="${cls}" href="https://www.youtube.com/watch?v=${esc(v.v)}" target="_blank" rel="noopener" title="${esc(v.t||"")}">${txt}</a>`;
     return (full[0]?a(full[0],"yt","阿蛋哥開箱"):"")+(sh[0]?a(sh[0],"yt sh",full[0]?"Shorts":"阿蛋哥 Shorts"):""); }
-  function buyLink(d){ const x=SHOPEE[d.id]; if(!x||!x.url) return "";
-    return `<a class="buy" href="${esc(x.url)}" target="_blank" rel="sponsored noopener" title="${esc((x.shop?"賣場："+x.shop+" ":"")+(x.checked?"查價："+x.checked:""))}">蝦皮購買${x.price?` <small>NT$${Number(x.price).toLocaleString()}</small>`:""} ↗</a>`; }
+  function buyLink(d){ const x=SHOPEE[d.url||("ja:"+d.ja)]||SHOPEE[d.id]; if(!x||!x.url) return "";
+    return `<a class="buy" href="${esc(x.url)}" target="_blank" rel="sponsored noopener" title="${esc((x.shop?"賣場："+x.shop+" ":"")+(x.checked?"查價："+x.checked:""))}">蝦皮購買 ↗</a>`; }   // price kept in the data, not shown for now (user)
   function card(d){
     const ch=CH[d.channel]; const {last,next}=reprintCell(d);
     const notes=[d.reprints&&d.reprints.length>1&&("近年再版："+d.reprints.map(fmtYM).join("、")), d.lastReprintNote&&("再版備註："+d.lastReprintNote), d.nextReprintNote&&("下次："+d.nextReprintNote), d.note].filter(Boolean);
@@ -663,7 +663,7 @@ footer a{color:var(--link)}
 
   const cache={};
   fetch("data/shop/videos.json?v=1").then(r=>r.ok?r.json():{items:{}}).then(j=>{VIDEOS=j.items||{}; if(Object.keys(VIDEOS).length&&typeof DATA!=="undefined"&&DATA&&DATA.length) render();}).catch(()=>{});
-  fetch("data/shop/shopee.json?v=2").then(r=>r.ok?r.json():{items:{}}).then(j=>{SHOPEE=j.items||{}; if(Object.keys(SHOPEE).length&&typeof DATA!=="undefined"&&DATA&&DATA.length) render();}).catch(()=>{});
+  fetch("data/shop/shopee.json?v=3").then(r=>r.ok?r.json():{items:{}}).then(j=>{SHOPEE=j.items||{}; if(Object.keys(SHOPEE).length&&typeof DATA!=="undefined"&&DATA&&DATA.length) render();}).catch(()=>{});
   // A reprint month that has ended moves into 上次再版 on its own (Taiwan time), and the next announced month takes its place.
   const NOW_YM=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit"}).format(new Date()).slice(0,7);
   const endYM=m=>m.replace(/-Q(\d)$/,(_,q)=>"-"+String(q*3).padStart(2,"0"));

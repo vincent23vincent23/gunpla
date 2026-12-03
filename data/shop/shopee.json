@@ -1,4 +1,263 @@
-{"updated":"2026-12-02","items":{
-"hg-0850":{"url":"https://s.shopee.tw/50b5AjZBqB","shop":"弘萬吉","shopId":"7220423","checked":"2026-12-02"},
-"eg-28":{"url":"https://s.shopee.tw/5AuVN2YYVC","shop":"碧藍星","shopId":"255121812","checked":"2026-12-02"}
-}}
+{
+ "updated": "2026-12-03",
+ "items": {
+  "https://bandai-hobby.net/item/01_370/": {
+   "url": "https://s.shopee.tw/50b5AjZBqB",
+   "shop": "弘萬吉",
+   "shopId": "7220423",
+   "checked": "2026-12-02",
+   "kit": "RX-78-2 鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_2984/": {
+   "url": "https://s.shopee.tw/5AuVN2YYVC",
+   "shop": "碧藍星",
+   "shopId": "255121812",
+   "checked": "2026-12-02",
+   "kit": "RX-78-2 鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_1881/": {
+   "url": "https://s.shopee.tw/907FHdGHRo",
+   "price": 825,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HGUC 215 1/144 月鋼彈",
+   "sub": "glhg0533",
+   "kit": "月鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_2707/": {
+   "url": "https://s.shopee.tw/7Afb6OTvaE",
+   "price": 642,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HG THE ORIGIN 026 1/144 RX-78-02鋼彈 ORIGIN 5058929",
+   "sub": "glhg0406",
+   "kit": "RX-78-2 鋼彈 (GUNDAM THE ORIGIN Ver.)"
+  },
+  "https://bandai-hobby.net/item/01_2746/": {
+   "url": "https://s.shopee.tw/1qe4kdVLrV",
+   "price": 515,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HG 1/144 RX-78-2鋼彈[BEYOND GLOBAL] 貨號5058205",
+   "sub": "glhg0388",
+   "kit": "RX-78-2 鋼彈 [BEYOND GLOBAL]"
+  },
+  "https://bandai-hobby.net/item/01_2786/": {
+   "url": "https://s.shopee.tw/3qP98LMviZ",
+   "price": 580,
+   "shop": "熱血模型",
+   "checked": "2026-12-03",
+   "listing": "[熱血模型] BANDAI 萬代 鋼彈模型 1/144 HGCE 231 鋼彈SEED 無限正義鋼彈 HG",
+   "sub": "glhg0395",
+   "kit": "無限正義鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_2167/": {
+   "url": "https://s.shopee.tw/8AY8IKMjco",
+   "price": 580,
+   "shop": "",
+   "checked": "2026-12-03",
+   "listing": "現貨 萬代 HGCE #224 1/144鋼彈Seed Destiny 命運鋼彈 有光之翼 新生 ZGMF-X42S光翼",
+   "sub": "glhg0477",
+   "kit": "命運鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_5208/": {
+   "url": "https://s.shopee.tw/4qHgKDnBL9",
+   "price": 649,
+   "shop": "樂翻天",
+   "checked": "2026-12-03",
+   "listing": "[樂翻天](現貨)萬代 BANDAI 鋼彈 SEED FREEDOM HG 1/144 #251 無限正義鋼彈貳式 二式",
+   "sub": "glhg0135",
+   "kit": "無限正義鋼彈貳式"
+  },
+  "https://bandai-hobby.net/item/01_269/": {
+   "url": "https://s.shopee.tw/5fqnJm1p5n",
+   "price": 514,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HGBF 028 1/144 TRY 燃燒鋼彈 創鬥者 貨號5055437",
+   "sub": "glhg0900",
+   "kit": "TRY燃燒鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_1298/": {
+   "url": "https://s.shopee.tw/9zzmTl22aL",
+   "price": 450,
+   "shop": "鋼普拉",
+   "checked": "2026-12-03",
+   "listing": "【鋼普拉】現貨 BANDAI 第08MS小隊 HGUC 1/144 #210 RX-79G 陸戰型鋼彈 GRUOND",
+   "sub": "glhg0582",
+   "kit": "陸戰型鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_5361/": {
+   "url": "https://s.shopee.tw/4fyG7ydC95",
+   "price": 545,
+   "shop": "萬年坤彩",
+   "checked": "2026-12-03",
+   "listing": "萬年 坤彩 萬代 1/144 HG #255 鋼彈EX（復仇的安魂曲）Netflix 組裝模型",
+   "sub": "glhg0117",
+   "kit": "鋼彈EX（復仇的安魂曲）"
+  },
+  "https://bandai-hobby.net/item/01_4243/": {
+   "url": "https://s.shopee.tw/7VIRVCeRpY",
+   "price": 499,
+   "shop": "",
+   "checked": "2026-12-03",
+   "listing": "【現貨】萬代 BANDA 現貨 魔靈鋼彈 水星魔女 HG 1/144 水星的魔女",
+   "sub": "glhg0244",
+   "kit": "魔靈鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_437/": {
+   "url": "https://s.shopee.tw/AAJCg7zRia",
+   "price": 450,
+   "shop": "熱血模型",
+   "checked": "2026-12-03",
+   "listing": "[熱血模型] BANDAI 萬代 鋼彈模型 1/144 HGUC 193 鋼彈MK-II (幽谷仕樣) HG",
+   "sub": "glhg0823",
+   "kit": "鋼彈Mk-II（幽谷規格）"
+  },
+  "https://bandai-hobby.net/item/01_438/": {
+   "url": "https://s.shopee.tw/60TdiURHMB",
+   "price": 435,
+   "shop": "神通模型",
+   "checked": "2026-12-03",
+   "listing": "神通模型 鋼彈 BANDAI 1/144 HGUC#194 RX-178 鋼彈Mk-II (迪坦斯)",
+   "sub": "glhg0822",
+   "kit": "鋼彈Mk-Ⅱ (迪坦斯規格)"
+  },
+  "https://bandai-hobby.net/item/01_6874/": {
+   "url": "https://s.shopee.tw/1BONxd6IwT",
+   "price": 723,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HGCE 263 1/144 傳說鋼彈 ZGMF-X666S LEGEND 貨號5072003",
+   "sub": "glhg0051",
+   "kit": "傳說鋼彈"
+  },
+  "https://bandai-hobby.net/item/01_2174/": {
+   "url": "https://s.shopee.tw/4qHgKQm7lf",
+   "price": 588,
+   "shop": "鋼不辣商舖",
+   "checked": "2026-12-03",
+   "listing": "BANDAI 模型 HG 1/144 THE ORIGIN #024 夏亞專用薩克II 紅色彗星版 鋼不辣商舖",
+   "sub": "glhg0483",
+   "kit": "夏亞專用薩克II 紅色彗星 Ver."
+  },
+  "https://bandai-hobby.net/item/01_3669/": {
+   "url": "https://s.shopee.tw/50b6WoDqZp",
+   "price": 445,
+   "shop": "萬年坤彩",
+   "checked": "2026-12-03",
+   "listing": "萬年坤彩 萬代 1/144 HGUC #241 薩克Ⅱ MS-06 ZAKU II 組裝模型",
+   "sub": "glhg0276",
+   "kit": "薩克Ⅱ"
+  },
+  "https://bandai-hobby.net/item/01_2805/": {
+   "url": "https://s.shopee.tw/1BONxmkSZj",
+   "price": 412,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉BANDAI HGUC 234 1/144 MS-06S 夏亞專用薩克II 新生REVIVE 藍標 5060453",
+   "sub": "glhg0373",
+   "kit": "夏亞專用薩克Ⅱ"
+  },
+  "https://bandai-hobby.net/item/01_4381/": {
+   "url": "https://s.shopee.tw/20xUxL6O7l",
+   "price": 729,
+   "shop": "鋼不辣商舖",
+   "checked": "2026-12-03",
+   "listing": "鋼不辣商舖 HG 1/144 鋼加農 庫克羅斯・德安之島Ver. BANDAI 代理版 現貨",
+   "sub": "glhg0196",
+   "kit": "鋼加農 (庫克羅斯・德安之島Ver.)"
+  },
+  "https://bandai-hobby.net/item/01_5363/": {
+   "url": "https://s.shopee.tw/114xlWOEBy",
+   "price": 890,
+   "shop": "鋼普拉",
+   "checked": "2026-12-03",
+   "listing": "【鋼普拉】現貨 BANDAI 萬代 鋼彈SEED FREEDOM HG 1/144 #257 黑騎士神鷲小隊機 迦樓羅",
+   "sub": "glhg0115",
+   "kit": "黑騎士神鷲小隊機"
+  },
+  "https://bandai-hobby.net/item/01_5452/": {
+   "url": "https://s.shopee.tw/7fbrhnNfrH",
+   "price": 690,
+   "shop": "鋼普拉",
+   "checked": "2026-12-03",
+   "listing": "【鋼普拉】現貨 BANDAI 鋼彈 SEED FREEDOM HG 1/144 #260 茲寇克 阿斯蘭專用 無限正義",
+   "sub": "glhg0099",
+   "kit": "茲寇克(SEED FREEDOM Ver.)"
+  },
+  "https://bandai-hobby.net/item/01_668/": {
+   "url": "https://s.shopee.tw/4VepvzwM4S",
+   "price": 514,
+   "shop": "",
+   "checked": "2026-12-03",
+   "listing": "BANDAI HGUC 200 1/144 百式MSN-00100 HYAKU-SKIKI REVIVE 5059242",
+   "sub": "glhg0758",
+   "kit": "百式"
+  },
+  "https://bandai-hobby.net/item/01_5360/": {
+   "url": "https://s.shopee.tw/4qHgKdFiae",
+   "price": 500,
+   "shop": "萬年坤彩",
+   "checked": "2026-12-03",
+   "listing": "萬年 坤彩 萬代 1/144 HG #254 薩克Ⅱ F型 索拉利座機（復仇的安魂曲）Netflix",
+   "sub": "glhg0118",
+   "kit": "薩克Ⅱ F型 索拉利座機（復仇的安魂曲）"
+  },
+  "https://bandai-hobby.net/item/01_6873/": {
+   "url": "https://s.shopee.tw/8pnp60HY2r",
+   "price": 899,
+   "shop": "鳳山柴積店",
+   "checked": "2026-12-03",
+   "listing": "現貨！［鳳山柴積店］萬代 閃光的哈薩威 HG 古斯塔夫 卡爾00型 鋼彈組裝模型 BANDAI",
+   "sub": "glhg0049",
+   "kit": "古斯塔夫・卡爾00型"
+  },
+  "https://bandai-hobby.net/item/01_1649/": {
+   "url": "https://s.shopee.tw/9Kk5gwTKjX",
+   "price": 412,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HGUC 078 1/144 MSM-04 亞凱 ACGUY 貨號5059569",
+   "sub": "glhg1299",
+   "kit": "亞凱"
+  },
+  "https://bandai-hobby.net/item/01_354/": {
+   "url": "https://s.shopee.tw/6L6U7S4CMy",
+   "price": 350,
+   "shop": "模型屋",
+   "checked": "2026-12-03",
+   "listing": "【模型屋】現貨 BANDAI 鋼彈 HGUC 1/144 #190 RX-77-2 GUNCANNON 鋼加農 新生式樣",
+   "sub": "glhg0857",
+   "kit": "RX-77-2 鋼加農"
+  },
+  "https://bandai-hobby.net/item/01_1308/": {
+   "url": "https://s.shopee.tw/7fbrhvLP9e",
+   "price": 330,
+   "shop": "BRUCE",
+   "checked": "2026-12-03",
+   "listing": "現貨【BRUCE】萬代 HGAC #211 里歐 LEO 組裝模型",
+   "sub": "glhgd17",
+   "kit": "里歐"
+  },
+  "https://bandai-hobby.net/item/01_457/": {
+   "url": "https://s.shopee.tw/W8hAm8UM9",
+   "price": 514,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HGUC 195 1/144 丘貝雷 新生REVIVE 萬代藍標 貨號5058006",
+   "sub": "glhg0817",
+   "kit": "丘貝雷"
+  },
+  "https://bandai-hobby.net/item/01_7110/": {
+   "url": "https://s.shopee.tw/9zzmUFpF7C",
+   "price": 669,
+   "shop": "弘萬吉",
+   "checked": "2026-12-03",
+   "listing": "弘萬吉 BANDAI HGCE 269 1/144 古夫烈焰型（海涅・威斯坦弗斯專用機）貨號5074249",
+   "sub": "glhg0032",
+   "kit": "古夫烈焰型（海涅・威斯坦弗斯專用機）"
+  }
+ },
+ "_note": "Shopee affiliate links per kit, keyed by the kit's official URL (or 'ja:' + Japanese name). url = s.shopee.tw short link (sub_id gl<kit id>)."
+}

@@ -10462,7 +10462,7 @@
 58
 ],
 "uc": true,
-"sub": "uc",
+"sub": "origin",
 "nextReprintNote": "另公布 2027 年 2、5 月再版",
 "zhHK": "馬沙專用渣古II 紅色彗星 Ver.",
 "zhCN": "夏亚专用扎古II 红色彗星 Ver."
@@ -32757,7 +32757,7 @@
 [
 "uc",
 "HGUC",
-583
+582
 ],
 [
 "seed",
@@ -32817,7 +32817,7 @@
 [
 "origin",
 "HG ORIGIN／德安之島",
-63
+64
 ],
 [
 "tb",
