@@ -19,9 +19,9 @@
 0,
 0
 ],
+"page": "hirm-01_3771",
 "zhHK": "迷惘高達 紅色機 高出力型",
-"zhCN": "异端高达 红色机 高出力型",
-"page": "hirm-01_3771"
+"zhCN": "异端高达 红色机 高出力型"
 },
 {
 "id": "hirm-001",
@@ -39,10 +39,10 @@
 0,
 1
 ],
+"page": "hirm-01_2444",
 "zhHK": "神高達",
 "zhCN": "神高达",
-"zhHKCN": true,
-"page": "hirm-01_2444"
+"zhHKCN": true
 },
 {
 "id": "hirm-002",
@@ -60,9 +60,9 @@
 0,
 2
 ],
+"page": "hirm-01_2297",
 "zhHK": "迷惘高達 漆黑",
-"zhCN": "异端高达 漆黑",
-"page": "hirm-01_2297"
+"zhCN": "异端高达 漆黑"
 },
 {
 "id": "hirm-003",
@@ -80,10 +80,10 @@
 0,
 3
 ],
+"page": "hirm-01_2065",
 "zhHK": "飛翼高達 EW",
 "zhCN": "飞翼高达 EW",
-"zhHKCN": true,
-"page": "hirm-01_2065"
+"zhHKCN": true
 },
 {
 "id": "hirm-004",
@@ -101,9 +101,9 @@
 0,
 4
 ],
+"page": "hirm-01_1983",
 "zhHK": "迷惘高達 紅色機",
-"zhCN": "异端高达 红色机",
-"page": "hirm-01_1983"
+"zhCN": "异端高达 红色机"
 },
 {
 "id": "hirm-005",
@@ -121,10 +121,10 @@
 0,
 5
 ],
+"page": "hirm-01_1103",
 "zhHK": "飛翼高達零式 EW",
 "zhCN": "飞翼高达零式 EW",
-"zhHKCN": true,
-"page": "hirm-01_1103"
+"zhHKCN": true
 },
 {
 "id": "hirm-006",
@@ -142,10 +142,10 @@
 0,
 6
 ],
+"page": "hirm-01_850",
 "zhHK": "巴巴托斯高達 第6形態",
 "zhCN": "巴巴托斯高达 第6形态",
-"zhHKCN": true,
-"page": "hirm-01_850"
+"zhHKCN": true
 },
 {
 "id": "hirm-007",
@@ -163,10 +163,10 @@
 0,
 7
 ],
+"page": "hirm-01_522",
 "zhHK": "巴巴托斯高達",
 "zhCN": "巴巴托斯高达",
-"zhHKCN": true,
-"page": "hirm-01_522"
+"zhHKCN": true
 }
 ],
 "sprite": {

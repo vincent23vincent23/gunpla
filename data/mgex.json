@@ -20,9 +20,9 @@
 0,
 0
 ],
+"page": "mgex-01_7378",
 "zhHK": "全能突擊自由高達",
-"zhCN": "非凡强袭自由高达",
-"page": "mgex-01_7378"
+"zhCN": "非凡强袭自由高达"
 },
 {
 "id": "mgex-01",
@@ -40,9 +40,9 @@
 0,
 1
 ],
+"page": "mgex-item-1000251319",
 "zhHK": "突擊自由高達［機械內構透明］",
-"zhCN": "强袭自由高达［机械内构透明］",
-"page": "mgex-item-1000251319"
+"zhCN": "强袭自由高达［机械内构透明］"
 },
 {
 "id": "mgex-02",
@@ -60,9 +60,9 @@
 0,
 2
 ],
+"page": "mgex-01_7001",
 "zhHK": "突擊自由高達［TWILIGHT COATING］",
-"zhCN": "强袭自由高达［TWILIGHT COATING］",
-"page": "mgex-01_7001"
+"zhCN": "强袭自由高达［TWILIGHT COATING］"
 },
 {
 "id": "mgex-03",
@@ -84,9 +84,9 @@
 0,
 3
 ],
+"page": "mgex-01_4230",
 "zhHK": "突擊自由高達",
-"zhCN": "强袭自由高达",
-"page": "mgex-01_4230"
+"zhCN": "强袭自由高达"
 },
 {
 "id": "mgex-04",
@@ -105,10 +105,10 @@
 0,
 4
 ],
+"page": "mgex-01_3364",
 "zhHK": "獨角獸高達 Ver.TWC",
 "zhCN": "独角兽高达 Ver.TWC",
-"zhHKCN": true,
-"page": "mgex-01_3364"
+"zhHKCN": true
 },
 {
 "id": "mgex-05",
@@ -128,10 +128,10 @@
 0,
 5
 ],
+"page": "mgex-01_3010",
 "zhHK": "獨角獸高達 Ver.Ka",
 "zhCN": "独角兽高达 Ver.Ka",
-"zhHKCN": true,
-"page": "mgex-01_3010"
+"zhHKCN": true
 },
 {
 "id": "mgex-06",
@@ -149,11 +149,11 @@
 0,
 6
 ],
+"page": "mgex-item-1000147393",
 "zhHK": "獨角獸高達 Ver.Ka［豪華「獨角獸模式」盒裝］",
 "zhCN": "独角兽高达 Ver.Ka［豪华「独角兽模式」盒装］",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2544526001",
-"page": "mgex-item-1000147393"
+"twUrl": "https://p-bandai.com/tw/item/A2544526001"
 }
 ],
 "sprite": {

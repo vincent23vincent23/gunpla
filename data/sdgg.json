@@ -20,10 +20,10 @@
 0,
 0
 ],
+"page": "sdgg-01_1544",
 "zhHK": "海盜高達X2",
 "zhCN": "海盗高达X2",
-"zhHKCN": true,
-"page": "sdgg-01_1544"
+"zhHKCN": true
 },
 {
 "id": "sdgg-001",
@@ -79,10 +79,10 @@
 0,
 3
 ],
+"page": "sdgg-01_1226",
 "zhHK": "卡碧尼 三重組合",
 "zhCN": "卡碧尼 三重组合",
-"zhHKCN": true,
-"page": "sdgg-01_1226"
+"zhHKCN": true
 },
 {
 "id": "sdgg-004",
@@ -101,10 +101,10 @@
 0,
 4
 ],
+"page": "sdgg-01_1066",
 "zhHK": "卡碧尼",
 "zhCN": "卡碧尼",
-"zhHKCN": true,
-"page": "sdgg-01_1066"
+"zhHKCN": true
 },
 {
 "id": "sdgg-005",
@@ -123,10 +123,10 @@
 0,
 5
 ],
+"page": "sdgg-01_1045",
 "zhHK": "海盜高達X1",
 "zhCN": "海盗高达X1",
-"zhHKCN": true,
-"page": "sdgg-01_1045"
+"zhHKCN": true
 },
 {
 "id": "sdgg-006",
@@ -145,10 +145,10 @@
 0,
 6
 ],
+"page": "sdgg-01_1003",
 "zhHK": "尊者高達",
 "zhCN": "尊者高达",
-"zhHKCN": true,
-"page": "sdgg-01_1003"
+"zhHKCN": true
 },
 {
 "id": "sdgg-007",
@@ -223,10 +223,10 @@
 0,
 10
 ],
+"page": "sdgg-01_857",
 "zhHK": "Z高達 MS 組合",
 "zhCN": "Z高达 MS 组合",
-"zhHKCN": true,
-"page": "sdgg-01_857"
+"zhHKCN": true
 },
 {
 "id": "sdgg-011",
@@ -245,10 +245,10 @@
 0,
 11
 ],
+"page": "sdgg-01_825",
 "zhHK": "老虎",
 "zhCN": "老虎",
-"zhHKCN": true,
-"page": "sdgg-01_825"
+"zhHKCN": true
 },
 {
 "id": "sdgg-012",
@@ -305,10 +305,10 @@
 0,
 14
 ],
+"page": "sdgg-01_4487",
 "zhHK": "高達試作4號機",
 "zhCN": "高达试作4号机",
-"zhHKCN": true,
-"page": "sdgg-01_4487"
+"zhHKCN": true
 },
 {
 "id": "sdgg-015",
@@ -327,10 +327,10 @@
 0,
 15
 ],
+"page": "sdgg-01_719",
 "zhHK": "寶瓶座高達",
 "zhCN": "宝瓶座高达",
-"zhHKCN": true,
-"page": "sdgg-01_719"
+"zhHKCN": true
 },
 {
 "id": "sdgg-016",
@@ -348,8 +348,8 @@
 0,
 16
 ],
-"zhHK": "馬沙專用MS組合",
-"page": "sdgg-01_657"
+"page": "sdgg-01_657",
+"zhHK": "馬沙專用MS組合"
 },
 {
 "id": "sdgg-017",
@@ -387,8 +387,8 @@
 0,
 18
 ],
-"zhHK": "多爾基斯",
-"page": "sdgg-01_634"
+"page": "sdgg-01_634",
+"zhHK": "多爾基斯"
 },
 {
 "id": "sdgg-019",
@@ -407,10 +407,10 @@
 0,
 19
 ],
+"page": "sdgg-01_506",
 "zhHK": "次代高達",
 "zhCN": "次代高达",
-"zhHKCN": true,
-"page": "sdgg-01_506"
+"zhHKCN": true
 },
 {
 "id": "sdgg-020",
@@ -429,10 +429,10 @@
 0,
 20
 ],
+"page": "sdgg-01_495",
 "zhHK": "空霸高達",
 "zhCN": "空霸高达",
-"zhHKCN": true,
-"page": "sdgg-01_495"
+"zhHKCN": true
 },
 {
 "id": "sdgg-021",
@@ -451,10 +451,10 @@
 0,
 21
 ],
+"page": "sdgg-01_484",
 "zhHK": "豹式高達",
 "zhCN": "豹式高达",
-"zhHKCN": true,
-"page": "sdgg-01_484"
+"zhHKCN": true
 },
 {
 "id": "sdgg-022",
@@ -473,10 +473,10 @@
 0,
 22
 ],
+"page": "sdgg-01_473",
 "zhHK": "高達DX",
 "zhCN": "高达DX",
-"zhHKCN": true,
-"page": "sdgg-01_473"
+"zhHKCN": true
 },
 {
 "id": "sdgg-023",
@@ -495,10 +495,10 @@
 0,
 23
 ],
+"page": "sdgg-01_429",
 "zhHK": "量產型魔蟹",
 "zhCN": "量产型魔蟹",
-"zhHKCN": true,
-"page": "sdgg-01_429"
+"zhHKCN": true
 },
 {
 "id": "sdgg-024",
@@ -517,10 +517,10 @@
 0,
 24
 ],
+"page": "sdgg-01_397",
 "zhHK": "∀高達",
 "zhCN": "∀高达",
-"zhHKCN": true,
-"page": "sdgg-01_397"
+"zhHKCN": true
 },
 {
 "id": "sdgg-025",
@@ -539,10 +539,10 @@
 0,
 25
 ],
+"page": "sdgg-01_386",
 "zhHK": "高達Ez8",
 "zhCN": "高达Ez8",
-"zhHKCN": true,
-"page": "sdgg-01_386"
+"zhHKCN": true
 },
 {
 "id": "sdgg-026",
@@ -561,10 +561,10 @@
 0,
 26
 ],
+"page": "sdgg-01_375",
 "zhHK": "大魔",
 "zhCN": "大魔",
-"zhHKCN": true,
-"page": "sdgg-01_375"
+"zhHKCN": true
 },
 {
 "id": "sdgg-027",
@@ -583,10 +583,10 @@
 0,
 27
 ],
+"page": "sdgg-01_4748",
 "zhHK": "死神高達",
 "zhCN": "死神高达",
-"zhHKCN": true,
-"page": "sdgg-01_4748"
+"zhHKCN": true
 },
 {
 "id": "sdgg-028",
@@ -605,10 +605,10 @@
 0,
 28
 ],
+"page": "sdgg-01_4687",
 "zhHK": "飛翼高達",
 "zhCN": "飞翼高达",
-"zhHKCN": true,
-"page": "sdgg-01_4687"
+"zhHKCN": true
 },
 {
 "id": "sdgg-029",
@@ -627,10 +627,10 @@
 0,
 29
 ],
+"page": "sdgg-01_4473",
 "zhHK": "沙漠高達",
 "zhCN": "沙漠高达",
-"zhHKCN": true,
-"page": "sdgg-01_4473"
+"zhHKCN": true
 },
 {
 "id": "sdgg-030",
@@ -649,10 +649,10 @@
 0,
 30
 ],
+"page": "sdgg-01_4472",
 "zhHK": "重武裝高達",
 "zhCN": "重武装高达",
-"zhHKCN": true,
-"page": "sdgg-01_4472"
+"zhHKCN": true
 },
 {
 "id": "sdgg-031",
@@ -671,10 +671,10 @@
 0,
 31
 ],
+"page": "sdgg-01_4471",
 "zhHK": "神龍高達",
 "zhCN": "神龙高达",
-"zhHKCN": true,
-"page": "sdgg-01_4471"
+"zhHKCN": true
 },
 {
 "id": "sdgg-032",
@@ -693,10 +693,10 @@
 0,
 32
 ],
+"page": "sdgg-01_4686",
 "zhHK": "高達Mk-IV",
 "zhCN": "高达Mk-IV",
-"zhHKCN": true,
-"page": "sdgg-01_4686"
+"zhHKCN": true
 },
 {
 "id": "sdgg-033",
@@ -715,10 +715,10 @@
 0,
 33
 ],
+"page": "sdgg-01_4470",
 "zhHK": "老虎特裝型",
 "zhCN": "老虎特装型",
-"zhHKCN": true,
-"page": "sdgg-01_4470"
+"zhHKCN": true
 },
 {
 "id": "sdgg-034",
@@ -737,9 +737,9 @@
 0,
 34
 ],
+"page": "sdgg-01_4469",
 "zhHK": "馬沙專用魔蟹",
-"zhCN": "夏亚专用魔蟹",
-"page": "sdgg-01_4469"
+"zhCN": "夏亚专用魔蟹"
 },
 {
 "id": "sdgg-035",
@@ -758,10 +758,10 @@
 0,
 35
 ],
+"page": "sdgg-01_2889",
 "zhHK": "雙子座高達01",
 "zhCN": "双子座高达01",
-"zhHKCN": true,
-"page": "sdgg-01_2889"
+"zhHKCN": true
 },
 {
 "id": "sdgg-036",
@@ -780,10 +780,10 @@
 0,
 36
 ],
+"page": "sdgg-01_2888",
 "zhHK": "高達X",
 "zhCN": "高达X",
-"zhHKCN": true,
-"page": "sdgg-01_2888"
+"zhHKCN": true
 },
 {
 "id": "sdgg-037",
@@ -802,10 +802,10 @@
 0,
 37
 ],
+"page": "sdgg-01_4685",
 "zhHK": "神高達（神之指模式）",
 "zhCN": "神高达（神之指模式）",
-"zhHKCN": true,
-"page": "sdgg-01_4685"
+"zhHKCN": true
 },
 {
 "id": "sdgg-038",
@@ -824,10 +824,10 @@
 0,
 38
 ],
+"page": "sdgg-01_4684",
 "zhHK": "風之高達（格鬥拳擊模式）",
 "zhCN": "风之高达（格斗拳击模式）",
-"zhHKCN": true,
-"page": "sdgg-01_4684"
+"zhHKCN": true
 },
 {
 "id": "sdgg-039",
@@ -846,10 +846,10 @@
 0,
 39
 ],
+"page": "sdgg-01_4683",
 "zhHK": "龍高達（龍爪模式）",
 "zhCN": "龙高达（龙爪模式）",
-"zhHKCN": true,
-"page": "sdgg-01_4683"
+"zhHKCN": true
 },
 {
 "id": "sdgg-040",
@@ -868,10 +868,10 @@
 0,
 40
 ],
+"page": "sdgg-01_4682",
 "zhHK": "閃光高達（閃光指模式）",
 "zhCN": "闪光高达（闪光指模式）",
-"zhHKCN": true,
-"page": "sdgg-01_4682"
+"zhHKCN": true
 },
 {
 "id": "sdgg-041",
@@ -890,10 +890,10 @@
 0,
 41
 ],
+"page": "sdgg-01_4681",
 "zhHK": "V高達（全裝備型）",
 "zhCN": "V高达（全装备型）",
-"zhHKCN": true,
-"page": "sdgg-01_4681"
+"zhHKCN": true
 },
 {
 "id": "sdgg-042",
@@ -912,10 +912,10 @@
 0,
 42
 ],
+"page": "sdgg-01_4679",
 "zhHK": "高達F90 A/P/V 型",
 "zhCN": "高达F90 A/P/V 型",
-"zhHKCN": true,
-"page": "sdgg-01_4679"
+"zhHKCN": true
 },
 {
 "id": "sdgg-043",
@@ -934,10 +934,10 @@
 0,
 43
 ],
+"page": "sdgg-01_4678",
 "zhHK": "高達F91（V.S.B.R 可動型）",
 "zhCN": "高达F91（V.S.B.R 可动型）",
-"zhHKCN": true,
-"page": "sdgg-01_4678"
+"zhHKCN": true
 },
 {
 "id": "sdgg-044",
@@ -956,10 +956,10 @@
 0,
 44
 ],
+"page": "sdgg-01_4677",
 "zhHK": "RX-78-2 高達（G 裝甲規格）",
 "zhCN": "RX-78-2 高达（G 装甲规格）",
-"zhHKCN": true,
-"page": "sdgg-01_4677"
+"zhHKCN": true
 },
 {
 "id": "sdgg-045",
@@ -978,10 +978,10 @@
 0,
 45
 ],
+"page": "sdgg-01_2194",
 "zhHK": "V2高達（全裝備型）",
 "zhCN": "V2高达（全装备型）",
-"zhHKCN": true,
-"page": "sdgg-01_2194"
+"zhHKCN": true
 },
 {
 "id": "sdgg-046",
@@ -1038,8 +1038,8 @@
 0,
 48
 ],
-"zhHK": "積根（武裝強化型）",
-"page": "sdgg-01_4745"
+"page": "sdgg-01_4745",
+"zhHK": "積根（武裝強化型）"
 },
 {
 "id": "sdgg-049",
@@ -1096,10 +1096,10 @@
 0,
 51
 ],
+"page": "sdgg-01_4674",
 "zhHK": "高達Mk-II",
 "zhCN": "高达Mk-II",
-"zhHKCN": true,
-"page": "sdgg-01_4674"
+"zhHKCN": true
 },
 {
 "id": "sdgg-052",
@@ -1118,9 +1118,9 @@
 0,
 52
 ],
+"page": "sdgg-01_4673",
 "zhHK": "沙煞比",
-"zhCN": "沙扎比",
-"page": "sdgg-01_4673"
+"zhCN": "沙扎比"
 },
 {
 "id": "sdgg-053",
@@ -1139,10 +1139,10 @@
 0,
 53
 ],
+"page": "sdgg-01_4672",
 "zhHK": "附感應砲 ν高達",
 "zhCN": "附感应炮 ν高达",
-"zhHKCN": true,
-"page": "sdgg-01_4672"
+"zhHKCN": true
 },
 {
 "id": "sdgg-054",
@@ -1199,9 +1199,9 @@
 0,
 56
 ],
+"page": "sdgg-01_4464",
 "zhHK": "渣古Ⅱ（全裝備型）",
-"zhCN": "扎古Ⅱ（全装备型）",
-"page": "sdgg-01_4464"
+"zhCN": "扎古Ⅱ（全装备型）"
 },
 {
 "id": "sdgg-057",
@@ -1239,10 +1239,10 @@
 0,
 58
 ],
+"page": "sdgg-01_4462",
 "zhHK": "完美高達",
 "zhCN": "完美高达",
-"zhHKCN": true,
-"page": "sdgg-01_4462"
+"zhHKCN": true
 },
 {
 "id": "sdgg-059",
@@ -1261,10 +1261,10 @@
 0,
 59
 ],
+"page": "sdgg-01_4461",
 "zhHK": "吉翁號",
 "zhCN": "吉翁号",
-"zhHKCN": true,
-"page": "sdgg-01_4461"
+"zhHKCN": true
 },
 {
 "id": "sdgg-060",
@@ -1302,10 +1302,10 @@
 1,
 1
 ],
+"page": "sdgg-01_2887",
 "zhHK": "S高達＆核心推進機",
 "zhCN": "S高达＆核心推进机",
-"zhHKCN": true,
-"page": "sdgg-01_2887"
+"zhHKCN": true
 },
 {
 "id": "sdgg-062",
@@ -1324,10 +1324,10 @@
 1,
 2
 ],
+"page": "sdgg-01_2886",
 "zhHK": "ZZ高達＆米加騎乘機",
 "zhCN": "ZZ高达＆米加骑乘机",
-"zhHKCN": true,
-"page": "sdgg-01_2886"
+"zhHKCN": true
 },
 {
 "id": "sdgg-063",
@@ -1346,9 +1346,9 @@
 1,
 3
 ],
+"page": "sdgg-01_2885",
 "zhHK": "強尼・萊汀 高格",
-"zhCN": "强尼・莱汀 勇士",
-"page": "sdgg-01_2885"
+"zhCN": "强尼・莱汀 勇士"
 },
 {
 "id": "sdgg-064",
@@ -1367,9 +1367,9 @@
 1,
 4
 ],
+"page": "sdgg-01_2884",
 "zhHK": "渣古III改",
-"zhCN": "扎古III改",
-"page": "sdgg-01_2884"
+"zhCN": "扎古III改"
 }
 ],
 "sprite": {

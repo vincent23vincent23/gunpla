@@ -16,14 +16,14 @@
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_7413/",
 "note": "預定發售（2027 年 3 月）",
-"zhHK": "RX-0 獨角獸高達 Ver.TWC FINAL",
-"zhCN": "RX-0 独角兽高达 Ver.TWC FINAL",
-"zhHKCN": true,
 "sprite": [
 0,
 0
 ],
-"page": "mega-01_7413"
+"page": "mega-01_7413",
+"zhHK": "RX-0 獨角獸高達 Ver.TWC FINAL",
+"zhCN": "RX-0 独角兽高达 Ver.TWC FINAL",
+"zhHKCN": true
 },
 {
 "id": "mega-01",
@@ -37,14 +37,14 @@
 "kind": "variant",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_1933/",
-"zhHK": "RX-0 獨角獸高達 Ver.TWC",
-"zhCN": "RX-0 独角兽高达 Ver.TWC",
-"zhHKCN": true,
 "sprite": [
 0,
 1
 ],
-"page": "mega-01_1933"
+"page": "mega-01_1933",
+"zhHK": "RX-0 獨角獸高達 Ver.TWC",
+"zhCN": "RX-0 独角兽高达 Ver.TWC",
+"zhHKCN": true
 },
 {
 "id": "mega-02",
@@ -58,14 +58,14 @@
 "kind": "variant",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_1925/",
-"zhHK": "RX-78-2 高達［金屬光澤射出成形］",
-"zhCN": "RX-78-2 高达［金属光泽射出成形］",
-"zhHKCN": true,
 "sprite": [
 0,
 2
 ],
-"page": "mega-01_1925"
+"page": "mega-01_1925",
+"zhHK": "RX-78-2 高達［金屬光澤射出成形］",
+"zhCN": "RX-78-2 高达［金属光泽射出成形］",
+"zhHKCN": true
 },
 {
 "id": "mega-03",
@@ -79,14 +79,14 @@
 "kind": "kit",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_1084/",
-"zhHK": "獨角獸高達（破壞模式）",
-"zhCN": "独角兽高达（破坏模式）",
-"zhHKCN": true,
 "sprite": [
 0,
 3
 ],
-"page": "mega-01_1084"
+"page": "mega-01_1084",
+"zhHK": "獨角獸高達（破壞模式）",
+"zhCN": "独角兽高达（破坏模式）",
+"zhHKCN": true
 },
 {
 "id": "mega-04",
@@ -100,14 +100,14 @@
 "kind": "variant",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4961/",
-"zhHK": "高達 彩色透明",
-"zhCN": "高达 彩色透明",
-"zhHKCN": true,
 "sprite": [
 0,
 4
 ],
-"page": "mega-01_4961"
+"page": "mega-01_4961",
+"zhHK": "高達 彩色透明",
+"zhCN": "高达 彩色透明",
+"zhHKCN": true
 },
 {
 "id": "mega-05",
@@ -122,13 +122,13 @@
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4784/",
 "channelNote": "GUNDAM FRONT TOKYO",
-"zhHK": "馬沙專用渣古 Ver.GFT",
-"zhCN": "夏亚专用扎古 Ver.GFT",
 "sprite": [
 0,
 5
 ],
-"page": "mega-01_4784"
+"page": "mega-01_4784",
+"zhHK": "馬沙專用渣古 Ver.GFT",
+"zhCN": "夏亚专用扎古 Ver.GFT"
 },
 {
 "id": "mega-06",
@@ -143,14 +143,14 @@
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4782/",
 "channelNote": "GUNDAM FRONT TOKYO",
-"zhHK": "高達 Ver.GFT",
-"zhCN": "高达 Ver.GFT",
-"zhHKCN": true,
 "sprite": [
 0,
 6
 ],
-"page": "mega-01_4782"
+"page": "mega-01_4782",
+"zhHK": "高達 Ver.GFT",
+"zhCN": "高达 Ver.GFT",
+"zhHKCN": true
 },
 {
 "id": "mega-07",
@@ -164,14 +164,14 @@
 "kind": "kit",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4607/",
-"zhHK": "高達AGE-2 普通型",
-"zhCN": "高达AGE-2 普通型",
-"zhHKCN": true,
 "sprite": [
 0,
 7
 ],
-"page": "mega-01_4607"
+"page": "mega-01_4607",
+"zhHK": "高達AGE-2 普通型",
+"zhCN": "高达AGE-2 普通型",
+"zhHKCN": true
 },
 {
 "id": "mega-08",
@@ -185,14 +185,14 @@
 "kind": "kit",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4586/",
-"zhHK": "高達AGE-1 普通型",
-"zhCN": "高达AGE-1 普通型",
-"zhHKCN": true,
 "sprite": [
 0,
 8
 ],
-"page": "mega-01_4586"
+"page": "mega-01_4586",
+"zhHK": "高達AGE-1 普通型",
+"zhCN": "高达AGE-1 普通型",
+"zhHKCN": true
 },
 {
 "id": "mega-09",
@@ -206,13 +206,13 @@
 "kind": "kit",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4569/",
-"zhHK": "量產型渣古",
-"zhCN": "量产型扎古",
 "sprite": [
 0,
 9
 ],
-"page": "mega-01_4569"
+"page": "mega-01_4569",
+"zhHK": "量產型渣古",
+"zhCN": "量产型扎古"
 },
 {
 "id": "mega-10",
@@ -226,13 +226,13 @@
 "kind": "kit",
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4557/",
-"zhHK": "馬沙專用渣古",
-"zhCN": "夏亚专用扎古",
 "sprite": [
 0,
 10
 ],
-"page": "mega-01_4557"
+"page": "mega-01_4557",
+"zhHK": "馬沙專用渣古",
+"zhCN": "夏亚专用扎古"
 },
 {
 "id": "mega-11",
@@ -247,14 +247,14 @@
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_3806/",
 "channelNote": "GREEN TOKYO GUNDAM PROJECT",
-"zhHK": "高達 RG1/1 高達計畫 Ver.",
-"zhCN": "高达 RG1/1 高达计划 Ver.",
-"zhHKCN": true,
 "sprite": [
 0,
 11
 ],
-"page": "mega-01_3806"
+"page": "mega-01_3806",
+"zhHK": "高達 RG1/1 高達計畫 Ver.",
+"zhCN": "高达 RG1/1 高达计划 Ver.",
+"zhHKCN": true
 },
 {
 "id": "mega-12",
@@ -269,14 +269,14 @@
 "line": "MEGA SIZE",
 "url": "https://bandai-hobby.net/item/01_4545/",
 "note": "鋼普拉 30 週年紀念第 1 彈",
-"zhHK": "高達",
-"zhCN": "高达",
-"zhHKCN": true,
 "sprite": [
 0,
 12
 ],
-"page": "mega-01_4545"
+"page": "mega-01_4545",
+"zhHK": "高達",
+"zhCN": "高达",
+"zhHKCN": true
 }
 ],
 "sprite": {

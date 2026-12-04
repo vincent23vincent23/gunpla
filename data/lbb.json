@@ -19,8 +19,8 @@
 0,
 0
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2537400001",
-"page": "lbb-item-1000147614"
+"page": "lbb-item-1000147614",
+"twUrl": "https://p-bandai.com/tw/item/A2537400001"
 },
 {
 "id": "lbb-001",
@@ -130,10 +130,10 @@
 0,
 6
 ],
+"page": "lbb-01_1122",
 "zhHK": "Versal 騎士高達［金屬］",
 "zhCN": "Versal 骑士高达［金属］",
-"zhHKCN": true,
-"page": "lbb-01_1122"
+"zhHKCN": true
 },
 {
 "id": "lbb-007",
@@ -282,10 +282,10 @@
 0,
 14
 ],
+"page": "lbb-01_392",
 "zhHK": "Versal 騎士高達",
 "zhCN": "Versal 骑士高达",
-"zhHKCN": true,
-"page": "lbb-01_392"
+"zhHKCN": true
 },
 {
 "id": "lbb-015",
@@ -303,10 +303,10 @@
 0,
 15
 ],
+"page": "lbb-01_3959",
 "zhHK": "全裝甲騎士高達（傳說的巨人篇 Ver.）",
 "zhCN": "全装甲骑士高达（传说的巨人篇 Ver.）",
-"zhHKCN": true,
-"page": "lbb-01_3959"
+"zhHKCN": true
 },
 {
 "id": "lbb-016",
@@ -381,10 +381,10 @@
 0,
 19
 ],
+"page": "lbb-01_142",
 "zhHK": "全裝甲騎士高達",
 "zhCN": "全装甲骑士高达",
-"zhHKCN": true,
-"page": "lbb-01_142"
+"zhHKCN": true
 },
 {
 "id": "lbb-020",
@@ -402,10 +402,10 @@
 0,
 20
 ],
+"page": "lbb-01_3921",
 "zhHK": "騎士獨角獸高達（獸化模式 終極決戰 Ver.）",
 "zhCN": "骑士独角兽高达（兽化模式 终极决战 Ver.）",
-"zhHKCN": true,
-"page": "lbb-01_3921"
+"zhHKCN": true
 },
 {
 "id": "lbb-021",
@@ -442,10 +442,10 @@
 0,
 22
 ],
+"page": "lbb-01_5897",
 "zhHK": "騎士獨角獸高達",
 "zhCN": "骑士独角兽高达",
-"zhHKCN": true,
-"page": "lbb-01_5897"
+"zhHKCN": true
 },
 {
 "id": "lbb-023",
@@ -482,9 +482,9 @@
 0,
 24
 ],
+"page": "lbb-01_5820",
 "zhHK": "突擊劉備高達",
-"zhCN": "强袭刘备高达",
-"page": "lbb-01_5820"
+"zhCN": "强袭刘备高达"
 },
 {
 "id": "lbb-025",
@@ -522,10 +522,10 @@
 0,
 26
 ],
+"page": "lbb-01_1800",
 "zhHK": "魔龍劍士零式高達",
 "zhCN": "魔龙剑士零式高达",
-"zhHKCN": true,
-"page": "lbb-01_1800"
+"zhHKCN": true
 },
 {
 "id": "lbb-027",
@@ -563,10 +563,10 @@
 0,
 28
 ],
+"page": "lbb-01_1795",
 "zhHK": "Command 高達",
 "zhCN": "Command 高达",
-"zhHKCN": true,
-"page": "lbb-01_1795"
+"zhHKCN": true
 },
 {
 "id": "lbb-029",
@@ -604,10 +604,10 @@
 0,
 30
 ],
+"page": "lbb-01_1790",
 "zhHK": "騎士高達",
 "zhCN": "骑士高达",
-"zhHKCN": true,
-"page": "lbb-01_1790"
+"zhHKCN": true
 }
 ],
 "sprite": {

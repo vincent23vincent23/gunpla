@@ -15,10 +15,10 @@
 "channel": "general",
 "kind": "kit",
 "image": "assets/thumbs/pg-001.jpg",
+"page": "pg-x276657be",
 "zhHK": "RX-78-2 高達",
 "zhCN": "RX-78-2 高达",
-"zhHKCN": true,
-"page": "pg-x276657be"
+"zhHKCN": true
 },
 {
 "id": "pg-o01",
@@ -32,10 +32,10 @@
 "kind": "option",
 "image": "assets/thumbs/pg-o01.jpg",
 "imageSource": "gundam-official",
+"page": "pg-xc095de10",
 "zhHK": "RX-78-2 高達 改造套件 #1",
 "zhCN": "RX-78-2 高达 改造套件 #1",
-"zhHKCN": true,
-"page": "pg-xc095de10"
+"zhHKCN": true
 },
 {
 "id": "pg-002",
@@ -54,9 +54,9 @@
 "lastReprint": "2024-02",
 "lastReprintNote": "上一次再版在 2022 年",
 "image": "assets/thumbs/pg-002.jpg",
+"page": "pg-x7d39ce2b",
 "zhHK": "量產型渣古II",
-"zhCN": "量产型扎古II",
-"page": "pg-x7d39ce2b"
+"zhCN": "量产型扎古II"
 },
 {
 "id": "pg-o02",
@@ -70,10 +70,10 @@
 "kind": "option",
 "image": "assets/thumbs/pg-o02.jpg",
 "imageSource": "gundam-official",
+"page": "pg-x1ce6c889",
 "zhHK": "RX-78-2 高達 改造套件 #2",
 "zhCN": "RX-78-2 高达 改造套件 #2",
-"zhHKCN": true,
-"page": "pg-x1ce6c889"
+"zhHKCN": true
 },
 {
 "id": "pg-o03",
@@ -87,9 +87,9 @@
 "kind": "option",
 "image": "assets/thumbs/pg-o03.jpg",
 "imageSource": "gundam-official",
+"page": "pg-x9cb44492",
 "zhHK": "渣古II 改造套件 #1",
-"zhCN": "扎古II 改造套件 #1",
-"page": "pg-x9cb44492"
+"zhCN": "扎古II 改造套件 #1"
 },
 {
 "id": "pg-003",
@@ -108,9 +108,9 @@
 "lastReprint": "2024-02",
 "lastReprintNote": "上一次再版在 2022 年",
 "image": "assets/thumbs/pg-003.jpg",
+"page": "pg-xe0f2f6ce",
 "zhHK": "馬沙專用渣古II",
-"zhCN": "夏亚专用扎古II",
-"page": "pg-xe0f2f6ce"
+"zhCN": "夏亚专用扎古II"
 },
 {
 "id": "pg-o04",
@@ -124,9 +124,9 @@
 "kind": "option",
 "image": "assets/thumbs/pg-o04.jpg",
 "imageSource": "gundam-official",
+"page": "pg-x7fb76601",
 "zhHK": "渣古II 改造套件 #2",
-"zhCN": "扎古II 改造套件 #2",
-"page": "pg-x7fb76601"
+"zhCN": "扎古II 改造套件 #2"
 },
 {
 "id": "pg-004",
@@ -146,10 +146,10 @@
 ],
 "lastReprint": "2024-12",
 "image": "assets/thumbs/pg-004.jpg",
+"page": "pg-x35bd5991",
 "zhHK": "Z高達",
 "zhCN": "Z高达",
-"zhHKCN": true,
-"page": "pg-x35bd5991"
+"zhHKCN": true
 },
 {
 "id": "pg-l01",
@@ -164,10 +164,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l01.jpg",
 "imageSource": "gunpla-wiki",
+"page": "pg-x97230db0",
 "zhHK": "RX-78-2 高達 鍍鉻版",
 "zhCN": "RX-78-2 高达 镀铬版",
-"zhHKCN": true,
-"page": "pg-x97230db0"
+"zhHKCN": true
 },
 {
 "id": "pg-005",
@@ -187,10 +187,10 @@
 "lastReprint": "2024-09",
 "image": "assets/thumbs/pg-005.jpg",
 "nextReprint": "2027-06",
+"page": "pg-x00d8bb02",
 "zhHK": "飛翼高達零式（EW）",
 "zhCN": "飞翼高达零式（EW）",
-"zhHKCN": true,
-"page": "pg-x00d8bb02"
+"zhHKCN": true
 },
 {
 "id": "pg-006",
@@ -211,10 +211,10 @@
 "lastReprint": "2024-11",
 "lastReprintNote": "影片只說「PG 高達Mk-II」，沒講是哪個配色，推定為幽谷配色",
 "image": "assets/thumbs/pg-006.jpg",
+"page": "pg-xdf44517b",
 "zhHK": "高達Mk-II（幽谷配色）",
 "zhCN": "高达Mk-II（幽谷配色）",
-"zhHKCN": true,
-"page": "pg-xdf44517b"
+"zhHKCN": true
 },
 {
 "id": "pg-007",
@@ -228,10 +228,10 @@
 "channel": "general",
 "kind": "kit",
 "image": "assets/thumbs/pg-007.jpg",
+"page": "pg-x3dd631ef",
 "zhHK": "高達Mk-II（迪坦斯配色）",
 "zhCN": "高达Mk-II（迪坦斯配色）",
-"zhHKCN": true,
-"page": "pg-x3dd631ef"
+"zhHKCN": true
 },
 {
 "id": "pg-l02",
@@ -246,10 +246,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l02.jpg",
 "imageSource": "gunpla-wiki",
+"page": "pg-xb89c1f20",
 "zhHK": "卡斯巴爾專用高達 電鍍版",
 "zhCN": "卡斯巴尔专用高达 电镀版",
-"zhHKCN": true,
-"page": "pg-xb89c1f20"
+"zhHKCN": true
 },
 {
 "id": "pg-l03",
@@ -264,10 +264,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l03.jpg",
 "imageSource": "gunpla-wiki",
+"page": "pg-x25ffaddd",
 "zhHK": "RX-78-2 高達 純金塗裝版",
 "zhCN": "RX-78-2 高达 纯金涂装版",
-"zhHKCN": true,
-"page": "pg-x25ffaddd"
+"zhHKCN": true
 },
 {
 "id": "pg-l04",
@@ -282,9 +282,9 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l04.jpg",
 "imageSource": "g-limited",
+"page": "pg-xa7d26cec",
 "zhHK": "馬沙專用渣古II 紅色金屬版",
-"zhCN": "夏亚专用扎古II 红色金属版",
-"page": "pg-xa7d26cec"
+"zhCN": "夏亚专用扎古II 红色金属版"
 },
 {
 "id": "pg-008",
@@ -298,10 +298,10 @@
 "channel": "general",
 "kind": "kit",
 "image": "assets/thumbs/pg-008.jpg",
+"page": "pg-x9bf067a7",
 "zhHK": "高達試作1號機 全方位推進型",
 "zhCN": "高达试作1号机 全方位推进型",
-"zhHKCN": true,
-"page": "pg-x9bf067a7"
+"zhHKCN": true
 },
 {
 "id": "pg-l05",
@@ -316,10 +316,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l05.jpg",
 "imageSource": "gunpla-wiki",
+"page": "pg-xaef96ba3",
 "zhHK": "G-3 高達 電鍍版",
 "zhCN": "G-3 高达 电镀版",
-"zhHKCN": true,
-"page": "pg-xaef96ba3"
+"zhHKCN": true
 },
 {
 "id": "pg-l06",
@@ -334,10 +334,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l06.jpg",
 "imageSource": "g-limited",
+"page": "pg-x9532cd14",
 "zhHK": "Z高達 多層塗裝版",
 "zhCN": "Z高达 多层涂装版",
-"zhHKCN": true,
-"page": "pg-x9532cd14"
+"zhHKCN": true
 },
 {
 "id": "pg-009",
@@ -351,9 +351,9 @@
 "channel": "general",
 "kind": "kit",
 "image": "assets/thumbs/pg-009.jpg",
+"page": "pg-x4fc3085a",
 "zhHK": "突擊高達",
-"zhCN": "强袭高达",
-"page": "pg-x4fc3085a"
+"zhCN": "强袭高达"
 },
 {
 "id": "pg-010",
@@ -385,9 +385,9 @@
 ],
 "lastReprint": "2024-12",
 "image": "assets/thumbs/pg-011.jpg",
+"page": "pg-x745e2616",
 "zhHK": "嫣紅突擊高達＋空中霸者",
-"zhCN": "嫣红强袭高达＋空中霸者",
-"page": "pg-x745e2616"
+"zhCN": "嫣红强袭高达＋空中霸者"
 },
 {
 "id": "pg-l07",
@@ -401,10 +401,10 @@
 "channelNote": "Chara Hobby 2005",
 "kind": "variant",
 "image": "assets/thumbs/pg-l07.jpg",
+"page": "pg-xab8f78bb",
 "zhHK": "高達Mk-II 多層塗裝版",
 "zhCN": "高达Mk-II 多层涂装版",
-"zhHKCN": true,
-"page": "pg-xab8f78bb"
+"zhHKCN": true
 },
 {
 "id": "pg-l08",
@@ -418,9 +418,9 @@
 "channelNote": "GUNPLA EXPO",
 "kind": "variant",
 "image": "assets/thumbs/pg-l08.jpg",
+"page": "pg-x09043ca1",
 "zhHK": "馬沙專用渣古 全彩塗裝版",
-"zhCN": "夏亚专用扎古 全彩涂装版",
-"page": "pg-x09043ca1"
+"zhCN": "夏亚专用扎古 全彩涂装版"
 },
 {
 "id": "pg-l09",
@@ -434,10 +434,10 @@
 "channelNote": "GUNPLA EXPO",
 "kind": "variant",
 "image": "assets/thumbs/pg-l09.jpg",
+"page": "pg-x28ec6829",
 "zhHK": "RX-78-2 高達＋武器組 動畫配色版",
 "zhCN": "RX-78-2 高达＋武器组 动画配色版",
-"zhHKCN": true,
-"page": "pg-x28ec6829"
+"zhHKCN": true
 },
 {
 "id": "pg-l10",
@@ -451,9 +451,9 @@
 "channelNote": "Chara Hobby 2006",
 "kind": "variant",
 "image": "assets/thumbs/pg-l10.jpg",
+"page": "pg-x084a335b",
 "zhHK": "翔翼型突擊高達＋空中霸者 透明珍珠幻彩版",
-"zhCN": "翔翼型强袭高达＋空中霸者 透明珍珠幻彩版",
-"page": "pg-x084a335b"
+"zhCN": "翔翼型强袭高达＋空中霸者 透明珍珠幻彩版"
 },
 {
 "id": "pg-012",
@@ -467,10 +467,10 @@
 "channel": "general",
 "kind": "variant",
 "image": "assets/thumbs/pg-012.jpg",
+"page": "pg-x855722fc",
 "zhHK": "飛翼高達零式（EW）珍珠鏡面塗裝版",
 "zhCN": "飞翼高达零式（EW）珍珠镜面涂装版",
-"zhHKCN": true,
-"page": "pg-x855722fc"
+"zhHKCN": true
 },
 {
 "id": "pg-l11",
@@ -484,10 +484,10 @@
 "channelNote": "Chara Hobby 2007",
 "kind": "variant",
 "image": "assets/thumbs/pg-l11.jpg",
+"page": "pg-xda950ea0",
 "zhHK": "RX-78-2 高達 大河原邦男插畫配色版",
 "zhCN": "RX-78-2 高达 大河原邦男插画配色版",
-"zhHKCN": true,
-"page": "pg-xda950ea0"
+"zhHKCN": true
 },
 {
 "id": "pg-l12",
@@ -501,9 +501,9 @@
 "channelNote": "Chara Hobby 2008",
 "kind": "variant",
 "image": "assets/thumbs/pg-l12.jpg",
+"page": "pg-xf753146c",
 "zhHK": "渣古II＋武器組 動畫配色版",
-"zhCN": "扎古II＋武器组 动画配色版",
-"page": "pg-xf753146c"
+"zhCN": "扎古II＋武器组 动画配色版"
 },
 {
 "id": "pg-013",
@@ -522,9 +522,9 @@
 ],
 "lastReprint": "2024-12",
 "image": "assets/thumbs/pg-013.jpg",
+"page": "pg-x0f4f32bd",
 "zhHK": "迷惘高達 紅色機",
-"zhCN": "异端高达 红色机",
-"page": "pg-x0f4f32bd"
+"zhCN": "异端高达 红色机"
 },
 {
 "id": "pg-014",
@@ -552,9 +552,9 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-v01.jpg",
 "imageSource": "scalemates",
+"page": "pg-x53013c56",
 "zhHK": "翔翼型突擊高達＋空中霸者 30週年紀念透明版",
-"zhCN": "翔翼型强袭高达＋空中霸者 30周年纪念透明版",
-"page": "pg-x53013c56"
+"zhCN": "翔翼型强袭高达＋空中霸者 30周年纪念透明版"
 },
 {
 "id": "pg-v02",
@@ -569,9 +569,9 @@
 "note": "名稱標示「限定モデル」，維基百科歸在一般販售",
 "image": "assets/thumbs/pg-v02.jpg",
 "imageSource": "scalemates",
+"page": "pg-x1032c2ca",
 "zhHK": "渣古II 30週年限定 Extra Finish",
-"zhCN": "扎古II 30周年限定 Extra Finish",
-"page": "pg-x1032c2ca"
+"zhCN": "扎古II 30周年限定 Extra Finish"
 },
 {
 "id": "pg-v03",
@@ -586,10 +586,10 @@
 "note": "名稱標示「限定モデル」，維基百科歸在一般販售",
 "image": "assets/thumbs/pg-v03.jpg",
 "imageSource": "scalemates",
+"page": "pg-x1a6a92ff",
 "zhHK": "RX-78-2 高達 30週年限定 Extra Finish",
 "zhCN": "RX-78-2 高达 30周年限定 Extra Finish",
-"zhHKCN": true,
-"page": "pg-x1a6a92ff"
+"zhHKCN": true
 },
 {
 "id": "pg-015",
@@ -608,9 +608,9 @@
 ],
 "lastReprint": "2023-12",
 "image": "assets/thumbs/pg-015.jpg",
+"page": "pg-x12af25d5",
 "zhHK": "突擊自由高達",
-"zhCN": "强袭自由高达",
-"page": "pg-x12af25d5"
+"zhCN": "强袭自由高达"
 },
 {
 "id": "pg-l13",
@@ -625,9 +625,9 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l13.jpg",
 "imageSource": "gundam-official",
+"page": "pg-x8909fd80",
 "zhHK": "渣古II mastermind ver. 托特包組",
-"zhCN": "扎古II mastermind ver. 托特包组",
-"page": "pg-x8909fd80"
+"zhCN": "扎古II mastermind ver. 托特包组"
 },
 {
 "id": "pg-l14",
@@ -642,10 +642,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l14.jpg",
 "imageSource": "gundam-official",
+"page": "pg-x85996991",
 "zhHK": "RX-78-2 高達 mastermind ver. 托特包組",
 "zhCN": "RX-78-2 高达 mastermind ver. 托特包组",
-"zhHKCN": true,
-"page": "pg-x85996991"
+"zhHKCN": true
 },
 {
 "id": "pg-p01",
@@ -658,9 +658,9 @@
 "channel": "pb",
 "kind": "kit",
 "image": "assets/thumbs/pg-p01.jpg",
+"page": "pg-xbfb6cca2",
 "zhHK": "迷惘高達 藍色機",
-"zhCN": "异端高达 蓝色机",
-"page": "pg-xbfb6cca2"
+"zhCN": "异端高达 蓝色机"
 },
 {
 "id": "pg-016",
@@ -685,10 +685,10 @@
 "2026-10"
 ],
 "image": "assets/thumbs/pg-016.jpg",
+"page": "pg-x10b15284",
 "zhHK": "獨角獸高達",
 "zhCN": "独角兽高达",
-"zhHKCN": true,
-"page": "pg-x10b15284"
+"zhHKCN": true
 },
 {
 "id": "pg-017",
@@ -711,10 +711,10 @@
 "2026-10"
 ],
 "image": "assets/thumbs/pg-017.jpg",
+"page": "pg-x6d23ce11",
 "zhHK": "獨角獸高達用 LED 套件",
 "zhCN": "独角兽高达用 LED 套件",
-"zhHKCN": true,
-"page": "pg-x6d23ce11"
+"zhHKCN": true
 },
 {
 "id": "pg-p02",
@@ -727,10 +727,10 @@
 "channel": "pb",
 "kind": "option",
 "image": "assets/thumbs/pg-p02.jpg",
+"page": "pg-x6cb5760d",
 "zhHK": "獨角獸高達用 FA 擴充組件",
 "zhCN": "独角兽高达用 FA 扩充组件",
-"zhHKCN": true,
-"page": "pg-x6cb5760d"
+"zhHKCN": true
 },
 {
 "id": "pg-018",
@@ -748,10 +748,10 @@
 ],
 "lastReprint": "2024-07",
 "image": "assets/thumbs/pg-018.jpg",
+"page": "pg-x7e275fe3",
 "zhHK": "獨角獸高達2號機 報喪女妖 命運女神型",
 "zhCN": "独角兽高达2号机 报丧女妖 命运女神型",
-"zhHKCN": true,
-"page": "pg-x7e275fe3"
+"zhHKCN": true
 },
 {
 "id": "pg-p03",
@@ -779,10 +779,10 @@
 "channel": "pb",
 "kind": "variant",
 "image": "assets/thumbs/pg-p04.jpg",
+"page": "pg-x3d68b316",
 "zhHK": "獨角獸高達（最終決戰 Ver.）",
 "zhCN": "独角兽高达（最终决战 Ver.）",
-"zhHKCN": true,
-"page": "pg-x3d68b316"
+"zhHKCN": true
 },
 {
 "id": "pg-p05",
@@ -795,10 +795,10 @@
 "channel": "pb",
 "kind": "kit",
 "image": "assets/thumbs/pg-p05.jpg",
+"page": "pg-xaf60d8d8",
 "zhHK": "獨角獸高達3號機 鳳凰",
 "zhCN": "独角兽高达3号机 凤凰",
-"zhHKCN": true,
-"page": "pg-xaf60d8d8"
+"zhHKCN": true
 },
 {
 "id": "pg-l15",
@@ -813,9 +813,9 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l15.jpg",
 "imageSource": "gunpla-wiki",
+"page": "pg-x71185e33",
 "zhHK": "迷惘高達 綠色機 7-ELEVEN 配色",
-"zhCN": "异端高达 绿色机 7-ELEVEN 配色",
-"page": "pg-x71185e33"
+"zhCN": "异端高达 绿色机 7-ELEVEN 配色"
 },
 {
 "id": "pg-l16",
@@ -830,10 +830,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l16.jpg",
 "imageSource": "scalemates",
+"page": "pg-x07c7721a",
 "zhHK": "獨角獸高達 夜光透明 7-ELEVEN 配色",
 "zhCN": "独角兽高达 夜光透明 7-ELEVEN 配色",
-"zhHKCN": true,
-"page": "pg-x07c7721a"
+"zhHKCN": true
 },
 {
 "id": "pg-p06",
@@ -872,9 +872,9 @@
 "channel": "gbase",
 "kind": "variant",
 "image": "assets/thumbs/pg-g01.jpg",
+"page": "pg-x64180b31",
 "zhHK": "迷惘高達 紅色機［金屬質感］",
-"zhCN": "异端高达 红色机［金属质感］",
-"page": "pg-x64180b31"
+"zhCN": "异端高达 红色机［金属质感］"
 },
 {
 "id": "pg-019",
@@ -893,10 +893,10 @@
 "lastReprint": "2024-06",
 "lastReprintNote": "影片只說「PG Exia」，推定為一般版",
 "image": "assets/thumbs/pg-019.jpg",
+"page": "pg-xc84f4279",
 "zhHK": "能天使高達",
 "zhCN": "能天使高达",
-"zhHKCN": true,
-"page": "pg-xc84f4279"
+"zhHKCN": true
 },
 {
 "id": "pg-020",
@@ -910,10 +910,10 @@
 "channel": "general",
 "kind": "variant",
 "image": "assets/thumbs/pg-020.jpg",
+"page": "pg-x810b2075",
 "zhHK": "能天使高達 LIGHTING MODEL（附 LED）",
 "zhCN": "能天使高达 LIGHTING MODEL（附 LED）",
-"zhHKCN": true,
-"page": "pg-x810b2075"
+"zhHKCN": true
 },
 {
 "id": "pg-p08",
@@ -939,10 +939,10 @@
 "channel": "pb",
 "kind": "option",
 "image": "assets/thumbs/pg-p09.jpg",
+"page": "pg-xb5b64177",
 "zhHK": "能天使高達用 修復零件組",
 "zhCN": "能天使高达用 修复零件组",
-"zhHKCN": true,
-"page": "pg-xb5b64177"
+"zhHKCN": true
 },
 {
 "id": "pg-g02",
@@ -955,10 +955,10 @@
 "channel": "gbase",
 "kind": "variant",
 "image": "assets/thumbs/pg-g02.jpg",
+"page": "pg-x7681bfd5",
 "zhHK": "G-3 高達［Extra Finish］",
 "zhCN": "G-3 高达［Extra Finish］",
-"zhHKCN": true,
-"page": "pg-x7681bfd5"
+"zhHKCN": true
 },
 {
 "id": "pg-p10",
@@ -971,9 +971,9 @@
 "channel": "pb",
 "kind": "kit",
 "image": "assets/thumbs/pg-p10.jpg",
+"page": "pg-x53c40e6f",
 "zhHK": "迷惘高達 紅色機改",
-"zhCN": "异端高达 红色机改",
-"page": "pg-x53c40e6f"
+"zhCN": "异端高达 红色机改"
 },
 {
 "id": "pg-p11",
@@ -989,9 +989,9 @@
 "image": "assets/thumbs/pg-p11.jpg",
 "imageSource": "toy-people",
 "note": "2018/3/30 起於 STRICT-G 東京台場店販售（玩具人報導）；日文維基百科記為 2018 年 6 月 PB 抽選販售",
+"page": "pg-x00d7400b",
 "zhHK": "馬沙專用渣古II mastermind JAPAN Ver.",
-"zhCN": "夏亚专用扎古II mastermind JAPAN Ver.",
-"page": "pg-x00d7400b"
+"zhCN": "夏亚专用扎古II mastermind JAPAN Ver."
 },
 {
 "id": "pg-p12",
@@ -1021,10 +1021,10 @@
 "channel": "general",
 "kind": "kit",
 "image": "assets/thumbs/pg-021.jpg",
+"page": "pg-xe1cbf096",
 "zhHK": "00 高達 七劍/G",
 "zhCN": "00 高达 七剑/G",
-"zhHKCN": true,
-"page": "pg-xe1cbf096"
+"zhHKCN": true
 },
 {
 "id": "pg-022",
@@ -1038,10 +1038,10 @@
 "channel": "general",
 "kind": "option",
 "image": "assets/thumbs/pg-022.jpg",
+"page": "pg-xb42e4474",
 "zhHK": "能天使高達用 LED 套件",
 "zhCN": "能天使高达用 LED 套件",
-"zhHKCN": true,
-"page": "pg-xb42e4474"
+"zhHKCN": true
 },
 {
 "id": "pg-p13",
@@ -1054,10 +1054,10 @@
 "channel": "pb",
 "kind": "variant",
 "image": "assets/thumbs/pg-p13.jpg",
+"page": "pg-x72b4d9cd",
 "zhHK": "能天使高達 透明配色",
 "zhCN": "能天使高达 透明配色",
-"zhHKCN": true,
-"page": "pg-x72b4d9cd"
+"zhHKCN": true
 },
 {
 "id": "pg-l17",
@@ -1072,10 +1072,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-l17.jpg",
 "imageSource": "scalemates",
+"page": "pg-x77037551",
 "zhHK": "獨角獸高達＋武裝裝甲 DE［中國紅 Ver.］",
 "zhCN": "独角兽高达＋武装装甲 DE［中国红 Ver.］",
-"zhHKCN": true,
-"page": "pg-x77037551"
+"zhHKCN": true
 },
 {
 "id": "pg-023",
@@ -1094,9 +1094,9 @@
 "lastReprint": "2024-11",
 "image": "assets/thumbs/pg-023.jpg",
 "nextReprint": "2027-06",
+"page": "pg-x51eed1d5",
 "zhHK": "完美突擊高達",
-"zhCN": "完美强袭高达",
-"page": "pg-x51eed1d5"
+"zhCN": "完美强袭高达"
 },
 {
 "id": "pg-p14",
@@ -1109,9 +1109,9 @@
 "channel": "pb",
 "kind": "option",
 "image": "assets/thumbs/pg-p14.jpg",
+"page": "pg-x30897d75",
 "zhHK": "突擊高達用 完美突擊擴充零件",
-"zhCN": "强袭高达用 完美强袭扩充零件",
-"page": "pg-x30897d75"
+"zhCN": "强袭高达用 完美强袭扩充零件"
 },
 {
 "id": "pg-g03",
@@ -1124,10 +1124,10 @@
 "channel": "gbase",
 "kind": "variant",
 "image": "assets/thumbs/pg-g03.jpg",
+"page": "pg-x63dce5b0",
 "zhHK": "RX-78-2 高達［鈦金屬配色］",
 "zhCN": "RX-78-2 高达［钛金属配色］",
-"zhHKCN": true,
-"page": "pg-x63dce5b0"
+"zhHKCN": true
 },
 {
 "id": "pg-p15",
@@ -1141,10 +1141,10 @@
 "kind": "variant",
 "image": "assets/thumbs/pg-p15.jpg",
 "imageSource": "toy-people",
+"page": "pg-x35051191",
 "zhHK": "00 高達 七劍/G Inspection",
 "zhCN": "00 高达 七剑/G Inspection",
-"zhHKCN": true,
-"page": "pg-x35051191"
+"zhHKCN": true
 },
 {
 "id": "pg-024",
@@ -1169,10 +1169,10 @@
 "2026-09"
 ],
 "image": "assets/thumbs/pg-024.jpg",
+"page": "pg-x71fba06c",
 "zhHK": "PG UNLEASHED RX-78-2 高達",
 "zhCN": "PG UNLEASHED RX-78-2 高达",
-"zhHKCN": true,
-"page": "pg-x71fba06c"
+"zhHKCN": true
 },
 {
 "id": "pg-p16",
@@ -1185,10 +1185,10 @@
 "channel": "pb",
 "kind": "kit",
 "image": "assets/thumbs/pg-p16.jpg",
+"page": "pg-xdcba1011",
 "zhHK": "獨角獸高達3號機 鳳凰（敘事 Ver.）",
 "zhCN": "独角兽高达3号机 凤凰（叙事 Ver.）",
-"zhHKCN": true,
-"page": "pg-xdcba1011"
+"zhHKCN": true
 },
 {
 "id": "pg-p17",
@@ -1216,10 +1216,10 @@
 "nextReprint": "2026-12",
 "nextReprintNote": "PB 再販，12 月出貨；另公布 2027 年 2 月再版",
 "image": "assets/thumbs/pg-p18.jpg",
+"page": "pg-xbf49badd",
 "zhHK": "PG UNLEASHED RX-78-2 高達 透明配色",
 "zhCN": "PG UNLEASHED RX-78-2 高达 透明配色",
-"zhHKCN": true,
-"page": "pg-xbf49badd"
+"zhHKCN": true
 },
 {
 "id": "pg-p19",
@@ -1233,11 +1233,11 @@
 "kind": "kit",
 "url": "https://p-bandai.jp/item/item-1000164779/",
 "image": "assets/thumbs/pg-p19.jpg",
+"page": "pg-item-1000164779",
 "zhHK": "完美型獨角獸高達",
 "zhCN": "完美型独角兽高达",
 "zhHKCN": true,
-"twUrl": "https://p-bandai.com/tw/item/A2570545010",
-"page": "pg-item-1000164779"
+"twUrl": "https://p-bandai.com/tw/item/A2570545010"
 },
 {
 "id": "pg-p20",
@@ -1251,8 +1251,8 @@
 "kind": "option",
 "url": "https://p-bandai.jp/item/item-1000164780/",
 "image": "assets/thumbs/pg-p20.jpg",
-"twUrl": "https://p-bandai.com/tw/item/A2570546004",
-"page": "pg-item-1000164780"
+"page": "pg-item-1000164780",
+"twUrl": "https://p-bandai.com/tw/item/A2570546004"
 },
 {
 "id": "pg-025",
@@ -1277,10 +1277,10 @@
 ],
 "image": "assets/thumbs/pg-025.jpg",
 "nextReprint": "2027-02",
+"page": "pg-01_6783",
 "zhHK": "PG UNLEASHED ν高達",
 "zhCN": "PG UNLEASHED ν高达",
-"zhHKCN": true,
-"page": "pg-01_6783"
+"zhHKCN": true
 },
 {
 "id": "pg-026",
@@ -1302,10 +1302,10 @@
 "2026-08"
 ],
 "image": "assets/thumbs/pg-026.jpg",
+"page": "pg-01_6784",
 "zhHK": "PG UNLEASHED ν高達用 LED 套件",
 "zhCN": "PG UNLEASHED ν高达用 LED 套件",
-"zhHKCN": true,
-"page": "pg-01_6784"
+"zhHKCN": true
 },
 {
 "id": "pg-p21",
@@ -1321,10 +1321,10 @@
 "url": "https://p-bandai.jp/hobby/special-1000019350/",
 "image": "assets/thumbs/pg-p21.jpg",
 "nextReprint": "2027-02",
+"page": "pg-x9ea286e9",
 "zhHK": "PG UNLEASHED ν高達用 感應砲＆透明配色",
 "zhCN": "PG UNLEASHED ν高达用 感应炮＆透明配色",
-"zhHKCN": true,
-"page": "pg-x9ea286e9"
+"zhHKCN": true
 }
 ],
 "reprintCoverage": "2023-09 ～ 2026-12"

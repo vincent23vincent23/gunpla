@@ -15,12 +15,12 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000250022/",
+"page": "re100-item-1000250022",
 "sprite": [
 0,
 0
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2815194002",
-"page": "re100-item-1000250022"
+"twUrl": "https://p-bandai.com/tw/item/A2815194002"
 },
 {
 "id": "re100-01",
@@ -34,11 +34,11 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000236998/",
+"page": "re100-item-1000236998",
 "sprite": [
 0,
 1
-],
-"page": "re100-item-1000236998"
+]
 },
 {
 "id": "re100-02",
@@ -53,11 +53,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_4366/",
 "channelNote": "GUNDAM SIDE-F 限定",
+"page": "re100-01_4366",
 "sprite": [
 0,
 2
-],
-"page": "re100-01_4366"
+]
 },
 {
 "id": "re100-03",
@@ -71,14 +71,14 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_3892/",
+"page": "re100-01_3892",
 "sprite": [
 0,
 3
 ],
 "zhHK": "林德蟲高達",
 "zhCN": "林德虫高达",
-"zhHKCN": true,
-"page": "re100-01_3892"
+"zhHKCN": true
 },
 {
 "id": "re100-04",
@@ -92,11 +92,11 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_3484/",
+"page": "re100-01_3484",
 "sprite": [
 0,
 4
-],
-"page": "re100-01_3484"
+]
 },
 {
 "id": "re100-05",
@@ -110,12 +110,12 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000154150/",
+"page": "re100-item-1000154150",
 "sprite": [
 0,
 5
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2555447001",
-"page": "re100-item-1000154150"
+"twUrl": "https://p-bandai.com/tw/item/A2555447001"
 },
 {
 "id": "re100-06",
@@ -129,12 +129,12 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000144297/",
+"page": "re100-item-1000144297",
 "sprite": [
 0,
 6
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2523639002",
-"page": "re100-item-1000144297"
+"twUrl": "https://p-bandai.com/tw/item/A2523639002"
 },
 {
 "id": "re100-07",
@@ -148,12 +148,12 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000142101/",
+"page": "re100-item-1000142101",
 "sprite": [
 0,
 7
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2505897002",
-"page": "re100-item-1000142101"
+"twUrl": "https://p-bandai.com/tw/item/A2505897002"
 },
 {
 "id": "re100-08",
@@ -168,11 +168,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_4058/",
 "note": "2020 年首次販售定價 ¥3,850，PB 再販為 ¥4,400",
+"page": "re100-01_4058",
 "sprite": [
 0,
 8
-],
-"page": "re100-01_4058"
+]
 },
 {
 "id": "re100-09",
@@ -186,12 +186,12 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000138149/",
+"page": "re100-item-1000138149",
 "sprite": [
 0,
 9
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2464723003",
-"page": "re100-item-1000138149"
+"twUrl": "https://p-bandai.com/tw/item/A2464723003"
 },
 {
 "id": "re100-10",
@@ -206,13 +206,13 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_2260/",
 "no": "13",
+"page": "re100-01_2260",
 "sprite": [
 0,
 10
 ],
 "zhHK": "渣古II改",
-"zhCN": "扎古II改",
-"page": "re100-01_2260"
+"zhCN": "扎古II改"
 },
 {
 "id": "re100-11",
@@ -226,11 +226,11 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_2308/",
+"page": "re100-01_2308",
 "sprite": [
 0,
 11
-],
-"page": "re100-01_2308"
+]
 },
 {
 "id": "re100-12",
@@ -245,11 +245,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_2252/",
 "no": "12",
+"page": "re100-01_2252",
 "sprite": [
 0,
 12
-],
-"page": "re100-01_2252"
+]
 },
 {
 "id": "re100-13",
@@ -263,12 +263,12 @@
 "kind": "option",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000131829/",
+"page": "re100-item-1000131829",
 "sprite": [
 0,
 13
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2456840003",
-"page": "re100-item-1000131829"
+"twUrl": "https://p-bandai.com/tw/item/A2456840003"
 },
 {
 "id": "re100-14",
@@ -282,11 +282,11 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_2158/",
+"page": "re100-01_2158",
 "sprite": [
 0,
 14
-],
-"page": "re100-01_2158"
+]
 },
 {
 "id": "re100-15",
@@ -300,12 +300,12 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000129742/",
+"page": "re100-item-1000129742",
 "sprite": [
 0,
 15
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2443698006",
-"page": "re100-item-1000129742"
+"twUrl": "https://p-bandai.com/tw/item/A2443698006"
 },
 {
 "id": "re100-16",
@@ -320,11 +320,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_2029/",
 "no": "11",
+"page": "re100-01_2029",
 "sprite": [
 0,
 16
-],
-"page": "re100-01_2029"
+]
 },
 {
 "id": "re100-17",
@@ -338,12 +338,12 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000127258/",
+"page": "re100-item-1000127258",
 "sprite": [
 0,
 17
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2435743003",
-"page": "re100-item-1000127258"
+"twUrl": "https://p-bandai.com/tw/item/A2435743003"
 },
 {
 "id": "re100-18",
@@ -357,12 +357,12 @@
 "kind": "option",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000127034/",
+"page": "re100-item-1000127034",
 "sprite": [
 0,
 18
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2440866002",
-"page": "re100-item-1000127034"
+"twUrl": "https://p-bandai.com/tw/item/A2440866002"
 },
 {
 "id": "re100-19",
@@ -379,11 +379,11 @@
 "no": "10",
 "nextReprint": "2027-Q1",
 "nextReprintNote": "再版定價 ¥5,500",
+"page": "re100-01_1882",
 "sprite": [
 0,
 19
-],
-"page": "re100-01_1882"
+]
 },
 {
 "id": "re100-20",
@@ -398,11 +398,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_1354/",
 "no": "09",
+"page": "re100-01_1354",
 "sprite": [
 0,
 20
-],
-"page": "re100-01_1354"
+]
 },
 {
 "id": "re100-21",
@@ -416,14 +416,14 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_1383/",
+"page": "re100-01_1383",
 "sprite": [
 0,
 21
 ],
 "zhHK": "高達Mk-III 8號機",
 "zhCN": "高达Mk-III 8号机",
-"zhHKCN": true,
-"page": "re100-01_1383"
+"zhHKCN": true
 },
 {
 "id": "re100-22",
@@ -437,12 +437,12 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000122956/",
+"page": "re100-item-1000122956",
 "sprite": [
 0,
 22
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2414832003",
-"page": "re100-item-1000122956"
+"twUrl": "https://p-bandai.com/tw/item/A2414832003"
 },
 {
 "id": "re100-23",
@@ -457,11 +457,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_1251/",
 "no": "08",
+"page": "re100-01_1251",
 "sprite": [
 0,
 23
-],
-"page": "re100-01_1251"
+]
 },
 {
 "id": "re100-24",
@@ -475,12 +475,12 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000115723/",
+"page": "re100-item-1000115723",
 "sprite": [
 0,
 24
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2387405005",
-"page": "re100-item-1000115723"
+"twUrl": "https://p-bandai.com/tw/item/A2387405005"
 },
 {
 "id": "re100-25",
@@ -494,11 +494,11 @@
 "kind": "variant",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_1922/",
+"page": "re100-01_1922",
 "sprite": [
 0,
 25
-],
-"page": "re100-01_1922"
+]
 },
 {
 "id": "re100-26",
@@ -513,11 +513,11 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_1054/",
 "no": "07",
+"page": "re100-01_1054",
 "sprite": [
 0,
 26
-],
-"page": "re100-01_1054"
+]
 },
 {
 "id": "re100-27",
@@ -531,12 +531,12 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://p-bandai.jp/item/item-1000111478/",
+"page": "re100-item-1000111478",
 "sprite": [
 0,
 27
 ],
-"twUrl": "https://p-bandai.com/tw/item/A2346795001",
-"page": "re100-item-1000111478"
+"twUrl": "https://p-bandai.com/tw/item/A2346795001"
 },
 {
 "id": "re100-28",
@@ -552,11 +552,11 @@
 "url": "https://bandai-hobby.net/item/01_746/",
 "no": "06",
 "nextReprint": "2026-12",
+"page": "re100-01_746",
 "sprite": [
 0,
 28
-],
-"page": "re100-01_746"
+]
 },
 {
 "id": "re100-29",
@@ -570,11 +570,11 @@
 "kind": "kit",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_4031/",
+"page": "re100-01_4031",
 "sprite": [
 0,
 29
-],
-"page": "re100-01_4031"
+]
 },
 {
 "id": "re100-30",
@@ -583,17 +583,18 @@
 "model": "",
 "series": "機動戰士鋼彈外傳 藍色命運",
 "release": "2016-04",
-"price": 3850,
+"price": 4400,
 "channel": "general",
 "kind": "kit",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_540/",
 "no": "05",
+"page": "re100-01_540",
 "sprite": [
 0,
 30
 ],
-"page": "re100-01_540"
+"nextReprint": "2027-05"
 },
 {
 "id": "re100-31",
@@ -610,11 +611,11 @@
 "no": "04",
 "nextReprint": "2027-01",
 "nextReprintNote": "再版定價 ¥4,400",
+"page": "re100-01_352",
 "sprite": [
 0,
 31
-],
-"page": "re100-01_352"
+]
 },
 {
 "id": "re100-32",
@@ -629,14 +630,14 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_316/",
 "no": "03",
+"page": "re100-01_316",
 "sprite": [
 0,
 32
 ],
 "zhHK": "高達試作4號機 格貝拉",
 "zhCN": "高达试作4号机 格贝拉",
-"zhHKCN": true,
-"page": "re100-01_316"
+"zhHKCN": true
 },
 {
 "id": "re100-33",
@@ -651,14 +652,14 @@
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_265/",
 "no": "02",
+"page": "re100-01_265",
 "sprite": [
 0,
 33
 ],
 "zhHK": "高達Mk-III",
 "zhCN": "高达Mk-III",
-"zhHKCN": true,
-"page": "re100-01_265"
+"zhHKCN": true
 },
 {
 "id": "re100-34",
@@ -675,11 +676,11 @@
 "no": "01",
 "nextReprint": "2027-01",
 "nextReprintNote": "再版定價 ¥9,900；另公布 2027 年 1〜3 月（月份未定）再版",
+"page": "re100-01_187",
 "sprite": [
 0,
 34
-],
-"page": "re100-01_187"
+]
 }
 ],
 "sprite": {
@@ -687,6 +688,6 @@
 "cols": 10,
 "rows": 6,
 "count": 1,
-"ver": "12020014"
+"ver": "12040836"
 }
 }
