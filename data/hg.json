@@ -6117,11 +6117,11 @@
 "url": "https://p-bandai.jp/item/item-1000166358/",
 "sub": "gbb",
 "page": "hg-item-1000166358",
+"nextReprint": "2027-05",
 "sprite": [
 4,
 23
 ],
-"nextReprint": "2027-05",
 "zhHK": "迷惘高達紅色機 反轉型",
 "zhCN": "异端高达红色机 反转型"
 },
@@ -10029,11 +10029,11 @@
 "url": "https://p-bandai.jp/item/item-1000138336/",
 "sub": "bd",
 "page": "hg-item-1000138336",
+"nextReprint": "2027-06",
 "sprite": [
 7,
 18
 ],
-"nextReprint": "2027-06",
 "zhHK": "高達AGE-II Magnum SV ver.（FX Plosion）",
 "zhCN": "高达AGE-II Magnum SV ver.（FX Plosion）",
 "zhHKCN": true,
@@ -34273,7 +34273,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12040836"
+"ver": "12050836"
 },
 "subs": [
 [

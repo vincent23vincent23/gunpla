@@ -15,14 +15,14 @@
 "kind": "variant",
 "url": "https://bandai-hobby.net/item/01_7544/",
 "channelNote": "鋼彈基地限定",
+"page": "mg-01_7544",
 "sprite": [
 0,
 0
 ],
 "zhHK": "高達基地限定 完美型獨角獸高達 Ver.GSF",
 "zhCN": "高达基地限定 完美型独角兽高达 Ver.GSF",
-"zhHKCN": true,
-"page": "mg-01_7544"
+"zhHKCN": true
 },
 {
 "id": "mg-000",
@@ -2842,11 +2842,11 @@
 "kind": "variant",
 "url": "https://p-bandai.jp/item/item-1000136483/",
 "page": "mg-item-1000136483",
+"nextReprint": "2027-05",
 "sprite": [
 2,
 21
 ],
-"nextReprint": "2027-05",
 "twUrl": "https://p-bandai.com/tw/item/A2475303005"
 },
 {
@@ -7554,6 +7554,7 @@
 6,
 13
 ],
+"nextReprint": "2027-06",
 "zhHK": "迷惘高達 藍色機 第二型改",
 "zhCN": "异端高达 蓝色机 第二型改"
 },
@@ -12297,6 +12298,6 @@
 "cols": 10,
 "rows": 6,
 "count": 10,
-"ver": "12040836"
+"ver": "12050836"
 }
 }

@@ -590,11 +590,11 @@
 "url": "https://bandai-hobby.net/item/01_540/",
 "no": "05",
 "page": "re100-01_540",
+"nextReprint": "2027-05",
 "sprite": [
 0,
 30
-],
-"nextReprint": "2027-05"
+]
 },
 {
 "id": "re100-31",
@@ -688,6 +688,6 @@
 "cols": 10,
 "rows": 6,
 "count": 1,
-"ver": "12040836"
+"ver": "12050836"
 }
 }
