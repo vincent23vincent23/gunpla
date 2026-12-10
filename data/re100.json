@@ -668,14 +668,14 @@
 "model": "",
 "series": "機動戰士鋼彈 逆襲的夏亞",
 "release": "2014-09",
-"price": 8800,
+"price": 9900,
 "channel": "general",
 "kind": "kit",
 "line": "RE/100",
 "url": "https://bandai-hobby.net/item/01_187/",
 "no": "01",
 "nextReprint": "2027-01",
-"nextReprintNote": "再版定價 ¥9,900；另公布 2027 年 1〜3 月（月份未定）再版",
+"nextReprintNote": "再版定價 ¥9,900；另公布 2027 年 5 月、1〜3 月（月份未定）再版",
 "page": "re100-01_187",
 "sprite": [
 0,
@@ -688,6 +688,6 @@
 "cols": 10,
 "rows": 6,
 "count": 1,
-"ver": "12050836"
+"ver": "12100836"
 }
 }

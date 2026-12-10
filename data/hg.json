@@ -15196,7 +15196,7 @@
 "model": "",
 "series": "機動戰士鋼彈ZZ",
 "release": "2017-06",
-"price": 2090,
+"price": 2530,
 "channel": "pb",
 "kind": "kit",
 "line": "HGUC",
@@ -15208,6 +15208,7 @@
 15
 ],
 "uc": true,
+"nextReprint": "2027-06",
 "zhHK": "渣古III改（Twilight AXIS Ver.）",
 "zhCN": "扎古III改（Twilight AXIS Ver.）",
 "twUrl": "https://p-bandai.com/tw/item/A2384323001"
@@ -34273,7 +34274,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12050836"
+"ver": "12100836"
 },
 "subs": [
 [

@@ -7550,11 +7550,11 @@
 "kind": "kit",
 "url": "https://bandai-hobby.net/item/01_1720/",
 "page": "mg-01_1720",
+"nextReprint": "2027-06",
 "sprite": [
 6,
 13
 ],
-"nextReprint": "2027-06",
 "zhHK": "迷惘高達 藍色機 第二型改",
 "zhCN": "异端高达 蓝色机 第二型改"
 },
@@ -11310,7 +11310,7 @@
 "model": "",
 "series": "機動戰士鋼彈 逆襲的夏亞",
 "release": "2016-12",
-"price": 10340,
+"price": 10890,
 "channel": "pb",
 "kind": "kit",
 "url": "https://p-bandai.jp/item/item-1000131571/",
@@ -11319,6 +11319,7 @@
 9,
 14
 ],
+"nextReprint": "2027-05",
 "zhHK": "ν高達 HWS Ver.Ka",
 "zhCN": "ν高达 HWS Ver.Ka",
 "zhHKCN": true,
@@ -12298,6 +12299,6 @@
 "cols": 10,
 "rows": 6,
 "count": 10,
-"ver": "12050836"
+"ver": "12100836"
 }
 }
