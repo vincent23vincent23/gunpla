@@ -8868,7 +8868,7 @@
 "model": "",
 "series": "A.O.Z",
 "release": "2020-06",
-"price": 2750,
+"price": 2970,
 "channel": "pb",
 "kind": "kit",
 "line": "HG",
@@ -8880,6 +8880,7 @@
 26
 ],
 "uc": true,
+"nextReprint": "2027-04",
 "zhHK": "高達TR-6［奇哈爾II］（A.O.Z）",
 "zhCN": "高达TR-6［奇哈尔II］（A.O.Z）",
 "zhHKCN": true,
@@ -9479,7 +9480,7 @@
 "model": "",
 "series": "A.O.Z",
 "release": "2020-02",
-"price": 6490,
+"price": 6820,
 "channel": "pb",
 "kind": "kit",
 "line": "HG",
@@ -9491,6 +9492,7 @@
 53
 ],
 "uc": true,
+"nextReprint": "2027-05",
 "zhHK": "高達TR-6［海森斯雷II・拉］（A.O.Z）",
 "zhCN": "高达TR-6［海森斯雷II・拉］（A.O.Z）",
 "zhHKCN": true,
@@ -15203,12 +15205,12 @@
 "url": "https://p-bandai.jp/item/item-1000114005/",
 "sub": "uc",
 "page": "hg-item-1000114005",
+"nextReprint": "2027-06",
 "sprite": [
 11,
 15
 ],
 "uc": true,
-"nextReprint": "2027-06",
 "zhHK": "渣古III改（Twilight AXIS Ver.）",
 "zhCN": "扎古III改（Twilight AXIS Ver.）",
 "twUrl": "https://p-bandai.com/tw/item/A2384323001"
@@ -16522,7 +16524,7 @@
 "model": "",
 "series": "機動戰士Z鋼彈",
 "release": "2016-11",
-"price": 2640,
+"price": 2860,
 "channel": "pb",
 "kind": "kit",
 "line": "HGUC",
@@ -16534,6 +16536,7 @@
 17
 ],
 "uc": true,
+"nextReprint": "2027-04",
 "twUrl": "https://p-bandai.com/tw/item/A2304078004"
 },
 {
@@ -34274,7 +34277,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12100836"
+"ver": "12140836"
 },
 "subs": [
 [

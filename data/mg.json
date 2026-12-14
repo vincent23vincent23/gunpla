@@ -11315,11 +11315,11 @@
 "kind": "kit",
 "url": "https://p-bandai.jp/item/item-1000131571/",
 "page": "mg-item-1000131571",
+"nextReprint": "2027-05",
 "sprite": [
 9,
 14
 ],
-"nextReprint": "2027-05",
 "zhHK": "ν高達 HWS Ver.Ka",
 "zhCN": "ν高达 HWS Ver.Ka",
 "zhHKCN": true,
@@ -12299,6 +12299,6 @@
 "cols": 10,
 "rows": 6,
 "count": 10,
-"ver": "12100836"
+"ver": "12140836"
 }
 }
