@@ -4,6 +4,24 @@
 "updated": "2026-11-30",
 "items": [
 {
+"id": "rg-n017556",
+"zh": "RX-78-2 鋼彈 Ver.2.0［透明配色］",
+"ja": "RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0 [クリアカラー]",
+"model": "",
+"series": "機動戰士鋼彈",
+"release": "2026-12",
+"price": 4180,
+"channel": "gbase",
+"kind": "variant",
+"url": "https://bandai-hobby.net/item/01_7556/",
+"channelNote": "鋼彈基地限定",
+"image": "assets/thumbs/rg-n017556.jpg",
+"zhHK": "RX-78-2 高達 Ver.2.0［透明配色］",
+"zhCN": "RX-78-2 高达 Ver.2.0［透明配色］",
+"zhHKCN": true,
+"page": "rg-01_7556"
+},
+{
 "id": "rg-000",
 "zh": "陸戰型鋼彈",
 "ja": "RG 1/144 陸戦型ガンダム",

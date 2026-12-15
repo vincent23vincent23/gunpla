@@ -8875,12 +8875,12 @@
 "url": "https://p-bandai.jp/item/item-1000143436/",
 "sub": "uc",
 "page": "hg-item-1000143436",
+"nextReprint": "2027-04",
 "sprite": [
 6,
 26
 ],
 "uc": true,
-"nextReprint": "2027-04",
 "zhHK": "高達TR-6［奇哈爾II］（A.O.Z）",
 "zhCN": "高达TR-6［奇哈尔II］（A.O.Z）",
 "zhHKCN": true,
@@ -9487,12 +9487,12 @@
 "url": "https://p-bandai.jp/item/item-1000140363/",
 "sub": "uc",
 "page": "hg-item-1000140363",
+"nextReprint": "2027-05",
 "sprite": [
 6,
 53
 ],
 "uc": true,
-"nextReprint": "2027-05",
 "zhHK": "高達TR-6［海森斯雷II・拉］（A.O.Z）",
 "zhCN": "高达TR-6［海森斯雷II・拉］（A.O.Z）",
 "zhHKCN": true,
@@ -16531,12 +16531,12 @@
 "url": "https://p-bandai.jp/item/item-1000143361/",
 "sub": "uc",
 "page": "hg-item-1000143361",
+"nextReprint": "2027-04",
 "sprite": [
 12,
 17
 ],
 "uc": true,
-"nextReprint": "2027-04",
 "twUrl": "https://p-bandai.com/tw/item/A2304078004"
 },
 {
@@ -34277,7 +34277,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12140836"
+"ver": "12150836"
 },
 "subs": [
 [
