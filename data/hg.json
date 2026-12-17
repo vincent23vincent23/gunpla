@@ -1018,6 +1018,7 @@
 ],
 "uc": true,
 "ucNo": true,
+"nextReprintNote": "另公布 2027 年 3 月再版",
 "zhHK": "Ξ高達（機動戰士高達 閃光的哈薩威 喀耳刻的魔女）",
 "zhCN": "Ξ高达（机动战士高达 闪光的哈萨威 喀耳刻的魔女）",
 "zhHKCN": true
@@ -1049,7 +1050,8 @@
 44
 ],
 "uc": true,
-"ucNo": true
+"ucNo": true,
+"nextReprintNote": "另公布 2027 年 3 月再版"
 },
 {
 "id": "hg-0045",
@@ -6058,7 +6060,8 @@
 4,
 20
 ],
-"uc": true
+"uc": true,
+"nextReprint": "2027-05"
 },
 {
 "id": "hg-0264",
@@ -6078,7 +6081,8 @@
 4,
 21
 ],
-"uc": true
+"uc": true,
+"nextReprint": "2027-05"
 },
 {
 "id": "hg-0265",
@@ -34277,7 +34281,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12150836"
+"ver": "12170837"
 },
 "subs": [
 [

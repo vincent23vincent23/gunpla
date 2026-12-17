@@ -15,14 +15,14 @@
 "kind": "variant",
 "url": "https://bandai-hobby.net/item/01_7555/",
 "channelNote": "鋼彈基地限定",
+"page": "mg-01_7555",
 "sprite": [
 0,
 0
 ],
 "zhHK": "維達爾高達［透明配色］",
 "zhCN": "维达尔高达［透明配色］",
-"zhHKCN": true,
-"page": "mg-01_7555"
+"zhHKCN": true
 },
 {
 "id": "mg-n017544",
@@ -12320,6 +12320,6 @@
 "cols": 10,
 "rows": 6,
 "count": 10,
-"ver": "12150836"
+"ver": "12170837"
 }
 }
