@@ -1012,13 +1012,13 @@
 "no": "266",
 "sub": "uc",
 "page": "hg-01_7093",
+"nextReprintNote": "另公布 2027 年 3 月再版",
 "sprite": [
 0,
 43
 ],
 "uc": true,
 "ucNo": true,
-"nextReprintNote": "另公布 2027 年 3 月再版",
 "zhHK": "Ξ高達（機動戰士高達 閃光的哈薩威 喀耳刻的魔女）",
 "zhCN": "Ξ高达（机动战士高达 闪光的哈萨威 喀耳刻的魔女）",
 "zhHKCN": true
@@ -1045,13 +1045,13 @@
 "no": "265",
 "sub": "uc",
 "page": "hg-01_7092",
+"nextReprintNote": "另公布 2027 年 3 月再版",
 "sprite": [
 0,
 44
 ],
 "uc": true,
-"ucNo": true,
-"nextReprintNote": "另公布 2027 年 3 月再版"
+"ucNo": true
 },
 {
 "id": "hg-0045",
@@ -6056,12 +6056,12 @@
 "url": "https://bandai-hobby.net/item/01_4078/",
 "sub": "uc",
 "page": "hg-01_4078",
+"nextReprint": "2027-05",
 "sprite": [
 4,
 20
 ],
-"uc": true,
-"nextReprint": "2027-05"
+"uc": true
 },
 {
 "id": "hg-0264",
@@ -6077,12 +6077,12 @@
 "url": "https://bandai-hobby.net/item/01_4077/",
 "sub": "uc",
 "page": "hg-01_4077",
+"nextReprint": "2027-05",
 "sprite": [
 4,
 21
 ],
-"uc": true,
-"nextReprint": "2027-05"
+"uc": true
 },
 {
 "id": "hg-0265",
@@ -6814,7 +6814,7 @@
 "model": "",
 "series": "機動戰士鋼彈 第08MS小隊",
 "release": "2021-08",
-"price": 2420,
+"price": 2640,
 "channel": "pb",
 "kind": "kit",
 "line": "HG",
@@ -6826,6 +6826,7 @@
 54
 ],
 "uc": true,
+"nextReprint": "2027-06",
 "twUrl": "https://p-bandai.com/tw/item/A2566808002"
 },
 {
@@ -7348,7 +7349,7 @@
 "model": "",
 "series": "機動戰士鋼彈 第08MS小隊",
 "release": "2021-04",
-"price": 2420,
+"price": 2640,
 "channel": "pb",
 "kind": "kit",
 "line": "HG",
@@ -7360,6 +7361,7 @@
 17
 ],
 "uc": true,
+"nextReprint": "2027-06",
 "twUrl": "https://p-bandai.com/tw/item/A2554747004"
 },
 {
@@ -7858,7 +7860,8 @@
 5,
 40
 ],
-"uc": true
+"uc": true,
+"nextReprint": "2027-05"
 },
 {
 "id": "hg-0344",
@@ -9402,7 +9405,7 @@
 "model": "",
 "series": "機動戰士鋼彈 第08MS小隊",
 "release": "2020-03",
-"price": 2640,
+"price": 2860,
 "channel": "pb",
 "kind": "kit",
 "line": "HG",
@@ -9414,6 +9417,7 @@
 49
 ],
 "uc": true,
+"nextReprint": "2027-05",
 "twUrl": "https://p-bandai.com/tw/item/A2488883003"
 },
 {
@@ -34281,7 +34285,7 @@
 "cols": 10,
 "rows": 6,
 "count": 25,
-"ver": "12170837"
+"ver": "12180837"
 },
 "subs": [
 [
